@@ -7,6 +7,7 @@ import Tools from './pages/Tools'
 import Blog from './pages/Blog'
 import Article from './pages/Article'
 import About from './pages/About'
+import PolitiqueDeConfidentialite from './pages/PolitiqueDeConfidentialite' // <-- Vaovao
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<Article />} />
           <Route path="/a-propos" element={<About />} />
+          <Route path="/politique-de-confidentialite" element={<PolitiqueDeConfidentialite />} /> {/* <-- Vaovao */}
         </Routes>
       </main>
       <Footer />
