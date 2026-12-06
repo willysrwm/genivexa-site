@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
-            {/* LOGO + TEXTE DÉGRADÉ (comme le header) */}
+            {/* LOGO + TEXTE DÉGRADÉ */}
             <Link to="/" className="flex items-center space-x-2 mb-4 group">
               <img
                 src="https://res.cloudinary.com/roq3tbxs/image/upload/v1789481875/Logo-Icon.png"
@@ -38,18 +38,14 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Légal</h3>
             <ul className="space-y-2">
-              <li><span className="text-gray-400">Mentions légales</span></li>
-              <li><span className="text-gray-400">Politique de confidentialité</span></li>
-              <li><span className="text-gray-400">Affiliation</span></li>
+              <li><Link to="/politique-de-confidentialite" className="text-gray-400 hover:text-primary-400 transition-colors">Politique de Confidentialité</Link></li>
+              <li><Link to="/mentions-legales" className="text-gray-400 hover:text-primary-400 transition-colors">Mentions Légales</Link></li>
+              <li><Link to="/affiliation" className="text-gray-400 hover:text-primary-400 transition-colors">Affiliation</Link></li>
             </ul>
           </div>
         </div>
-
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; {new Date().getFullYear()} GeniVexa. Tous droits réservés.</p>
-          <p className="text-sm mt-2">
-            Certains liens sur ce site sont des liens d'affiliation. Nous pouvons percevoir une commission sans frais supplémentaires pour vous.
-          </p>
+        <div className="mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+          © {new Date().getFullYear()} GeniVexa. Tous droits réservés.
         </div>
       </div>
     </footer>
