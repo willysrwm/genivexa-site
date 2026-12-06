@@ -128,7 +128,7 @@ export default function PolitiqueDeConfidentialite() {
           <h2 className="text-2xl font-bold text-gray-900 mt-10">10. Contact</h2>
           <p>Pour toute question concernant cette Politique de Confidentialité, vous pouvez nous contacter :</p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Email</strong> : contact@genivexa.com</li>
+            <li><strong>Email</strong> : genius.biz.company.com</li>
             <li><strong>Site web</strong> : <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a></li>
           </ul>
         </div>
