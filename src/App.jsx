@@ -7,7 +7,9 @@ import Tools from './pages/Tools'
 import Blog from './pages/Blog'
 import Article from './pages/Article'
 import About from './pages/About'
-import PolitiqueDeConfidentialite from './pages/PolitiqueDeConfidentialite' // <-- Vaovao
+import PolitiqueDeConfidentialite from './pages/PolitiqueDeConfidentialite'
+import MentionsLegales from './pages/MentionsLegales'
+import Affiliation from './pages/Affiliation'
 
 function App() {
   return (
@@ -21,7 +23,9 @@ function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<Article />} />
           <Route path="/a-propos" element={<About />} />
-          <Route path="/politique-de-confidentialite" element={<PolitiqueDeConfidentialite />} /> {/* <-- Vaovao */}
+          <Route path="/politique-de-confidentialite" element={<PolitiqueDeConfidentialite />} />
+          <Route path="/mentions-legales" element={<MentionsLegales />} />
+          <Route path="/affiliation" element={<Affiliation />} />
         </Routes>
       </main>
       <Footer />
