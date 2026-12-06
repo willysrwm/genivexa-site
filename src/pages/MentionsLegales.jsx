@@ -73,7 +73,7 @@ export default function MentionsLegales() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">8. Contact</h2>
           <p>
-            Pour toute question relative aux mentions légales, vous pouvez nous contacter à : <strong>contact@genivexa.com</strong>
+            Pour toute question relative aux mentions légales, vous pouvez nous contacter à : <strong>genius.biz.company@gmail.com</strong>
           </p>
         </div>
       </article>
