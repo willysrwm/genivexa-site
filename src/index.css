@@ -226,3 +226,110 @@
   display: inline-block;
   white-space: nowrap;
 }
+/* --- FANATSARANA NY ARTICLES (Markdown) --- */
+.article-content {
+  color: #374151; /* text-gray-700 */
+  line-height: 1.8;
+  font-size: 1.125rem; /* text-lg */
+}
+
+/* Ny lohateny (H1, H2, H3) */
+.article-content h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827; /* text-gray-900 */
+  margin-top: 2.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+.article-content h2 {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 700;
+  color: #111827;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.article-content h3 {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700;
+  color: #111827;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Ny paragrafa */
+.article-content p {
+  margin-bottom: 1.5rem;
+}
+
+/* Ny lisitra (Listes) */
+.article-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.article-content li {
+  margin-bottom: 0.5rem;
+}
+
+/* Ny tabilao (Tableaux) */
+.article-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.article-content th {
+  background-color: #f3f4f6; /* bg-gray-100 */
+  color: #111827;
+  font-weight: 700;
+  text-align: left;
+  padding: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.article-content td {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.article-content tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Ny rohy (Liens) */
+.article-content a {
+  color: #059669; /* text-emerald-600 */
+  font-weight: 600;
+  text-decoration: none;
+}
+.article-content a:hover {
+  text-decoration: underline;
+}
+
+/* Ny sary */
+.article-content img {
+  border-radius: 0.75rem;
+  margin: 2rem 0;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Bloc citation */
+.article-content blockquote {
+  border-left: 4px solid #059669;
+  padding-left: 1rem;
+  font-style: italic;
+  color: #4b5563;
+  margin: 1.5rem 0;
+  background-color: #ecfdf5;
+  padding: 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
