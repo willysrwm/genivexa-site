@@ -9,18 +9,18 @@ import remarkGfm from 'remark-gfm';
 // Eto ianao no mamaritra ny sary ho an'ny article tsirairay
 const articleImages = {
   'make-vs-zapier': [
-    '/images/make-sary-1.jpg', 
-    '/images/make-sary-2.jpg',
-    '/images/make-sary-3.jpg',
-    '/images/make-sary-4.jpg',
-    '/images/make-sary-5.jpg'
+    '/images/make-zapier-top10 1.jpg', 
+    '/images/make-zapier-top10 2.jpg',
+    '/images/make-zapier-top10 3.jpg',
+    '/images/make-zapier-top10 4.jpg',
+    '/images/make-zapier-top10 5.jpg'
   ],
   'speechify-vs-naturalreader': [
-    '/images/speechify-1.jpg',
-    '/images/speechify-2.jpg',
-    '/images/speechify-3.jpg',
-    '/images/speechify-4.jpg',
-    '/images/speechify-5.jpg'
+    '/images/speechify-naturalReader 1.jpg',
+    '/images/speechify-naturalReader 2.jpg',
+    '/images/speechify-naturalReader 3.jpg',
+    '/images/speechify-naturalReader 4.jpg',
+    '/images/speechify-naturalReader 5.jpg'
   ]
 };
 
