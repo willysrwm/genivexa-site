@@ -1,10 +1,8 @@
-
 import { useState, useEffect } from 'react';
 
 export default function ImageCarousel({ images }) {
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // Fiovana mandeha ho azy isaky ny 3 segondra
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
@@ -15,7 +13,7 @@ export default function ImageCarousel({ images }) {
   if (!images || images.length === 0) return null;
 
   return (
-    <div className="relative w-full h-64 md:h-96 rounded-2xl overflow-hidden mb-12 shadow-lg group">
+    <div className="relative w-full h-72 md:h-[500px] rounded-2xl overflow-hidden mb-12 shadow-lg group bg-gray-100">
       {images.map((img, index) => (
         <div
           key={index}
@@ -23,16 +21,25 @@ export default function ImageCarousel({ images }) {
             index === currentIndex ? 'opacity-100 z-10' : 'opacity-0 z-0'
           }`}
         >
+          {/* Natao object-cover mba tsy hikorontana, fa raha tianao hiseho daholo ny sary dia ovay ho object-contain */}
           <img
             src={img}
             alt={`Slide ${index + 1}`}
             className="w-full h-full object-cover"
           />
-          {/* Fono maizina kely mba ho mazava ny lahatsoratra raha misy */}
-          <div className="absolute inset-0 bg-black/10"></div>
+          <div className="absolute inset-0 bg-black/5"></div>
         </div>
       ))}
       
+      {/* LOGO EO AMBANY HAFA (Watermark) - Ovay ny src raha ilaina */}
+      <div className="absolute top-4 right-4 z-20 bg-white/80 backdrop-blur-sm p-2 rounded-xl shadow-sm">
+        <img 
+          src="/logo.png" // Ampidiro ao amin'ny public/ ny logo-nao ary ovay ny anarany eto
+          alt="GeniVexa Logo" 
+          className="h-8 w-auto object-contain" 
+        />
+      </div>
+
       {/* Teboka (dots) eo ambany */}
       <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2 z-20">
         {images.map((_, index) => (
