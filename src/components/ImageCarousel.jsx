@@ -30,15 +30,14 @@ export default function ImageCarousel({ images }) {
           <div className="absolute inset-0 bg-black/5"></div>
         </div>
       ))}
-      
-      {/* LOGO EO AMBANY HAFA (Watermark) - Ovay ny src raha ilaina */}
-      <div className="absolute top-4 right-4 z-20 bg-white/80 backdrop-blur-sm p-2 rounded-xl shadow-sm">
+        {/* LOGO EO AMBANY HAFA (Watermark) - Tsy misy fonds */
+      <div className="absolute top-4 right-4 z-20">
         <img 
-          src="/logo.png" // Ampidiro ao amin'ny public/ ny logo-nao ary ovay ny anarany eto
+          src="/logo.png" // Hamarino tsara fa /logo.png no anaran'ny fichier-nao
           alt="GeniVexa Logo" 
-          className="h-8 w-auto object-contain" 
+          className="h-10 md:h-12 w-auto object-contain drop-shadow-md" 
         />
-      </div>
+      </div>>
 
       {/* Teboka (dots) eo ambany */}
       <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2 z-20">
