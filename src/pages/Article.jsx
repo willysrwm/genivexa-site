@@ -39,11 +39,13 @@ export default function Article() {
           />
         )}
 
+        {/* Bouton Retour */}
         <Link to="/blog" className="inline-flex items-center text-primary-600 font-semibold hover:text-primary-700 mb-8 transition-colors">
           ← Retour au blog
         </Link>
 
-        <div className="mb-10 text-center">
+        {/* Header (Titre, Catégorie, Date) */}
+        <div className="mb-12 text-center">
           <span className="text-xs font-semibold text-primary-600 bg-primary-50 px-3 py-1 rounded-full uppercase tracking-wider">
             {article.category}
           </span>
@@ -55,19 +57,14 @@ export default function Article() {
           </p>
         </div>
 
-        {/* Votoatin'ny Article (Markdown to HTML) */}
-        <div className="prose prose-lg prose-emerald max-w-none text-gray-700 leading-relaxed 
-                        prose-headings:font-bold prose-headings:text-gray-900 
-                        prose-a:text-primary-600 prose-a:no-underline hover:prose-a:underline
-                        prose-strong:text-gray-900 prose-ul:list-disc prose-ul:pl-5
-                        prose-table:w-full prose-table:border-collapse prose-table:my-8
-                        prose-th:bg-gray-100 prose-th:p-3 prose-th:text-left prose-th:border
-                        prose-td:p-3 prose-td:border">
+        {/* Votoatin'ny Article (Mampiasa ny .article-content CSS) */}
+        <div className="article-content">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>
             {article.content}
           </ReactMarkdown>
         </div>
         
+        {/* CTA farany */}
         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
           <Link 
             to="/blog" 
