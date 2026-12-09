@@ -1,9 +1,28 @@
 import { useParams, Link } from 'react-router-dom';
 import { articles } from '../data/articles';
 import ReviewSchema from '../components/ReviewSchema';
+import ImageCarousel from '../components/ImageCarousel'; // Nampidirina ny Carousel
 import { useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+
+// Eto ianao no mamaritra ny sary ho an'ny article tsirairay
+const articleImages = {
+  'make-vs-zapier': [
+    '/images/make-sary-1.jpg', 
+    '/images/make-sary-2.jpg',
+    '/images/make-sary-3.jpg',
+    '/images/make-sary-4.jpg',
+    '/images/make-sary-5.jpg'
+  ],
+  'speechify-vs-naturalreader': [
+    '/images/speechify-1.jpg',
+    '/images/speechify-2.jpg',
+    '/images/speechify-3.jpg',
+    '/images/speechify-4.jpg',
+    '/images/speechify-5.jpg'
+  ]
+};
 
 export default function Article() {
   const { slug } = useParams();
@@ -57,7 +76,10 @@ export default function Article() {
           </p>
         </div>
 
-        {/* Votoatin'ny Article (Mampiasa ny .article-content CSS) */}
+        {/* --- ETO NY SARIN'NY CAROUSEL --- */}
+        <ImageCarousel images={articleImages[article.slug] || []} />
+
+        {/* Votoatin'ny Article */}
         <div className="article-content">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>
             {article.content}
