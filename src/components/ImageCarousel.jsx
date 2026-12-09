@@ -30,7 +30,7 @@ export default function ImageCarousel({ images }) {
           <div className="absolute inset-0 bg-black/5"></div>
         </div>
       ))}
-        {/* LOGO EO AMBANY HAFA (Watermark) - Tsy misy fonds */
+        {/* LOGO EO AMBANY HAFA (Watermark) - Tsy misy fonds */}
       <div className="absolute top-4 right-4 z-20">
         <img 
           src="/logo.png" // Hamarino tsara fa /logo.png no anaran'ny fichier-nao
