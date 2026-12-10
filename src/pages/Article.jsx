@@ -1,26 +1,25 @@
 import { useParams, Link } from 'react-router-dom';
 import { articles } from '../data/articles';
 import ReviewSchema from '../components/ReviewSchema';
-import ImageCarousel from '../components/ImageCarousel'; // Nampidirina ny Carousel
+import ImageCarousel from '../components/ImageCarousel';
 import { useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-// Eto ianao no mamaritra ny sary ho an'ny article tsirairay
 const articleImages = {
   'make-vs-zapier': [
-    '/images/make-zapier-top10 1.jpg', 
-    '/images/make-zapier-top10 2.jpg',
-    '/images/make-zapier-top10 3.jpg',
-    '/images/make-zapier-top10 4.jpg',
-    '/images/make-zapier-top10 5.jpg'
+    '/images/make-sary-1.jpg', 
+    '/images/make-sary-2.jpg',
+    '/images/make-sary-3.jpg',
+    '/images/make-sary-4.jpg',
+    '/images/make-sary-5.jpg'
   ],
   'speechify-vs-naturalreader': [
-    '/images/speechify-naturalReader 1.jpg',
-    '/images/speechify-naturalReader 2.jpg',
-    '/images/speechify-naturalReader 3.jpg',
-    '/images/speechify-naturalReader 4.jpg',
-    '/images/speechify-naturalReader 5.jpg'
+    '/images/speechify-1.jpg',
+    '/images/speechify-2.jpg',
+    '/images/speechify-3.jpg',
+    '/images/speechify-4.jpg',
+    '/images/speechify-5.jpg'
   ]
 };
 
@@ -43,6 +42,10 @@ export default function Article() {
     );
   }
 
+  // --- FANOVANA: Manala ny lohateny voalohany ao anatin'ny content ---
+  // Ity code ity dia mitady ny andalana manomboka amin'ny "# " ary manala azy io
+  const cleanContent = article.content.replace(/^#\s.*\n?/, '').trim();
+
   return (
     <div className="py-12 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -64,7 +67,7 @@ export default function Article() {
         </Link>
 
         {/* Header (Titre, Catégorie, Date) */}
-        <div className="mb-12 text-center">
+        <div className="mb-10 text-center">
           <span className="text-xs font-semibold text-primary-600 bg-primary-50 px-3 py-1 rounded-full uppercase tracking-wider">
             {article.category}
           </span>
@@ -76,13 +79,13 @@ export default function Article() {
           </p>
         </div>
 
-        {/* --- ETO NY SARIN'NY CAROUSEL --- */}
+        {/* --- SARIN'NY CAROUSEL (Eto ambony, eo ambanin'ny Date) --- */}
         <ImageCarousel images={articleImages[article.slug] || []} />
 
-        {/* Votoatin'ny Article */}
+        {/* Votoatin'ny Article (Nampiasa ny cleanContent tsy misy lohateny) */}
         <div className="article-content">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>
-            {article.content}
+            {cleanContent}
           </ReactMarkdown>
         </div>
         
