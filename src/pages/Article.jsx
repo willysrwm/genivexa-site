@@ -6,22 +6,21 @@ import { useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-// Amboary tsara ny anaran'ny sary eto. 
-// Raha .png no tena extension, ataovy .png. Raha .jpg, ataovy .jpg.
+// --- ETO NY ANARANA MARINA (Raha tsy ovainao ny anarana ao amin'ny GitHub) ---
 const articleImages = {
   'make-vs-zapier': [
-    '/images/make-1.jpg', 
-    '/images/make-2.jpg',
-    '/images/make-3.jpg',
-    '/images/make-4.jpg',
-    '/images/make-5.jpg'
+    '/images/make-zapier-top10%201.jpg', // %20 = espace
+    '/images/make-zapier-top10%202.jpg',
+    '/images/make-zapier-top10%203.jpg',
+    '/images/make-zapier-top10%204.jpg',
+    '/images/make-zapier-top10%205.jpg'
   ],
   'speechify-vs-naturalreader': [
-    '/images/speechify-1.jpg',
-    '/images/speechify-2.jpg',
-    '/images/speechify-3.jpg',
-    '/images/speechify-4.jpg',
-    '/images/speechify-5.jpg'
+    '/images/speechify-naturalReader%201.jpg',
+    '/images/speechify-naturalReader%202.jpg',
+    '/images/speechify-naturalReader%203.jpg',
+    '/images/speechify-naturalReader%204.jpg',
+    '/images/speechify-naturalReader%205.jpg'
   ]
 };
 
@@ -44,10 +43,7 @@ export default function Article() {
     );
   }
 
-  // Manala ny lohateny voalohany ao anatin'ny content
   const cleanContent = article.content.replace(/^#\s.*\n?/, '').trim();
-  
-  // Raiso ny lisitry ny sary
   const currentImages = articleImages[article.slug] || [];
 
   return (
@@ -65,12 +61,10 @@ export default function Article() {
           />
         )}
 
-        {/* Bouton Retour */}
         <Link to="/blog" className="inline-flex items-center text-primary-600 font-semibold hover:text-primary-700 mb-8 transition-colors">
           ← Retour au blog
         </Link>
 
-        {/* Header */}
         <div className="mb-10 text-center">
           <span className="text-xs font-semibold text-primary-600 bg-primary-50 px-3 py-1 rounded-full uppercase tracking-wider">
             {article.category}
@@ -83,36 +77,30 @@ export default function Article() {
           </p>
         </div>
 
-        {/* --- SARIN'NY CAROUSEL --- */}
+        {/* SARY CAROUSEL */}
         {currentImages.length > 0 ? (
           <ImageCarousel images={currentImages} />
         ) : (
-          // Raha tsy misy sary voasoratra, dia aseho ity "placeholder" tsara tarehy ity
           <div className="w-full h-64 md:h-96 bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl mb-10 flex flex-col items-center justify-center border border-emerald-100 shadow-sm">
-            <svg className="w-16 h-16 text-emerald-300 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <svg className="w-16 h-16 text-emerald-300 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
             </svg>
             <span className="text-emerald-700 font-medium">Illustration bientôt disponible</span>
           </div>
         )}
 
-        {/* Votoatin'ny Article */}
+        {/* CONTENT */}
         <div className="article-content">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>
             {cleanContent}
           </ReactMarkdown>
         </div>
         
-        {/* CTA farany */}
         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-          <Link 
-            to="/blog" 
-            className="inline-block bg-primary-600 text-white font-bold py-3 px-8 rounded-xl hover:bg-primary-700 transition duration-300 shadow-md"
-          >
+          <Link to="/blog" className="inline-block bg-primary-600 text-white font-bold py-3 px-8 rounded-xl hover:bg-primary-700 transition duration-300 shadow-md">
             Voir tous les articles
           </Link>
         </div>
-
       </div>
     </div>
   );
