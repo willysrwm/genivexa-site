@@ -43,7 +43,7 @@ export default function Affiliation() {
             Nous nous engageons à :
           </p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Ne recommander que des outils que nous avons testés</strong> ou dont la réputation est solidement établie.</li>
+            <li><strong>Présenter les outils avec prudence</strong>, en distinguant les informations vérifiées, les comparatifs et les retours d'expérience disponibles.</li>
             <li><strong>Rester honnête et transparent</strong> dans nos comparatifs. Nous n'hésitons pas à mentionner les limites ou les inconvénients d'un outil, même si nous en sommes affiliés.</li>
             <li><strong>Identifier clairement les liens d'affiliation</strong> dans nos articles, conformément aux exigences des programmes d'affiliation.</li>
           </ul>
@@ -63,7 +63,7 @@ export default function Affiliation() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Cookies et suivi</h2>
           <p>
-            Les programmes d'affiliation utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. Ces cookies ont une durée de vie variable (généralement 30 à 90 jours) et sont gérés par les plateformes tierces (Impact, PartnerStack, etc.).
+            Les programmes d'affiliation utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. La durée de conservation de ces cookies dépend des conditions propres à chaque programme et est définie par les plateformes tierces.
           </p>
           <p>
             Pour en savoir plus sur notre utilisation des cookies, consultez notre <Link to="/politique-de-confidentialite" className="text-primary-600 underline">Politique de Confidentialité</Link>.
