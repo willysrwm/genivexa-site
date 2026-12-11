@@ -1217,7 +1217,7 @@ L'IA n'est plus un luxe, c'est un **avantage compétitif obligatoire** pour les 
 
 **Vous êtes prêt à gagner 10 heures par semaine ?**
 
-[👉 Essayer Speechify (40% commission pour nous, gratuit pour vous)](https://speechify.com/)
+[👉 Essayer Speechify](https://speechify.com/)
 [👉 Essayer Make gratuitement](https://www.make.com/)
 
 **Une question ? Un doute sur un outil ?** Laissez un commentaire, je réponds personnellement à chaque message.
@@ -3325,12 +3325,12 @@ Si vous vous retrouvez à copier-coller ces prompts tous les jours, vous perdez 
 ### 1. Jasper AI : Le meilleur pour la rédaction en masse
 Si vous devez produire beaucoup de contenu (articles, posts, emails), **Jasper AI** est conçu spécifiquement pour les freelances. Il utilise des templates pré-configurés qui sont en fait des prompts optimisés.
 - **Notre avis :** C'est l'outil le plus complet, mais il est payant.
-- [Essayer Jasper AI gratuitement](https://www.jasper.ai/?fpr=genivexa) (Lien affilié)
+- [Essayer Jasper AI gratuitement](https://www.jasper.ai/) (Lien affilié)
 
 ### 2. Copy.ai : L'alternative abordable
 Moins cher que Jasper, très efficace pour les textes courts (emails, descriptions produits).
 - **Notre avis :** Idéal si vous débutez et que vous avez un petit budget.
-- [Essayer Copy.ai gratuitement](https://copy.ai/?via=genivexa) (Lien affilié)
+- [Essayer Copy.ai gratuitement](https://www.copy.ai/) (Lien affilié)
 
 ### 3. Make (Integromat) : Le vrai secret pour gagner 10h/semaine
 Imaginez que ChatGPT rédige un email, et que Make l'envoie automatiquement à vos clients. C'est possible.
@@ -3538,7 +3538,7 @@ Dans ce guide, je vous présente les **5 meilleurs outils IA** pour automatiser 
 - Multi-modèles IA
 - Interface simple
 
-[👉 Essayer Magai gratuitement](https://magai.co/?via=wilson-martin)
+[👉 Essayer Magai gratuitement](https://magai.co/)
 
 ---
 
@@ -3632,7 +3632,7 @@ Dans ce guide, je vous présente les **5 meilleurs outils IA** pour automatiser 
 - Multi-modèles IA
 - Interface simple
 
-[👉 Essayer Magai gratuitement](https://magai.co/?via=wilson-martin)
+[👉 Essayer Magai gratuitement](https://magai.co/)
 
 ---
 
@@ -3728,8 +3728,8 @@ Une fois le plan validé, vous pouvez rédiger le contenu chapitre par chapitre.
 - **Jasper AI** est conçu pour les contenus longs (livres, articles, ebooks).
 - **Copy.ai** est une alternative plus abordable pour les textes courts.
 
-[👉 Essayer Jasper AI](https://www.jasper.ai/?fpr=genivexa)
-[👉 Essayer Copy.ai](https://copy.ai/?via=genivexa)
+[👉 Essayer Jasper AI](https://www.jasper.ai/)
+[👉 Essayer Copy.ai](https://www.copy.ai/)
 
 ---
 
@@ -3832,9 +3832,8 @@ Plusieurs outils permettent de créer un agent IA sans coder. Voici les trois me
 **Magai** est un assistant IA qui regroupe plusieurs modèles (ChatGPT, Claude, etc.) dans une seule interface. Il permet de créer des agents spécialisés avec un **prompt système personnalisé** et d'y ajouter vos propres documents (PDF, FAQ, etc.).
 
 - **Avantages :** Interface simple, multi-modèles, ajout de documents.
-- **Commission pour nous :** 20% récurrente.
 
-[👉 Essayer Magai gratuitement](https://magai.co/?via=wilson-martin)
+[👉 Essayer Magai gratuitement](https://magai.co/)
 
 ### Option B : Make (Pour les workflows avancés)
 **Make** permet de connecter votre agent IA à vos outils existants (CRM, emailing, Slack...). Vous pouvez par exemple créer un agent qui reçoit un email, l'analyse avec ChatGPT, et envoie une réponse automatique.
