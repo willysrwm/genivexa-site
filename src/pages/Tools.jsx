@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Helmet } from 'react-helmet-async'
 import ToolCard from '../components/ToolCard'
 import { tools } from '../data/tools'
 
@@ -31,6 +32,10 @@ export default function Tools() {
 
   return (
     <div className="py-12">
+      <Helmet>
+        <title>Outils IA : sélection et comparatifs | GeniVexa</title>
+        <meta name="description" content="Explorez notre sélection d'outils IA pour la productivité, la création, le marketing et l'automatisation. Comparez les fonctionnalités et les tarifs." />
+      </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
