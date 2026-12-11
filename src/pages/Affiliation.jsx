@@ -50,18 +50,15 @@ export default function Affiliation() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Quels sont les outils dont nous sommes affiliés ?</h2>
           <p>
-            Voici une liste (non exhaustive) des outils pour lesquels nous avons un programme d'affiliation :
+            À la date de mise à jour, nos partenariats d'affiliation confirmés concernent les outils suivants :
           </p>
           <ul className="list-disc ml-6 space-y-2">
             <li><strong>Systeme.io</strong> (plateforme tout-en-un : site, emailing, funnels)</li>
             <li><strong>Make</strong> (automatisation)</li>
-            <li><strong>Magai</strong> (assistant IA multi-modèles)</li>
             <li><strong>Notta AI</strong> (transcription automatique)</li>
-            <li><strong>Jasper AI</strong> (rédaction IA)</li>
-            <li><strong>Copy.ai</strong> (rédaction IA)</li>
           </ul>
           <p>
-            Cette liste peut évoluer à tout moment. Si vous avez un doute sur un lien spécifique, n'hésitez pas à nous contacter.
+            Nous sommes en cours de candidature auprès d'autres programmes. Les liens vers des outils qui ne figurent pas dans cette liste sont des liens vers leurs sites officiels et ne doivent pas être considérés comme des liens affiliés confirmés.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Cookies et suivi</h2>
