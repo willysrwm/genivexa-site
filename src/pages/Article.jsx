@@ -1,4 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { articles } from '../data/articles';
 import ImageCarousel from '../components/ImageCarousel';
 import { useEffect } from 'react';
@@ -46,7 +47,12 @@ export default function Article() {
   const currentImages = articleImages[article.slug] || [];
 
   return (
-    <div className="py-12 bg-white">
+    <>
+      <Helmet>
+        <title>{article.title} | GeniVexa</title>
+        <meta name="description" content={article.excerpt} />
+      </Helmet>
+      <div className="py-12 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <Link to="/blog" className="inline-flex items-center text-primary-600 font-semibold hover:text-primary-700 mb-8 transition-colors">
@@ -90,6 +96,7 @@ export default function Article() {
           </Link>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }
