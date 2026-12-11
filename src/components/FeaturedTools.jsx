@@ -30,7 +30,7 @@ export default function FeaturedTools() {
         {/* Grille des outils mis en avant */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {featuredTools.map((tool, index) => (
-            <Link
+            <div
               key={tool.id}
               to="/outils"
               className="group relative bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-2 border-emerald-300 hover:border-emerald-500"
@@ -88,7 +88,7 @@ export default function FeaturedTools() {
                   Essayer gratuitement →
                 </a>
               </div>
-            </Link>
+            </div>
           ))}
         </div>
 
