@@ -71,7 +71,7 @@ export default function Affiliation() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">6. Contact</h2>
           <p>
-            Si vous avez des questions concernant notre politique d'affiliation, vous pouvez nous contacter à : <strong>contact@genivexa.com</strong>
+            Si vous avez des questions concernant notre politique d'affiliation, vous pouvez nous contacter à : <strong>genius.biz.company@gmail.com</strong>
           </p>
         </div>
       </article>
