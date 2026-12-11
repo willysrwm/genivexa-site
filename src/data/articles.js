@@ -3325,12 +3325,12 @@ Si vous vous retrouvez à copier-coller ces prompts tous les jours, vous perdez 
 ### 1. Jasper AI : Le meilleur pour la rédaction en masse
 Si vous devez produire beaucoup de contenu (articles, posts, emails), **Jasper AI** est conçu spécifiquement pour les freelances. Il utilise des templates pré-configurés qui sont en fait des prompts optimisés.
 - **Notre avis :** C'est l'outil le plus complet, mais il est payant.
-- [Essayer Jasper AI gratuitement](https://www.jasper.ai/) (Lien affilié)
+- [Essayer Jasper AI gratuitement](https://www.jasper.ai/)
 
 ### 2. Copy.ai : L'alternative abordable
 Moins cher que Jasper, très efficace pour les textes courts (emails, descriptions produits).
 - **Notre avis :** Idéal si vous débutez et que vous avez un petit budget.
-- [Essayer Copy.ai gratuitement](https://www.copy.ai/) (Lien affilié)
+- [Essayer Copy.ai gratuitement](https://www.copy.ai/)
 
 ### 3. Make (Integromat) : Le vrai secret pour gagner 10h/semaine
 Imaginez que ChatGPT rédige un email, et que Make l'envoie automatiquement à vos clients. C'est possible.
@@ -3534,7 +3534,6 @@ Dans ce guide, je vous présente les **5 meilleurs outils IA** pour automatiser 
 **Pourquoi c'est utile pour la prospection :** Vous pouvez lui donner le profil d'un prospect et lui demander de rédiger un email sur mesure. C'est un gain de temps énorme par rapport à la rédaction manuelle.
 
 **Points forts :**
-- 20% de commission récurrente (pour nous)
 - Multi-modèles IA
 - Interface simple
 
@@ -3628,7 +3627,6 @@ Dans ce guide, je vous présente les **5 meilleurs outils IA** pour automatiser 
 **Pourquoi c'est utile pour les réseaux sociaux :** Vous pouvez lui demander de générer 10 idées de posts Instagram ou LinkedIn en un clic.
 
 **Points forts :**
-- 20% de commission récurrente (pour nous)
 - Multi-modèles IA
 - Interface simple
 
