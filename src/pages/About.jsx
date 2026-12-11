@@ -1,6 +1,11 @@
+import { Helmet } from 'react-helmet-async'
 export default function About() {
   return (
     <div className="py-12">
+      <Helmet>
+        <title>À propos de GeniVexa | Notre mission</title>
+        <meta name="description" content="Découvrez GeniVexa, un guide indépendant dédié aux outils d'intelligence artificielle, à la productivité et à l'automatisation." />
+      </Helmet>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 text-center">
           À propos de GeniVexa
