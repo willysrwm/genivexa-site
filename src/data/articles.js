@@ -2477,14 +2477,13 @@ Dans ce guide complet, je vous présente **7 méthodes concrètes** pour génér
 
 **Comment démarrer** :
 1. Créez un **blog** ou une **chaîne YouTube**
-2. Inscrivez-vous aux **programmes d'affiliation** (Jasper, Speechify, Make...)
+2. Inscrivez-vous aux programmes d'affiliation adaptés à votre activité, après avoir vérifié leurs conditions.
 3. Rédigez des **comparatifs honnêtes**
-4. Touchez **20-40 % de commission** par vente
+4. Les commissions varient selon le programme, le produit et les conditions en vigueur.
 
 **Outils recommandés** :
-- **Speechify** (40 % récurrent)
 - **Programmes d'affiliation d'outils IA** : vérifiez toujours les conditions et les taux directement auprès de chaque éditeur.
-- **Make** (20 % récurrent)
+- **Make**, **Notta AI** et **Systeme.io** : programmes partenaires confirmés par GeniVexa.
 
 **Revenus potentiels** :
 - Débutant : **100-500 €/mois**
