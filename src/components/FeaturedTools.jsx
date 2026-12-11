@@ -32,7 +32,6 @@ export default function FeaturedTools() {
           {featuredTools.map((tool, index) => (
             <div
               key={tool.id}
-              to="/outils"
               className="group relative bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-2 border-emerald-300 hover:border-emerald-500"
               style={{
                 animation: `glow 2s ease-in-out infinite alternate`,
