@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 import ToolCard from '../components/ToolCard'
 import { tools } from '../data/tools'
 import { articles } from '../data/articles'
@@ -14,6 +15,10 @@ export default function Home() {
 
   return (
     <div>
+      <Helmet>
+        <title>GeniVexa | Outils IA et automatisation pour entrepreneurs</title>
+        <meta name="description" content="Découvrez et comparez les meilleurs outils IA et solutions d'automatisation pour freelances, entrepreneurs et petites entreprises." />
+      </Helmet>
       {/* NY GALLERY NO EFA MISY NY HERO AO ANATINY */}
       <DynamicGallery />
       
