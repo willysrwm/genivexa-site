@@ -318,6 +318,7 @@ export const tools = [
     description: "Transcrivez automatiquement vos réunions, interviews et podcasts en texte. L'IA qui révolutionne la prise de notes.",
     features: ["Transcription IA", "Résumés auto", "99% précision"],
     pricing: "Gratuit / À partir de $8.99/mois",
+    isAffiliate: true,
     affiliateLink: "https://ypetp.com/g/7gbdp8tygu678588d05ff50bb56640/"
   },
 
@@ -392,6 +393,7 @@ export const tools = [
     description: "Automatisation visuelle puissante. Alternative à Zapier plus flexible.",
     features: ["Sans code", "1000+ intégrations", "Scénarios visuels"],
     pricing: "Gratuit / $9/mois",
+    isAffiliate: true,
     affiliateLink: "https://www.make.com/en/register?pc=genivexa"
   },
   {
@@ -538,6 +540,7 @@ export const tools = [
     description: "Plateforme tout-en-un pour créer funnels, emails, formations et automatisations. L'alternative gratuite à ClickFunnels.",
     features: ["Funnels illimités", "Email marketing", "Plan gratuit à vie"],
     pricing: "Gratuit / À partir de $27/mois",
+    isAffiliate: true,
     affiliateLink: "https://systeme.io/fr?sa=sa0004318256e8f4bb16df8d117c373643e20b793694"
   },
   {
