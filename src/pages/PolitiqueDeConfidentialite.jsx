@@ -105,7 +105,7 @@ export default function PolitiqueDeConfidentialite() {
             <li><strong>Droit d'opposition</strong> : refuser le traitement de vos données.</li>
           </ul>
           <p>
-            Pour exercer ces droits, contactez-nous à : <strong>contact@genivexa.com</strong>
+            Pour exercer ces droits, contactez-nous à : <strong>genius.biz.company@gmail.com</strong>
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">7. Conservation de vos données</h2>
@@ -128,7 +128,7 @@ export default function PolitiqueDeConfidentialite() {
           <h2 className="text-2xl font-bold text-gray-900 mt-10">10. Contact</h2>
           <p>Pour toute question concernant cette Politique de Confidentialité, vous pouvez nous contacter :</p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Email</strong> : contact@genivexa.com</li>
+            <li><strong>Email</strong> : genius.biz.company@gmail.com</li>
             <li><strong>Site web</strong> : <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a></li>
           </ul>
         </div>
