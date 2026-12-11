@@ -37,7 +37,7 @@ export default function ImageCarousel({ images }) {
           alt="GeniVexa Logo" 
           className="h-10 md:h-12 w-auto object-contain drop-shadow-md" 
         />
-      </div>>
+      </div>
 
       {/* Teboka (dots) eo ambany */}
       <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2 z-20">
