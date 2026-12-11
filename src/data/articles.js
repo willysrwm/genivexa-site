@@ -2483,7 +2483,7 @@ Dans ce guide complet, je vous présente **7 méthodes concrètes** pour génér
 
 **Outils recommandés** :
 - **Speechify** (40 % récurrent)
-- **Jasper AI** (30 % récurrent)
+- **Programmes d'affiliation d'outils IA** : vérifiez toujours les conditions et les taux directement auprès de chaque éditeur.
 - **Make** (20 % récurrent)
 
 **Revenus potentiels** :
@@ -3429,7 +3429,7 @@ Contrairement à ClickFunnels ou Kartra qui coûtent plus de 100€/mois, System
 Vous n'avez pas besoin de payer un outil d'emailing séparé (comme Brevo ou Mailchimp) au début. Systeme.io gère l'envoi d'emails automatiques dès qu'un client s'inscrit. C'est le "couteau suisse" du marketing digital.
 
 ### 3. Le programme d'affiliation (60% à vie !)
-Si vous aimez l'outil, vous pouvez le recommander. Systeme.io offre l'une des meilleures commissions du marché : **60% de commission récurrente à vie**. C'est ce qui m'a convaincu de l'utiliser pour mes propres projets.
+Si vous souhaitez recommander l'outil, consultez les conditions en vigueur dans votre espace partenaire Systeme.io : les taux et modalités d'affiliation peuvent évoluer.
 
 ---
 
