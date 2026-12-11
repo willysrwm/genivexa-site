@@ -23,7 +23,7 @@ export default function FeaturedTools() {
             Nos outils <span className="text-emerald-600">coup de cœur</span> 2026
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Les 3 outils que nous utilisons personnellement chaque jour. Testés, approuvés, recommandés.
+            Une sélection de trois outils partenaires pour la productivité et l'automatisation.
           </p>
         </div>
 
@@ -77,15 +77,20 @@ export default function FeaturedTools() {
                 <span className="text-sm font-semibold text-emerald-600">
                   {tool.pricing}
                 </span>
-                <a
-                  href={tool.affiliateLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={(e) => e.stopPropagation()}
-                  className="bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-bold px-5 py-2 rounded-xl hover:shadow-lg transition-all transform hover:scale-105 text-sm"
-                >
-                  Essayer gratuitement →
-                </a>
+                <div className="flex flex-col items-end gap-1">
+                  {tool.isAffiliate && (
+                    <span className="text-[11px] text-gray-500">Lien affilié</span>
+                  )}
+                  <a
+                    href={tool.affiliateLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-bold px-5 py-2 rounded-xl hover:shadow-lg transition-all transform hover:scale-105 text-sm"
+                  >
+                    Essayer gratuitement →
+                  </a>
+                </div>
               </div>
             </div>
           ))}
