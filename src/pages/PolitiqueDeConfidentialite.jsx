@@ -71,7 +71,7 @@ export default function PolitiqueDeConfidentialite() {
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6">3.1 Cookies d'affiliation</h3>
           <p>
-            Les programmes d'affiliation (Systeme.io, Make, Magai, etc.) utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. Ces cookies ont une durée de vie variable (généralement 30 à 90 jours) et sont gérés par les plateformes tierces.
+            Les programmes d'affiliation actuellement confirmés (Systeme.io, Make et Notta AI) utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. Ces cookies ont une durée de vie variable (généralement 30 à 90 jours) et sont gérés par les plateformes tierces.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6">3.2 Gestion des cookies</h3>
