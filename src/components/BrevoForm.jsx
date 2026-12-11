@@ -83,7 +83,7 @@ export default function BrevoForm() {
             Demande envoyée
           </h3>
           <p style={{ fontSize: '15px', lineHeight: '1.6', color: '#047857' }}>
-            Votre demande a été transmise au formulaire Brevo. Comme sa réponse ne peut pas être vérifiée depuis cette page,
+            Votre navigateur a envoyé la demande au formulaire Brevo. Comme sa réponse ne peut pas être vérifiée depuis cette page,
             cette étape ne confirme pas à elle seule votre inscription. Vérifiez votre boîte mail (et les spams) pour savoir si
             votre inscription et l’envoi du guide <strong>"10 Prompts ChatGPT pour Freelances"</strong> ont bien été pris en compte.
           </p>
