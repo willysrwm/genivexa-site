@@ -23,7 +23,7 @@ export default function MentionsLegales() {
             Le site <strong>GeniVexa</strong> est édité par :<br />
             <strong>Nom :</strong> Wilson M. (GeniVexa)<br />
             <strong>Statut :</strong> Entrepreneur digital<br />
-            <strong>Email :</strong> genius.biz.company.com<br />
+            <strong>Email :</strong> genius.biz.company@gmail.com<br />
             <strong>Site web :</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>
           </p>
 
