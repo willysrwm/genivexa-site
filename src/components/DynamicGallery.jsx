@@ -41,7 +41,7 @@ export default function DynamicGallery() {
     setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length)
   }
 
-  if (loading) return <div className="text-center py-10 text-gray-500">Loading gallery...</div>
+  if (loading) return <div className="text-center py-10 text-gray-500">Chargement de la galerie...</div>
   if (images.length === 0) return null
 
   return (
@@ -66,7 +66,7 @@ export default function DynamicGallery() {
       {/* CONTENU (TITRE ET BOUTONS) */}
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <span className="inline-block bg-primary-100/20 backdrop-blur text-primary-100 font-semibold px-4 py-2 rounded-full text-sm mb-6">
-          🚀 +50 outils IA testés et approuvés
+          🚀 +50 outils IA à découvrir
         </span>
         <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
           Automatisez votre business avec les{' '}
