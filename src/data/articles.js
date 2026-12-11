@@ -209,7 +209,6 @@ L'automatisation n'est plus un luxe, c'est une nécessité pour tout business en
 
 ---
 
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
   },
   {
@@ -438,7 +437,6 @@ Vous avez des questions ? Laissez un commentaire ci-dessous, je réponds personn
 ---
 
 *Article mis à jour le 15 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
   },
   {
@@ -637,7 +635,6 @@ Oui, les deux supportent le **français**.
 ---
 
 *Article mis à jour le 15 septembre 2026.*
-*Certains liens sont des liens d'affiliation.*
     `
   },
   {
@@ -890,7 +887,6 @@ Pour être dans ce top 10, chaque outil devait respecter :
 | Leonardo AI | Image | 150 jetons/jour | [Essayer](https://leonardo.ai/) |
 | Descript | Vidéo | 1h/mois | [Essayer](https://descript.com/) |
 
-*Cliquez sur "Essayer" pour accéder directement à l'outil. Certains liens sont des liens d'affiliation.*
 
 ---
 
@@ -949,7 +945,6 @@ Vous n'avez **aucune excuse** pour ne pas tester l'IA. Ces 10 outils sont gratui
 ---
 
 *Article mis à jour le 15 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
    },
   {
@@ -1225,7 +1220,6 @@ L'IA n'est plus un luxe, c'est un **avantage compétitif obligatoire** pour les 
 ---
 
 *Article mis à jour le 15 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
   },
   {
@@ -1494,7 +1488,6 @@ ChatGPT et Claude sont les **deux meilleures IA conversationnelles** de 2026. Le
 ---
 
 *Article mis à jour le 18 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
   },
   {
@@ -1790,7 +1783,6 @@ Créer un logo professionnel **gratuit** avec Canva AI, c'est possible en **moin
 ---
 
 *Article mis à jour le 18 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
   },
   {
@@ -2083,7 +2075,6 @@ Ollama est **une révolution** pour tous ceux qui veulent :
 ---
 
 *Article mis à jour le 18 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
    },
   {
@@ -2357,7 +2348,6 @@ Midjourney et DALL-E sont **les deux meilleurs générateurs d'images IA** de 20
 ---
 
 *Article mis à jour le 18 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
   },
   {
@@ -2660,7 +2650,6 @@ L'IA a créé une **opportunité historique** pour générer des revenus. Mais *
 ---
 
 *Article mis à jour le 18 septembre 2026.*
-*Certains liens de cet article sont des liens d'affiliation. Si vous souscrivez via ces liens, je peux percevoir une commission sans frais supplémentaires pour vous.*
     `
     },
   {
