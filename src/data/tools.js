@@ -546,7 +546,7 @@ export const tools = [
     icon: "🤖",
     category: "Chatbots & Assistants",
     description: "Assistant IA tout-en-un pour créer du contenu, automatiser les tâches et booster votre productivité.",
-    features: ["20% commission récurrente", "Sans code", "Multi-modèles IA"],
+    features: ["Sans code", "Multi-modèles IA", "Plusieurs modèles IA"],
     pricing: "Gratuit / À partir de 19$/mois",
     affiliateLink: "https://magai.co/"
   }
