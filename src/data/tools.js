@@ -162,7 +162,7 @@ export const tools = [
     icon: "🤖",
     category: "Chatbots & Assistants",
     description: "L'assistant IA le plus populaire au monde. Réponses instantanées, créativité infinie.",
-    features: ["GPT-5", "Analyse images", "Plugins"],
+    features: ["Modèle IA récent", "Analyse d’images", "Outils et intégrations"],
     pricing: "Gratuit / $20/mois",
     affiliateLink: "https://chat.openai.com/"
   },
@@ -316,7 +316,7 @@ export const tools = [
     icon: "📝",
     category: "Productivité",
     description: "Transcrivez automatiquement vos réunions, interviews et podcasts en texte. L'IA qui révolutionne la prise de notes.",
-    features: ["Transcription IA", "Résumés auto", "99% précision"],
+    features: ["Transcription IA", "Résumés automatiques", "Export des transcriptions"],
     pricing: "Gratuit / À partir de $8.99/mois",
     isAffiliate: true,
     affiliateLink: "https://ypetp.com/g/7gbdp8tygu678588d05ff50bb56640/"
