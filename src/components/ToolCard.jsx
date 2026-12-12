@@ -1,11 +1,15 @@
 const categoryLabels = {
-  Automatisation: 'Automation',
+  'Code & Développement': 'Code & development',
+  'Design & Image': 'Design & images',
+  'Vidéo & Audio': 'Video & audio',
+  'Chatbots & Assistants': 'AI assistants',
+  'Marketing & Vente': 'Marketing & sales',
+  'Rédaction IA': 'AI writing',
   Productivité: 'Productivity',
-  Création: 'Content creation',
-  'Création de contenu': 'Content creation',
-  Gestion: 'Management',
-  'Réseaux sociaux': 'Social media',
-  Vidéo: 'Video',
+  'SEO & Contenu': 'SEO & content',
+  Automatisation: 'Automation',
+  'Finance & Compta': 'Finance & accounting',
+  Éducation: 'Learning',
 }
 
 export default function ToolCard({ tool }) {
@@ -32,14 +36,14 @@ export default function ToolCard({ tool }) {
       <div className="flex items-center justify-between pt-4 border-t border-gray-100">
         <span className="text-sm font-semibold text-primary-600">{tool.pricing}</span>
         <div className="flex flex-col items-end gap-1">
-          {tool.isAffiliate && <span className="text-[11px] text-gray-500">Affiliate link</span>}
+          {tool.isAffiliate && <span className="text-[11px] text-gray-500">Partner link</span>}
           <a
             href={tool.affiliateLink}
             target="_blank"
             rel={tool.isAffiliate ? 'noopener noreferrer sponsored' : 'noopener noreferrer'}
             className="text-sm font-semibold text-white bg-primary-500 hover:bg-primary-600 px-4 py-2 rounded-lg transition-colors"
           >
-            Visit →
+            Visit provider <span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
