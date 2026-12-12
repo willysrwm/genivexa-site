@@ -168,6 +168,11 @@ export default function SolutionFinder() {
           <p className="text-xs text-gray-500 mt-2">
             Some links may earn GeniVexa a commission at no extra cost to you. Commercial relationships do not determine evidence status or shortlist placement.
           </p>
+          <p className="text-sm mt-4">
+            <Link to="/testing-methodology" className="font-semibold text-emerald-700 hover:text-emerald-900">
+              Read our full testing methodology and evidence requirements →
+            </Link>
+          </p>
         </section>
       </div>
     </main>
