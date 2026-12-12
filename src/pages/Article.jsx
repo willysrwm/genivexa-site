@@ -67,7 +67,7 @@ export default function Article() {
             {article.title}
           </h1>
           <p className="text-gray-500 font-medium">
-            {article.date} • {article.readTime} de lecture • By {article.author}
+            {article.date} • {article.readTime} read • By {article.author}
           </p>
         </div>
 
