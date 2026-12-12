@@ -45,7 +45,7 @@ export default function PolitiqueDeConfidentialite() {
             <li><strong>Source de trafic</strong> (moteur de recherche, réseaux sociaux, etc.)</li>
           </ul>
           <p>
-            Ces données sont collectées via des outils d'analyse (Google Analytics) et sont utilisées uniquement pour améliorer l'expérience utilisateur.
+            Google Analytics est chargé uniquement après votre accord explicite via le bandeau de préférences. Si vous refusez, cet outil de mesure reste désactivé. Vous pouvez modifier votre choix à tout moment grâce au lien « Préférences cookies » situé en bas de page.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Comment nous utilisons vos informations</h2>
@@ -76,14 +76,14 @@ export default function PolitiqueDeConfidentialite() {
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6">3.2 Gestion des cookies</h3>
           <p>
-            Vous pouvez <strong>refuser les cookies</strong> via les paramètres de votre navigateur. Cependant, le refus de certains cookies peut affecter votre expérience sur le site.
+            Vous pouvez accepter ou refuser les statistiques dans le bandeau affiché lors de votre première visite. Votre choix est conservé dans le stockage local de votre navigateur et peut être modifié à tout moment via le lien « Préférences cookies » en pied de page. Les cookies déposés par des sites tiers après un clic sur leurs liens restent soumis aux politiques de ces sites.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Partage de vos données</h2>
           <p>Nous ne partageons vos données qu'avec :</p>
           <ul className="list-disc ml-6 space-y-2">
             <li><strong>Brevo</strong> (notre plateforme d'emailing) : pour l'envoi de la newsletter et du guide.</li>
-            <li><strong>Google Analytics</strong> : pour l'analyse du trafic (données anonymisées).</li>
+            <li><strong>Google Analytics</strong> : pour l'analyse de fréquentation, uniquement après votre consentement.</li>
             <li><strong>Les programmes d'affiliation</strong> : uniquement si vous cliquez sur leurs liens et effectuez un achat.</li>
           </ul>
 
