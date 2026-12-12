@@ -120,6 +120,7 @@ export default function SolutionFinder() {
                       <span className="text-xs font-medium rounded-full bg-gray-100 text-gray-600 px-3 py-1">{tool.category}</span>
                     </div>
                     <h3 className="text-lg font-bold text-gray-900">{tool.name}</h3>
+                    <p className="text-xs font-semibold text-amber-700 mt-2">Directory match · Independent testing pending</p>
                     <p className="text-sm text-gray-600 mt-2 flex-grow">{description}</p>
                     {features.length > 0 && (
                       <ul className="mt-4 flex flex-wrap gap-2" aria-label={`Listed features for ${tool.name}`}>
@@ -150,15 +151,24 @@ export default function SolutionFinder() {
           )}
         </section>
 
-        <aside className="mt-10 rounded-xl bg-gray-50 border border-gray-200 p-5 text-sm text-gray-600">
-          <h2 className="font-semibold text-gray-900 mb-2">How this finder works — and what it does not claim</h2>
-          <p>
-            This is a guided, category-based shortlist, not an AI diagnosis or an independently tested ranking. It groups existing directory entries by the type of challenge they may help address. A listing is not an endorsement: features, pricing, availability, data practices and suitability must be checked with each provider before you decide.
+        <section aria-labelledby="evidence-heading" className="mt-10 rounded-xl bg-gray-50 border border-gray-200 p-5 sm:p-6">
+          <h2 id="evidence-heading" className="font-bold text-gray-900 text-lg mb-2">Our evidence standard</h2>
+          <p className="text-sm text-gray-600 mb-4">
+            We distinguish discovery from evaluation. A tool only earns a tested or validated label after documented practical checks; commercial partnerships never buy a higher evidence status.
           </p>
-          <p className="mt-2">
-            Some links may earn GeniVexa a commission at no extra cost to you. Commercial relationships do not determine the shortlist.
+          <ol className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">1. Listed</strong><span className="text-gray-600">Identified and recorded in our directory.</span></li>
+            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">2. Evaluated</strong><span className="text-gray-600">Features, pricing, terms and limitations reviewed.</span></li>
+            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">3. Tested</strong><span className="text-gray-600">Practical tests performed and documented under stated conditions.</span></li>
+            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">4. Validated</strong><span className="text-gray-600">Results checked against a defined use case and success criteria.</span></li>
+          </ol>
+          <p className="text-xs text-gray-500 mt-4">
+            The entries shown above are preliminary directory matches. Independent testing has not yet been established for these listings. This finder is a guided category shortlist, not an AI diagnosis or a tested ranking. Verify current features, prices, availability, data practices and suitability with each provider.
           </p>
-        </aside>
+          <p className="text-xs text-gray-500 mt-2">
+            Some links may earn GeniVexa a commission at no extra cost to you. Commercial relationships do not determine evidence status or shortlist placement.
+          </p>
+        </section>
       </div>
     </main>
   )
