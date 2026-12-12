@@ -23,16 +23,15 @@ export default function FeaturedTools() {
             Nos outils <span className="text-emerald-600">coup de cœur</span> 2026
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Les 3 outils que nous utilisons personnellement chaque jour. Testés, approuvés, recommandés.
+            Une sélection de trois outils partenaires pour la productivité et l'automatisation.
           </p>
         </div>
 
         {/* Grille des outils mis en avant */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {featuredTools.map((tool, index) => (
-            <Link
+            <div
               key={tool.id}
-              to="/outils"
               className="group relative bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-2 border-emerald-300 hover:border-emerald-500"
               style={{
                 animation: `glow 2s ease-in-out infinite alternate`,
@@ -78,17 +77,22 @@ export default function FeaturedTools() {
                 <span className="text-sm font-semibold text-emerald-600">
                   {tool.pricing}
                 </span>
-                <a
-                  href={tool.affiliateLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={(e) => e.stopPropagation()}
-                  className="bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-bold px-5 py-2 rounded-xl hover:shadow-lg transition-all transform hover:scale-105 text-sm"
-                >
-                  Essayer gratuitement →
-                </a>
+                <div className="flex flex-col items-end gap-1">
+                  {tool.isAffiliate && (
+                    <span className="text-[11px] text-gray-500">Lien affilié</span>
+                  )}
+                  <a
+                    href={tool.affiliateLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-bold px-5 py-2 rounded-xl hover:shadow-lg transition-all transform hover:scale-105 text-sm"
+                  >
+                    Essayer gratuitement →
+                  </a>
+                </div>
               </div>
-            </Link>
+            </div>
           ))}
         </div>
 

@@ -43,30 +43,27 @@ export default function Affiliation() {
             Nous nous engageons à :
           </p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Ne recommander que des outils que nous avons testés</strong> ou dont la réputation est solidement établie.</li>
+            <li><strong>Présenter les outils avec prudence</strong>, en distinguant les informations vérifiées, les comparatifs et les retours d'expérience disponibles.</li>
             <li><strong>Rester honnête et transparent</strong> dans nos comparatifs. Nous n'hésitons pas à mentionner les limites ou les inconvénients d'un outil, même si nous en sommes affiliés.</li>
             <li><strong>Identifier clairement les liens d'affiliation</strong> dans nos articles, conformément aux exigences des programmes d'affiliation.</li>
           </ul>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Quels sont les outils dont nous sommes affiliés ?</h2>
           <p>
-            Voici une liste (non exhaustive) des outils pour lesquels nous avons un programme d'affiliation :
+            À la date de mise à jour, nos partenariats d'affiliation confirmés concernent les outils suivants :
           </p>
           <ul className="list-disc ml-6 space-y-2">
             <li><strong>Systeme.io</strong> (plateforme tout-en-un : site, emailing, funnels)</li>
             <li><strong>Make</strong> (automatisation)</li>
-            <li><strong>Magai</strong> (assistant IA multi-modèles)</li>
             <li><strong>Notta AI</strong> (transcription automatique)</li>
-            <li><strong>Jasper AI</strong> (rédaction IA)</li>
-            <li><strong>Copy.ai</strong> (rédaction IA)</li>
           </ul>
           <p>
-            Cette liste peut évoluer à tout moment. Si vous avez un doute sur un lien spécifique, n'hésitez pas à nous contacter.
+            Nous sommes en cours de candidature auprès d'autres programmes. Les liens vers des outils qui ne figurent pas dans cette liste sont des liens vers leurs sites officiels et ne doivent pas être considérés comme des liens affiliés confirmés.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Cookies et suivi</h2>
           <p>
-            Les programmes d'affiliation utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. Ces cookies ont une durée de vie variable (généralement 30 à 90 jours) et sont gérés par les plateformes tierces (Impact, PartnerStack, etc.).
+            Les programmes d'affiliation utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. La durée de conservation de ces cookies dépend des conditions propres à chaque programme et est définie par les plateformes tierces.
           </p>
           <p>
             Pour en savoir plus sur notre utilisation des cookies, consultez notre <Link to="/politique-de-confidentialite" className="text-primary-600 underline">Politique de Confidentialité</Link>.

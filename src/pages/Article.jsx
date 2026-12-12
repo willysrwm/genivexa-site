@@ -1,6 +1,6 @@
 import { useParams, Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { articles } from '../data/articles';
-import ReviewSchema from '../components/ReviewSchema';
 import ImageCarousel from '../components/ImageCarousel';
 import { useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
@@ -47,20 +47,14 @@ export default function Article() {
   const currentImages = articleImages[article.slug] || [];
 
   return (
-    <div className="py-12 bg-white">
+    <>
+      <Helmet>
+        <title>{article.title} | GeniVexa</title>
+        <meta name="description" content={article.excerpt} />
+      </Helmet>
+      <div className="py-12 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* SEO SCHEMA */}
-        {article.slug === 'make-vs-zapier' && (
-          <ReviewSchema 
-            toolName="Make (Integromat)"
-            ratingValue="4.8"
-            reviewCount="1250"
-            description="Make est plus puissant et moins cher que Zapier."
-            affiliateUrl="https://www.make.com/en/register?pc=genivexa"
-          />
-        )}
-
         <Link to="/blog" className="inline-flex items-center text-primary-600 font-semibold hover:text-primary-700 mb-8 transition-colors">
           ← Retour au blog
         </Link>
@@ -102,6 +96,7 @@ export default function Article() {
           </Link>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

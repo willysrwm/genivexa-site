@@ -45,7 +45,7 @@ export default function PolitiqueDeConfidentialite() {
             <li><strong>Source de trafic</strong> (moteur de recherche, réseaux sociaux, etc.)</li>
           </ul>
           <p>
-            Ces données sont collectées via des outils d'analyse (Google Analytics) et sont utilisées uniquement pour améliorer l'expérience utilisateur.
+            Google Analytics est chargé uniquement après votre accord explicite via le bandeau de préférences. Si vous refusez, cet outil de mesure reste désactivé. Vous pouvez modifier votre choix à tout moment grâce au lien « Préférences cookies » situé en bas de page.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Comment nous utilisons vos informations</h2>
@@ -71,19 +71,19 @@ export default function PolitiqueDeConfidentialite() {
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6">3.1 Cookies d'affiliation</h3>
           <p>
-            Les programmes d'affiliation (Systeme.io, Make, Magai, etc.) utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. Ces cookies ont une durée de vie variable (généralement 30 à 90 jours) et sont gérés par les plateformes tierces.
+            Les programmes d'affiliation actuellement confirmés (Systeme.io, Make et Notta AI) utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. La durée de conservation de ces cookies dépend des conditions propres à chaque programme et est définie par les plateformes tierces.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6">3.2 Gestion des cookies</h3>
           <p>
-            Vous pouvez <strong>refuser les cookies</strong> via les paramètres de votre navigateur. Cependant, le refus de certains cookies peut affecter votre expérience sur le site.
+            Vous pouvez accepter ou refuser les statistiques dans le bandeau affiché lors de votre première visite. Votre choix est conservé dans le stockage local de votre navigateur et peut être modifié à tout moment via le lien « Préférences cookies » en pied de page. Les cookies déposés par des sites tiers après un clic sur leurs liens restent soumis aux politiques de ces sites.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Partage de vos données</h2>
           <p>Nous ne partageons vos données qu'avec :</p>
           <ul className="list-disc ml-6 space-y-2">
             <li><strong>Brevo</strong> (notre plateforme d'emailing) : pour l'envoi de la newsletter et du guide.</li>
-            <li><strong>Google Analytics</strong> : pour l'analyse du trafic (données anonymisées).</li>
+            <li><strong>Google Analytics</strong> : pour l'analyse de fréquentation, uniquement après votre consentement.</li>
             <li><strong>Les programmes d'affiliation</strong> : uniquement si vous cliquez sur leurs liens et effectuez un achat.</li>
           </ul>
 
@@ -91,7 +91,7 @@ export default function PolitiqueDeConfidentialite() {
           <p>Nous mettons en œuvre des mesures de sécurité raisonnables pour protéger vos données :</p>
           <ul className="list-disc ml-6 space-y-2">
             <li><strong>Cryptage SSL</strong> (HTTPS) sur l'ensemble du site.</li>
-            <li><strong>Stockage sécurisé</strong> de vos informations sur Brevo (conforme RGPD).</li>
+            <li><strong>Stockage par Brevo</strong> : les données transmises sont traitées selon les conditions et mesures de sécurité de ce prestataire.</li>
             <li><strong>Accès restreint</strong> à vos données (uniquement l'administrateur du site).</li>
           </ul>
 
@@ -105,7 +105,7 @@ export default function PolitiqueDeConfidentialite() {
             <li><strong>Droit d'opposition</strong> : refuser le traitement de vos données.</li>
           </ul>
           <p>
-            Pour exercer ces droits, contactez-nous à : <strong>contact@genivexa.com</strong>
+            Pour exercer ces droits, contactez-nous à : <strong>genius.biz.company@gmail.com</strong>
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">7. Conservation de vos données</h2>
@@ -128,7 +128,7 @@ export default function PolitiqueDeConfidentialite() {
           <h2 className="text-2xl font-bold text-gray-900 mt-10">10. Contact</h2>
           <p>Pour toute question concernant cette Politique de Confidentialité, vous pouvez nous contacter :</p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Email</strong> : genius.biz.company.com</li>
+            <li><strong>Email</strong> : genius.biz.company@gmail.com</li>
             <li><strong>Site web</strong> : <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a></li>
           </ul>
         </div>

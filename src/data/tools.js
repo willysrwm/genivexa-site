@@ -8,7 +8,7 @@ export const tools = [
     description: "L'assistant IA de GitHub qui complète ton code en temps réel. Gagne 55% de vitesse sur tes projets.",
     features: ["Autocomplétion IA", "Support 20+ langages", "Intégration VS Code"],
     pricing: "À partir de $10/mois",
-   affiliateLink: "https://www.make.com/en/register?pc=genivexa"
+   affiliateLink: "https://github.com/features/copilot"
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ export const tools = [
     description: "L'éditeur de code IA qui comprend tout ton projet. Alternative révolutionnaire à VS Code.",
     features: ["Chat IA contextuel", "Édition multi-fichiers", "GPT-4 intégré"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://cursor.sh/?ref=genivexa"
+    affiliateLink: "https://cursor.sh/"
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ export const tools = [
     description: "Complétion de code IA respectueuse de la vie privée, entraînée sur du code open-source.",
     features: ["100% privé", "Tous IDE", "Complétion ligne"],
     pricing: "Gratuit / $12/mois",
-    affiliateLink: "https://tabnine.com/?ref=genivexa"
+    affiliateLink: "https://tabnine.com/"
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ export const tools = [
     description: "Assistant de code IA 100% gratuit pour développeurs individuels. Alternative à Copilot.",
     features: ["Gratuit à vie", "70+ langages", "Tous IDE"],
     pricing: "Gratuit",
-    affiliateLink: "https://codeium.com/?ref=genivexa"
+    affiliateLink: "https://codeium.com/"
   },
   {
     id: 5,
@@ -48,7 +48,7 @@ export const tools = [
     description: "IDE en ligne avec IA intégrée. Code, teste et déploie depuis ton navigateur.",
     features: ["IDE cloud", "Ghostwriter IA", "Déploiement 1 clic"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://replit.com/?ref=genivexa"
+    affiliateLink: "https://replit.com/"
   },
 
   // ========== 🎨 DESIGN & IMAGE ==========
@@ -60,7 +60,7 @@ export const tools = [
     description: "Le générateur d'images IA le plus impressionnant. Crée des visuels époustouflants en quelques secondes.",
     features: ["Images ultra-réalistes", "Mode Discord", "Upscale 4K"],
     pricing: "À partir de $10/mois",
-    affiliateLink: "https://midjourney.com/?ref=genivexa"
+    affiliateLink: "https://midjourney.com/"
   },
   {
     id: 7,
@@ -70,7 +70,7 @@ export const tools = [
     description: "Le design graphique propulsé par l'IA. Crée logos, posts, présentations sans compétences techniques.",
     features: ["Magic Studio", "Suppression arrière-plan", "Templates infinis"],
     pricing: "Gratuit / $12.99/mois",
-    affiliateLink: "https://canva.com/?ref=genivexa"
+    affiliateLink: "https://canva.com/"
   },
   {
     id: 8,
@@ -80,7 +80,7 @@ export const tools = [
     description: "Générateur d'images IA gratuit avec contrôle avancé. Idéal pour jeux, art et marketing.",
     features: ["Gratuit quotidien", "Modèles custom", "Canvas infini"],
     pricing: "Gratuit / $12/mois",
-    affiliateLink: "https://leonardo.ai/?ref=genivexa"
+    affiliateLink: "https://leonardo.ai/"
   },
   {
     id: 9,
@@ -90,7 +90,7 @@ export const tools = [
     description: "Supprime automatiquement l'arrière-plan de tes images en 5 secondes. Parfait pour l'e-commerce.",
     features: ["Suppression auto", "API dispo", "HD gratuit"],
     pricing: "Gratuit / $0.20/image",
-    affiliateLink: "https://remove.bg/?ref=genivexa"
+    affiliateLink: "https://remove.bg/"
   },
   {
     id: 10,
@@ -100,7 +100,7 @@ export const tools = [
     description: "Crée ton logo professionnel en 5 minutes grâce à l'IA. Idéal pour startups et freelances.",
     features: ["Générateur de logo", "Kit de marque", "300+ templates"],
     pricing: "À partir de $20",
-    affiliateLink: "https://looka.com/?ref=genivexa"
+    affiliateLink: "https://looka.com/"
   },
 
   // ========== 🎬 VIDÉO & AUDIO ==========
@@ -112,7 +112,7 @@ export const tools = [
     description: "Édite tes vidéos et podcasts comme un document texte. L'IA fait tout le travail.",
     features: ["Édition texte", "Voix clonée", "Suppression 'euh'"],
     pricing: "Gratuit / $12/mois",
-    affiliateLink: "https://descript.com/?ref=genivexa"
+    affiliateLink: "https://descript.com/"
   },
   {
     id: 12,
@@ -122,7 +122,7 @@ export const tools = [
     description: "Crée des vidéos avec des avatars IA ultra-réalistes. Parfait pour marketing et formations.",
     features: ["100+ avatars", "Traduction vidéo", "Voix clonée"],
     pricing: "Gratuit / $29/mois",
-    affiliateLink: "https://heygen.com/?ref=genivexa"
+    affiliateLink: "https://heygen.com/"
   },
   {
     id: 13,
@@ -132,7 +132,7 @@ export const tools = [
     description: "Synthèse vocale IA ultra-réaliste. Clone ta voix ou crée-en une nouvelle en 30 secondes.",
     features: ["Voix ultra-réalistes", "Clonage vocal", "29 langues"],
     pricing: "Gratuit / $5/mois",
-    affiliateLink: "https://elevenlabs.io/?ref=genivexa"
+    affiliateLink: "https://elevenlabs.io/"
   },
   {
     id: 14,
@@ -142,7 +142,7 @@ export const tools = [
     description: "Suite créative IA pour la vidéo. Génération, montage, effets spéciaux.",
     features: ["Gen-3 Alpha", "Suppression objets", "Motion brush"],
     pricing: "Gratuit / $15/mois",
-    affiliateLink: "https://runwayml.com/?ref=genivexa"
+    affiliateLink: "https://runwayml.com/"
   },
   {
     id: 15,
@@ -152,7 +152,7 @@ export const tools = [
     description: "Transforme tes longues vidéos en clips viraux pour TikTok, Reels et Shorts.",
     features: ["Découpage auto", "Sous-titres IA", "Score viral"],
     pricing: "Gratuit / $9/mois",
-    affiliateLink: "https://opus.pro/?ref=genivexa"
+    affiliateLink: "https://opus.pro/"
   },
 
   // ========== 💬 CHATBOTS & ASSISTANTS ==========
@@ -162,9 +162,9 @@ export const tools = [
     icon: "🤖",
     category: "Chatbots & Assistants",
     description: "L'assistant IA le plus populaire au monde. Réponses instantanées, créativité infinie.",
-    features: ["GPT-5", "Analyse images", "Plugins"],
+    features: ["Modèle IA récent", "Analyse d’images", "Outils et intégrations"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://chat.openai.com/?ref=genivexa"
+    affiliateLink: "https://chat.openai.com/"
   },
   {
     id: 17,
@@ -174,7 +174,7 @@ export const tools = [
     description: "L'IA d'Anthropic, excellente pour l'analyse de longs documents et la rédaction.",
     features: ["200K contexte", "Analyse PDF", "Artifacts"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://claude.ai/?ref=genivexa"
+    affiliateLink: "https://claude.ai/"
   },
   {
     id: 18,
@@ -184,7 +184,7 @@ export const tools = [
     description: "Le moteur de recherche IA qui cite ses sources. Remplace Google pour la recherche pro.",
     features: ["Sources citées", "Recherche temps réel", "Focus académique"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://perplexity.ai/?ref=genivexa"
+    affiliateLink: "https://perplexity.ai/"
   },
   {
     id: 19,
@@ -194,7 +194,7 @@ export const tools = [
     description: "Accède à tous les meilleurs chatbots IA (GPT, Claude, Gemini) dans une seule app.",
     features: ["Multi-modèles", "Bots custom", "Historique unifié"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://poe.com/?ref=genivexa"
+    affiliateLink: "https://poe.com/"
   },
   {
     id: 20,
@@ -204,7 +204,7 @@ export const tools = [
     description: "Copilote IA dans ton navigateur. Résume, traduit, réécrit sans quitter ta page.",
     features: ["GPT-5 & Claude", "Résumé de pages", "OCR screenshots"],
     pricing: "Gratuit / Premium",
-    affiliateLink: "https://sider.ai/?ref=genivexa"
+    affiliateLink: "https://sider.ai/"
   },
 
   // ========== 📈 MARKETING & VENTE ==========
@@ -216,7 +216,7 @@ export const tools = [
     description: "CRM et marketing automation propulsés par l'IA. Idéal pour B2B et startups.",
     features: ["CRM gratuit", "Email automation", "Chatbot IA"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://hubspot.com/?ref=genivexa"
+    affiliateLink: "https://hubspot.com/"
   },
   {
     id: 22,
@@ -226,7 +226,7 @@ export const tools = [
     description: "Génère des créas publicitaires IA qui convertissent mieux. Basé sur la data.",
     features: ["Créas Facebook/Google", "Score prédictif", "Génération rapide"],
     pricing: "À partir de $39/mois",
-    affiliateLink: "https://adcreative.ai/?ref=genivexa"
+    affiliateLink: "https://adcreative.ai/"
   },
   {
     id: 23,
@@ -236,7 +236,7 @@ export const tools = [
     description: "Automatise ta prospection B2B avec 100+ sources de données et l'IA.",
     features: ["Enrichissement données", "Séquences auto", "100+ intégrations"],
     pricing: "Gratuit / $149/mois",
-    affiliateLink: "https://clay.com/?ref=genivexa"
+    affiliateLink: "https://clay.com/"
   },
   {
     id: 24,
@@ -246,7 +246,7 @@ export const tools = [
     description: "Base de données B2B + automatisation email IA. 275M+ de contacts.",
     features: ["275M contacts", "Séquences email", "Scoring IA"],
     pricing: "Gratuit / $49/mois",
-    affiliateLink: "https://apollo.io/?ref=genivexa"
+    affiliateLink: "https://apollo.io/"
   },
   {
     id: 25,
@@ -256,7 +256,7 @@ export const tools = [
     description: "Envoie des cold emails à grande échelle avec l'IA. Rotations infinies de comptes.",
     features: ["Rotations comptes", "Warm-up auto", "IA rédaction"],
     pricing: "À partir de $37/mois",
-    affiliateLink: "https://instantly.ai/?ref=genivexa"
+    affiliateLink: "https://instantly.ai/"
   },
 
   // ========== ✍️ RÉDACTION IA ==========
@@ -268,7 +268,7 @@ export const tools = [
     description: "L'assistant de rédaction IA préféré des marketers. Contenu de marque cohérent.",
     features: ["Voix de marque", "Campagnes marketing", "Intégrations"],
     pricing: "À partir de $39/mois",
-    affiliateLink: "https://jasper.ai/?ref=genivexa"
+    affiliateLink: "https://jasper.ai/"
   },
   {
     id: 27,
@@ -278,7 +278,7 @@ export const tools = [
     description: "Génère du contenu SEO de qualité pro. Articles, pubs, descriptions produits.",
     features: ["SEO intégré", "50+ templates", "Chatsonic"],
     pricing: "Gratuit / $19/mois",
-    affiliateLink: "https://writesonic.com/?ref=genivexa"
+    affiliateLink: "https://writesonic.com/"
   },
   {
     id: 28,
@@ -288,7 +288,7 @@ export const tools = [
     description: "Copies marketing percutantes en quelques clics. Emails, ads, posts.",
     features: ["Templates marketing", "Multi-langues", "Workflows"],
     pricing: "Gratuit / $36/mois",
-    affiliateLink: "https://copy.ai/?ref=genivexa"
+    affiliateLink: "https://copy.ai/"
   },
   {
     id: 29,
@@ -298,7 +298,7 @@ export const tools = [
     description: "Corrige et améliore tes textes en temps réel. Grammaire, style, ton optimisés.",
     features: ["Correction temps réel", "Suggestions style", "Détection plagiat"],
     pricing: "Gratuit / $12/mois",
-    affiliateLink: "https://grammarly.com/?ref=genivexa"
+    affiliateLink: "https://grammarly.com/"
   },
   {
     id: 30,
@@ -308,7 +308,7 @@ export const tools = [
     description: "IA intégrée à Notion. Résume, rédige, organise tes notes automatiquement.",
     features: ["Résumé notes", "Rédaction IA", "Q&A documents"],
     pricing: "Gratuit / $10/mois",
-    affiliateLink: "https://notion.so/?ref=genivexa"
+    affiliateLink: "https://notion.so/"
   },
     {
     id: 51,
@@ -316,8 +316,9 @@ export const tools = [
     icon: "📝",
     category: "Productivité",
     description: "Transcrivez automatiquement vos réunions, interviews et podcasts en texte. L'IA qui révolutionne la prise de notes.",
-    features: ["Transcription IA", "Résumés auto", "99% précision"],
+    features: ["Transcription IA", "Résumés automatiques", "Export des transcriptions"],
     pricing: "Gratuit / À partir de $8.99/mois",
+    isAffiliate: true,
     affiliateLink: "https://ypetp.com/g/7gbdp8tygu678588d05ff50bb56640/"
   },
 
@@ -330,7 +331,7 @@ export const tools = [
     description: "Optimise ton contenu pour Google avec des recommandations basées sur la data.",
     features: ["Analyse SERP", "Audit contenu", "Mots-clés"],
     pricing: "À partir de $59/mois",
-    affiliateLink: "https://surferseo.com/?ref=genivexa"
+    affiliateLink: "https://surferseo.com/"
   },
   {
     id: 32,
@@ -340,7 +341,7 @@ export const tools = [
     description: "Recherche de contenu et optimisation SEO propulsées par l'IA.",
     features: ["Briefs SEO", "Recherche IA", "Optimisation"],
     pricing: "À partir de $15/mois",
-    affiliateLink: "https://frase.io/?ref=genivexa"
+    affiliateLink: "https://frase.io/"
   },
   {
     id: 33,
@@ -350,7 +351,7 @@ export const tools = [
     description: "L'outil SEO préféré des grandes marques. Recommandations de contenu précises.",
     features: ["Optimisation contenu", "Suivi classement", "Intégrations"],
     pricing: "À partir de $189/mois",
-    affiliateLink: "https://clearscope.io/?ref=genivexa"
+    affiliateLink: "https://clearscope.io/"
   },
   {
     id: 34,
@@ -360,7 +361,7 @@ export const tools = [
     description: "La référence pour l'analyse SEO. Backlinks, mots-clés, audits techniques.",
     features: ["Analyse backlinks", "Recherche mots-clés", "Audit site"],
     pricing: "À partir de $99/mois",
-    affiliateLink: "https://ahrefs.com/?ref=genivexa"
+    affiliateLink: "https://ahrefs.com/"
   },
   {
     id: 35,
@@ -370,7 +371,7 @@ export const tools = [
     description: "Suite SEO complète avec IA. Analyse concurrentielle, publicité, contenu.",
     features: ["Analyse concurrents", "Suivi positions", "Content AI"],
     pricing: "À partir de $119/mois",
-    affiliateLink: "https://semrush.com/?ref=genivexa"
+    affiliateLink: "https://semrush.com/"
   },
 
   // ========== ⚙️ AUTOMATISATION ==========
@@ -382,7 +383,7 @@ export const tools = [
     description: "L'outil d'automatisation le plus populaire. Connecte 6000+ apps sans code.",
     features: ["6000+ apps", "Zaps illimités", "IA intégrée"],
     pricing: "Gratuit / $19.99/mois",
-    affiliateLink: "https://zapier.com/?ref=genivexa"
+    affiliateLink: "https://zapier.com/"
   },
   {
     id: 37,
@@ -392,6 +393,7 @@ export const tools = [
     description: "Automatisation visuelle puissante. Alternative à Zapier plus flexible.",
     features: ["Sans code", "1000+ intégrations", "Scénarios visuels"],
     pricing: "Gratuit / $9/mois",
+    isAffiliate: true,
     affiliateLink: "https://www.make.com/en/register?pc=genivexa"
   },
   {
@@ -402,7 +404,7 @@ export const tools = [
     description: "Automatisation open-source self-hostable. Parfait pour les tech-savvy.",
     features: ["Open-source", "Self-hosted", "400+ intégrations"],
     pricing: "Gratuit / Cloud $20/mois",
-    affiliateLink: "https://n8n.io/?ref=genivexa"
+    affiliateLink: "https://n8n.io/"
   },
   {
     id: 39,
@@ -412,7 +414,7 @@ export const tools = [
     description: "Automatise ton navigateur. Scraping, remplissage de formulaires, workflows.",
     features: ["Automatisation navigateur", "Scraping", "Playbooks"],
     pricing: "Gratuit / $10/mois",
-    affiliateLink: "https://bardeen.ai/?ref=genivexa"
+    affiliateLink: "https://bardeen.ai/"
   },
   {
     id: 40,
@@ -422,7 +424,7 @@ export const tools = [
     description: "Base de données + IA. Automatise résumés, catégorisation, traductions.",
     features: ["IA dans tables", "Automatisations", "Apps custom"],
     pricing: "Gratuit / $20/mois",
-    affiliateLink: "https://airtable.com/?ref=genivexa"
+    affiliateLink: "https://airtable.com/"
   },
 
   // ========== 📊 PRODUCTIVITÉ ==========
@@ -434,7 +436,7 @@ export const tools = [
     description: "Transforme n'importe quel texte en audio avec des voix IA ultra-réalistes.",
     features: ["200+ voix IA", "Synthèse vocale", "Extension Chrome"],
     pricing: "Gratuit / Premium",
-    affiliateLink: "https://speechify.com/?ref=genivexa"
+    affiliateLink: "https://speechify.com/"
   },
   {
     id: 42,
@@ -444,7 +446,7 @@ export const tools = [
     description: "Calendrier IA qui planifie automatiquement tes tâches selon tes priorités.",
     features: ["Planning IA", "Calendrier auto", "Gestion projets"],
     pricing: "À partir de $19/mois",
-    affiliateLink: "https://usemotion.com/?ref=genivexa"
+    affiliateLink: "https://usemotion.com/"
   },
   {
     id: 43,
@@ -454,7 +456,7 @@ export const tools = [
     description: "Protège ton temps et automatise ton calendrier. Idéal pour les pros occupés.",
     features: ["Habits auto", "Smart meetings", "Time blocking"],
     pricing: "Gratuit / $10/mois",
-    affiliateLink: "https://reclaim.ai/?ref=genivexa"
+    affiliateLink: "https://reclaim.ai/"
   },
   {
     id: 44,
@@ -464,7 +466,7 @@ export const tools = [
     description: "Gestion de projet avec IA intégrée. Résumés, rédaction, automatisations.",
     features: ["IA intégrée", "Tout-en-un", "Automatisations"],
     pricing: "Gratuit / $7/mois",
-    affiliateLink: "https://clickup.com/?ref=genivexa"
+    affiliateLink: "https://clickup.com/"
   },
   {
     id: 45,
@@ -474,7 +476,7 @@ export const tools = [
     description: "Transcription automatique de réunions avec résumés IA. Fini les comptes-rendus.",
     features: ["Transcription live", "Résumés IA", "Intégrations Zoom"],
     pricing: "Gratuit / $17/mois",
-    affiliateLink: "https://otter.ai/?ref=genivexa"
+    affiliateLink: "https://otter.ai/"
   },
 
   // ========== 💰 FINANCE & COMPTA ==========
@@ -486,7 +488,7 @@ export const tools = [
     description: "Comptabilité et facturation avec IA. Suivi dépenses automatisé.",
     features: ["Facturation auto", "Suivi dépenses", "Rapports IA"],
     pricing: "À partir de $30/mois",
-    affiliateLink: "https://quickbooks.intuit.com/?ref=genivexa"
+    affiliateLink: "https://quickbooks.intuit.com/"
   },
   {
     id: 47,
@@ -496,7 +498,7 @@ export const tools = [
     description: "Comptabilité automatisée par IA pour indépendants et petites entreprises.",
     features: ["Catégorisation IA", "Rapprochement auto", "Multi-devises"],
     pricing: "À partir de $19/mois",
-    affiliateLink: "https://booke.ai/?ref=genivexa"
+    affiliateLink: "https://booke.ai/"
   },
   {
     id: 48,
@@ -506,7 +508,7 @@ export const tools = [
     description: "Automatisation des comptes fournisseurs avec IA. Traitement factures instantané.",
     features: ["Traitement factures", "Approbations IA", "Intégrations ERP"],
     pricing: "Sur devis",
-    affiliateLink: "https://vic.ai/?ref=genivexa"
+    affiliateLink: "https://vic.ai/"
   },
 
   // ========== 🎓 ÉDUCATION ==========
@@ -518,7 +520,7 @@ export const tools = [
     description: "Tuteur IA personnel de Khan Academy. Aide aux devoirs et explications personnalisées.",
     features: ["Tuteur IA", "Toutes matières", "Gratuit écoles US"],
     pricing: "Gratuit / $4/mois",
-    affiliateLink: "https://khanmigo.ai/?ref=genivexa"
+    affiliateLink: "https://khanmigo.ai/"
   },
   {
     id: 50,
@@ -528,7 +530,7 @@ export const tools = [
     description: "Fiches de révision et quiz générés par IA. Idéal pour étudiants.",
     features: ["Fiches auto", "Quiz IA", "Mode examen"],
     pricing: "Gratuit / $8/mois",
-    affiliateLink: "https://quizlet.com/?ref=genivexa"
+    affiliateLink: "https://quizlet.com/"
     },
   {
     id: 52,
@@ -538,6 +540,7 @@ export const tools = [
     description: "Plateforme tout-en-un pour créer funnels, emails, formations et automatisations. L'alternative gratuite à ClickFunnels.",
     features: ["Funnels illimités", "Email marketing", "Plan gratuit à vie"],
     pricing: "Gratuit / À partir de $27/mois",
+    isAffiliate: true,
     affiliateLink: "https://systeme.io/fr?sa=sa0004318256e8f4bb16df8d117c373643e20b793694"
   },
   {
@@ -546,8 +549,8 @@ export const tools = [
     icon: "🤖",
     category: "Chatbots & Assistants",
     description: "Assistant IA tout-en-un pour créer du contenu, automatiser les tâches et booster votre productivité.",
-    features: ["20% commission récurrente", "Sans code", "Multi-modèles IA"],
+    features: ["Sans code", "Multi-modèles IA", "Plusieurs modèles IA"],
     pricing: "Gratuit / À partir de 19$/mois",
-    affiliateLink: "https://magai.co/?via=wilson-martin"
+    affiliateLink: "https://magai.co/"
   }
 ];

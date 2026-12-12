@@ -30,14 +30,19 @@ export default function ToolCard({ tool }) {
         <span className="text-sm font-semibold text-primary-600">
           {tool.pricing}
         </span>
-        <a
-          href={tool.affiliateLink}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm font-semibold text-white bg-primary-500 hover:bg-primary-600 px-4 py-2 rounded-lg transition-colors"
-        >
-          Essayer →
-        </a>
+        <div className="flex flex-col items-end gap-1">
+          {tool.isAffiliate && (
+            <span className="text-[11px] text-gray-500">Lien affilié</span>
+          )}
+          <a
+            href={tool.affiliateLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-semibold text-white bg-primary-500 hover:bg-primary-600 px-4 py-2 rounded-lg transition-colors"
+          >
+            Essayer →
+          </a>
+        </div>
       </div>
     </div>
   )

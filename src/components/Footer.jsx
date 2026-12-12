@@ -41,6 +41,7 @@ export default function Footer() {
               <li><Link to="/politique-de-confidentialite" className="text-gray-400 hover:text-primary-400 transition-colors">Politique de Confidentialité</Link></li>
               <li><Link to="/mentions-legales" className="text-gray-400 hover:text-primary-400 transition-colors">Mentions Légales</Link></li>
               <li><Link to="/affiliation" className="text-gray-400 hover:text-primary-400 transition-colors">Affiliation</Link></li>
+              <li><button type="button" onClick={() => window.dispatchEvent(new Event("genivexa:cookie-settings"))} className="text-gray-400 hover:text-primary-400 transition-colors">Préférences cookies</button></li>
             </ul>
           </div>
         </div>

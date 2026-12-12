@@ -80,14 +80,15 @@ export default function BrevoForm() {
               color: '#065f46',
             }}
           >
-            Inscription confirmée !
+            Demande envoyée
           </h3>
           <p style={{ fontSize: '15px', lineHeight: '1.6', color: '#047857' }}>
-            Merci pour votre inscription. Vérifiez votre boîte mail pour recevoir
-            votre guide <strong>"10 Prompts ChatGPT pour Freelances"</strong>.
+            Votre navigateur a envoyé la demande au formulaire Brevo. Comme sa réponse ne peut pas être vérifiée depuis cette page,
+            cette étape ne confirme pas à elle seule votre inscription. Vérifiez votre boîte mail (et les spams) pour savoir si
+            votre inscription et l’envoi du guide <strong>"10 Prompts ChatGPT pour Freelances"</strong> ont bien été pris en compte.
           </p>
           <p style={{ fontSize: '13px', marginTop: '16px', color: '#059669' }}>
-            💡 Pensez à vérifier vos spams si vous ne voyez pas l'email.
+            💡 Si aucun email n’arrive, réessayez ou contactez-nous.
           </p>
         </div>
       </div>

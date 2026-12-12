@@ -1,6 +1,11 @@
+import { Helmet } from 'react-helmet-async'
 export default function About() {
   return (
     <div className="py-12">
+      <Helmet>
+        <title>À propos de GeniVexa | Notre mission</title>
+        <meta name="description" content="Découvrez GeniVexa, un guide indépendant dédié aux outils d'intelligence artificielle, à la productivité et à l'automatisation." />
+      </Helmet>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 text-center">
           À propos de GeniVexa
@@ -13,15 +18,15 @@ export default function About() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Notre mission</h2>
           <p className="text-gray-600 mb-6">
-            Nous testons, analysons et comparons les meilleurs outils IA du marché pour vous aider à faire le bon choix. Notre objectif : vous faire gagner du temps et de l'argent en vous orientant vers les solutions qui correspondent réellement à vos besoins.
+            Nous sélectionnons et présentons des outils d'intelligence artificielle et d'automatisation pour vous aider à mieux comprendre leurs usages, comparer les solutions et repérer celles qui correspondent à vos besoins. Notre objectif : vous faire gagner du temps dans vos recherches et vos choix.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Notre approche</h2>
           <ul className="list-disc list-inside text-gray-600 space-y-2 mb-6">
-            <li>Tests approfondis de chaque outil avant recommandation</li>
+            <li>Présentation claire des usages et fonctionnalités annoncés</li>
             <li>Comparatifs honnêtes et transparents</li>
             <li>Guides pratiques adaptés aux débutants comme aux experts</li>
-            <li>Mises à jour régulières pour refléter les évolutions du marché</li>
+            <li>Vérification et actualisation des informations lorsque des changements sont identifiés</li>
           </ul>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Transparence sur l'affiliation</h2>

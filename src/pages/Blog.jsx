@@ -1,9 +1,14 @@
 import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 import { articles } from '../data/articles'
 
 export default function Blog() {
   return (
     <div className="py-12">
+      <Helmet>
+        <title>Blog IA : guides, comparatifs et tutoriels | GeniVexa</title>
+        <meta name="description" content="Retrouvez des guides pratiques, comparatifs et tutoriels pour choisir et utiliser les outils d'intelligence artificielle." />
+      </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
