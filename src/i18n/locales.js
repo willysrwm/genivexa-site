@@ -23,5 +23,5 @@ export function getLocale(code) {
 }
 
 export function isLocaleReady(code) {
-  return getLocale(code).status === 'ready'
+  return locales.some(locale => locale.code === code && locale.status === 'ready')
 }
