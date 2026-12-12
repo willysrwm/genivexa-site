@@ -5,73 +5,78 @@ export default function MentionsLegales() {
   return (
     <>
       <Helmet>
-        <title>Mentions Légales | GeniVexa</title>
-        <meta name="description" content="Mentions légales de GeniVexa. Informations sur l'éditeur du site, l'hébergement et la propriété intellectuelle." />
+        <html lang="en" />
+        <title>Legal Notice | GeniVexa</title>
+        <meta name="description" content="Legal information about the GeniVexa website, its hosting, intellectual property, and affiliate links." />
       </Helmet>
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Link to="/" className="text-primary-600 hover:text-primary-700 font-semibold text-sm mb-8 inline-block">
-          ← Retour à l'accueil
+          ← Back to home
         </Link>
 
-        <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Mentions Légales</h1>
-        <p className="text-gray-500 mb-8">Dernière mise à jour : 6 décembre 2026</p>
+        <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Legal Notice</h1>
+        <p className="text-gray-500 mb-8">Last updated: December 6, 2026</p>
+
+        <div className="rounded-xl border border-amber-300 bg-amber-50 p-5 mb-8 text-amber-950">
+          <strong>Publication information still required:</strong> this notice currently does not identify the publisher's full legal name or postal address. These details must be confirmed and added before the website is treated as ready for public launch. No personal or business identity has been assumed.
+        </div>
 
         <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Éditeur du site</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Website publisher</h2>
           <p>
-            Le site <strong>GeniVexa</strong> est édité par :<br />
-            <strong>Email :</strong> genius.biz.company@gmail.com<br />
-            <strong>Site web :</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>
+            The GeniVexa website is currently presented under the name <strong>GeniVexa</strong>.<br />
+            <strong>Contact email:</strong> genius.biz.company@gmail.com<br />
+            <strong>Website:</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Hébergement</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Hosting</h2>
           <p>
-            Le site est hébergé par :<br />
+            The website is hosted by:<br />
             <strong>Vercel Inc.</strong><br />
             440 N Barranca Ave #4133<br />
             Covina, CA 91723<br />
-            États-Unis<br />
-            Site web : <a href="https://vercel.com" className="text-primary-600 underline" target="_blank" rel="noopener noreferrer">https://vercel.com</a>
+            United States<br />
+            Website: <a href="https://vercel.com" className="text-primary-600 underline" target="_blank" rel="noopener noreferrer">https://vercel.com</a>
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">3. Propriété intellectuelle</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">3. Intellectual property</h2>
           <p>
-            L'ensemble du contenu du site GeniVexa (textes, images, logos, graphismes, vidéos, etc.) est la propriété exclusive de son éditeur, à l'exception des marques, logos et contenus appartenant à des tiers (notamment les logos des outils d'IA présentés sur le site).
+            Website materials created for GeniVexa, including text, images, logos, graphics, and videos, are presented as the site's content, except for trademarks, logos, and materials belonging to third parties (including the brands of tools featured on the website). Ownership and usage rights should be assessed for each item where third-party material is involved.
           </p>
           <p>
-            Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de l'éditeur.
-          </p>
-
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Liens d'affiliation</h2>
-          <p>
-            GeniVexa participe à des programmes d'affiliation. Certains liens présents sur le site sont des liens d'affiliation. Cela signifie que si vous cliquez sur ces liens et effectuez un achat, nous pouvons percevoir une commission, sans aucun frais supplémentaire pour vous.
-          </p>
-          <p>
-            Pour plus d'informations, consultez notre <Link to="/affiliation" className="text-primary-600 underline">page dédiée à l'affiliation</Link>.
+            You may not reproduce, distribute, modify, publish, or adapt protected website materials without the required permission, except where applicable law allows it.
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Responsabilité</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Affiliate links</h2>
           <p>
-            Les informations et contenus publiés sur GeniVexa sont fournis à titre indicatif. L'éditeur s'efforce de fournir des informations aussi précises que possible, mais ne peut garantir l'exactitude, la complétude ou l'actualité des informations diffusées.
+            GeniVexa participates in affiliate programs. Some links on this website are affiliate links. If you follow one of these links and complete a qualifying transaction, GeniVexa may receive a commission. This does not add a GeniVexa fee to your purchase.
           </p>
           <p>
-            L'éditeur ne saurait être tenu responsable des dommages directs ou indirects résultant de l'utilisation du site ou des informations qu'il contient.
-          </p>
-
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">6. Données personnelles</h2>
-          <p>
-            La collecte et le traitement de vos données personnelles sont régis par notre <Link to="/politique-de-confidentialite" className="text-primary-600 underline">Politique de Confidentialité</Link>.
+            For more information, please read our <Link to="/affiliation" className="text-primary-600 underline">Affiliate Disclosure</Link>.
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">7. Droit applicable</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Disclaimer</h2>
           <p>
-            Les présentes mentions légales sont soumises au droit applicable à Madagascar. Tout litige relatif à l'utilisation du site GeniVexa sera soumis à la compétence des tribunaux compétents.
+            Information published on GeniVexa is provided for general information. We aim to keep it useful and accurate, but features, prices, availability, and third-party terms may change. We cannot guarantee that every item of information will always be complete or up to date.
+          </p>
+          <p>
+            Nothing on this website should be treated as a guarantee of results. Readers should verify important details with the relevant provider before making a decision.
+          </p>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">6. Personal data</h2>
+          <p>
+            Information about the collection and processing of personal data is provided in our <Link to="/politique-de-confidentialite" className="text-primary-600 underline">Privacy Policy</Link>.
+          </p>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">7. Applicable law</h2>
+          <p>
+            This notice currently states that the website is subject to the applicable laws of Madagascar. The appropriate legal wording and jurisdiction should be confirmed in light of the publisher's actual legal status and circumstances before launch.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">8. Contact</h2>
           <p>
-            Pour toute question relative aux mentions légales, vous pouvez nous contacter à : <strong>genius.biz.company@gmail.com</strong>
+            For questions about this legal notice, contact: <strong>genius.biz.company@gmail.com</strong>
           </p>
         </div>
       </article>

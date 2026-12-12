@@ -16,14 +16,14 @@ export default function BrevoForm() {
     // Validation basique
     if (!prenom.trim() || !email.trim()) {
       setStatus('error')
-      setErrorMessage('Veuillez remplir tous les champs.')
+      setErrorMessage('Please complete all fields.')
       return
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
     if (!emailRegex.test(email)) {
       setStatus('error')
-      setErrorMessage('Veuillez saisir une adresse email valide.')
+      setErrorMessage('Please enter a valid email address.')
       return
     }
 
@@ -32,7 +32,7 @@ export default function BrevoForm() {
       formData.append('PRENOM', prenom)
       formData.append('EMAIL', email)
       formData.append('email_address_check', '')
-      formData.append('locale', 'fr')
+      formData.append('locale', 'en')
 
       await fetch(BREVO_URL, {
         method: 'POST',
@@ -49,7 +49,7 @@ export default function BrevoForm() {
       setTimeout(() => setStatus('idle'), 15000)
     } catch (error) {
       setStatus('error')
-      setErrorMessage('Une erreur est survenue. Veuillez réessayer.')
+      setErrorMessage('Something went wrong. Please try again.')
     }
   }
 
@@ -80,7 +80,7 @@ export default function BrevoForm() {
               color: '#065f46',
             }}
           >
-            Demande envoyée
+            Request submitted
           </h3>
           <p style={{ fontSize: '15px', lineHeight: '1.6', color: '#047857' }}>
             Votre navigateur a envoyé la demande au formulaire Brevo. Comme sa réponse ne peut pas être vérifiée depuis cette page,
@@ -88,7 +88,7 @@ export default function BrevoForm() {
             votre inscription et l’envoi du guide <strong>"10 Prompts ChatGPT pour Freelances"</strong> ont bien été pris en compte.
           </p>
           <p style={{ fontSize: '13px', marginTop: '16px', color: '#059669' }}>
-            💡 Si aucun email n’arrive, réessayez ou contactez-nous.
+            💡 If no email arrives, please try again or contact us.
           </p>
         </div>
       </div>
@@ -135,7 +135,7 @@ export default function BrevoForm() {
               textAlign: 'left',
             }}
           >
-            Votre prénom
+            First name
           </label>
           <input
             id="PRENOM"
@@ -145,7 +145,7 @@ export default function BrevoForm() {
             onChange={(e) => setPrenom(e.target.value)}
             maxLength="200"
             autoComplete="off"
-            placeholder="Ex : Willys"
+            placeholder="e.g. Alex"
             required
             style={{
               width: '100%',
@@ -186,7 +186,7 @@ export default function BrevoForm() {
               textAlign: 'left',
             }}
           >
-            Votre email
+            Email address
           </label>
           <input
             id="EMAIL"
@@ -195,7 +195,7 @@ export default function BrevoForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="off"
-            placeholder="Ex : vous@exemple.com"
+            placeholder="you@example.com"
             required
             style={{
               width: '100%',
@@ -253,7 +253,7 @@ export default function BrevoForm() {
             e.target.style.boxShadow = '0 6px 20px rgba(6, 182, 212, 0.35)'
           }}
         >
-          {status === 'loading' ? '⏳ Envoi en cours...' : '🎁 Recevoir mon guide gratuit'}
+          {status === 'loading' ? '⏳ Submitting...' : '🎁 Get my free guide'}
         </button>
       </form>
 
@@ -271,7 +271,7 @@ export default function BrevoForm() {
           gap: '6px',
         }}
       >
-        🔒 Vos données sont sécurisées. Désabonnement en 1 clic.
+        🔒 Your information is handled according to our privacy policy. Unsubscribe at any time.
       </p>
 
       {/* Animation CSS */}
