@@ -1,10 +1,24 @@
 import { Link, useLocation } from 'react-router-dom'
 import { useState } from 'react'
 
+const translationLanguages = [
+  { code: 'fr', label: 'French' },
+  { code: 'mg', label: 'Malagasy' },
+  { code: 'es', label: 'Spanish' },
+  { code: 'pt', label: 'Portuguese' },
+  { code: 'de', label: 'German' },
+  { code: 'ar', label: 'Arabic' },
+  { code: 'hi', label: 'Hindi' },
+  { code: 'zh-CN', label: 'Chinese' },
+  { code: 'ja', label: 'Japanese' },
+  { code: 'sw', label: 'Swahili' },
+]
+
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
+  const [translateLanguage, setTranslateLanguage] = useState('fr')
   const location = useLocation()
-  const translateUrl = `https://translate.google.com/translate?sl=auto&tl=fr&u=${encodeURIComponent(window.location.href)}`
+  const translateUrl = `https://translate.google.com/translate?sl=en&tl=${translateLanguage}&u=${encodeURIComponent(window.location.href)}`
 
   const navLinks = [
     { to: '/', label: 'Home' },
@@ -46,12 +60,24 @@ export default function Header() {
                 {link.label}
               </Link>
             ))}
+            <label className="ml-2 flex items-center gap-2 text-sm text-gray-600">
+              <span className="sr-only">Choose translation language</span>
+              <select
+                value={translateLanguage}
+                onChange={event => setTranslateLanguage(event.target.value)}
+                className="max-w-28 rounded-lg border border-gray-200 bg-white px-2 py-2 text-sm"
+                aria-label="Choose translation language"
+              >
+                {translationLanguages.map(language => (
+                  <option key={language.code} value={language.code}>{language.label}</option>
+                ))}
+              </select>
+            </label>
             <a
               href={translateUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-2 px-3 py-2 rounded-lg border border-gray-200 text-sm font-semibold text-gray-700 hover:bg-gray-50"
-              aria-label="Translate this page into French with Google Translate"
+              className="px-3 py-2 rounded-lg border border-gray-200 text-sm font-semibold text-gray-700 hover:bg-gray-50"
             >
               Translate
             </a>
@@ -89,6 +115,19 @@ export default function Header() {
                   {link.label}
                 </Link>
               ))}
+              <label className="px-4 py-2 flex items-center justify-between gap-3 text-sm text-gray-700">
+                Translate into
+                <select
+                  value={translateLanguage}
+                  onChange={event => setTranslateLanguage(event.target.value)}
+                  className="rounded-lg border border-gray-200 bg-white px-3 py-2"
+                  aria-label="Choose translation language"
+                >
+                  {translationLanguages.map(language => (
+                    <option key={language.code} value={language.code}>{language.label}</option>
+                  ))}
+                </select>
+              </label>
               <a
                 href={translateUrl}
                 target="_blank"
