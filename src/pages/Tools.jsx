@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
 import ToolCard from '../components/ToolCard'
 import { tools } from '../data/tools'
+import { toolTranslations } from '../data/toolTranslations'
 
 const categoryLabels = {
   Tous: 'All categories',
@@ -78,11 +79,14 @@ export default function Tools() {
 
   if (searchQuery.trim()) {
     const query = searchQuery.toLowerCase().trim()
-    filteredTools = filteredTools.filter(tool =>
-      tool.name.toLowerCase().includes(query) ||
-      tool.description.toLowerCase().includes(query) ||
-      tool.features.some(feature => feature.toLowerCase().includes(query))
-    )
+    filteredTools = filteredTools.filter(tool => {
+      const translation = toolTranslations[tool.id]
+      const description = translation?.[0] || tool.description
+      const features = translation?.[1] || tool.features
+      return tool.name.toLowerCase().includes(query) ||
+        description.toLowerCase().includes(query) ||
+        features.some(feature => feature.toLowerCase().includes(query))
+    })
   }
 
   if (sortOrder === 'az') filteredTools = [...filteredTools].sort((a, b) => a.name.localeCompare(b.name))
@@ -217,7 +221,7 @@ export default function Tools() {
         )}
 
         <p className="text-xs text-gray-500 text-center max-w-3xl mx-auto mt-10">
-          Listings are starting points for research, not endorsements. Features, availability and pricing can change; confirm details with each provider before making a decision. Some links may earn GeniVexa a commission at no extra cost to you.
+          Listings are starting points for research, not endorsements. Descriptions are editorial summaries, not independent product tests. Features, availability and pricing can change; displayed prices are unverified reference figures and must be confirmed with each provider. Some links may earn GeniVexa a commission at no extra cost to you.
         </p>
       </div>
     </div>
