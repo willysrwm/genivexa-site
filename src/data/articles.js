@@ -3371,7 +3371,7 @@ La première chose à faire est de vous inscrire. Systeme.io propose un plan gra
 
 **⚠️ Attention :** Le plan gratuit est à vie, mais les conditions peuvent changer. **Ne perdez pas cette opportunité.** (Urgence)
 
-- [Créer votre compte Systeme.io gratuitement (lien affilié)](https://systeme.io/fr?sa=0004318256e8f4bb16df8d117c373643e20b793694)
+- [Créer votre compte Systeme.io gratuitement (lien affilié)](https://systeme.io/fr?sa=sa0004318256e8f4bb16df8d117c373643e20b793694)
 
 ## Étape 2 : Choisir un modèle (Template)
 
