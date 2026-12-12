@@ -69,7 +69,6 @@ export default function DynamicGallery() {
             sizes="100vw"
             alt=""
             loading={index === 0 ? 'eager' : 'lazy'}
-            fetchPriority={index === 0 ? 'high' : 'auto'}
             className="w-full h-full object-cover"
           />
         </div>
