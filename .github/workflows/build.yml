@@ -1,0 +1,29 @@
+name: Build check
+
+on:
+  push:
+    branches:
+      - feat/english-first-lightweight-homepage
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Install dependencies and build Vite app
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build production assets
+        run: npm run build
