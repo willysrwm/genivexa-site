@@ -17,7 +17,8 @@ export default function DynamicGallery() {
     mediaQuery.addEventListener?.('change', updateMotionPreference)
 
     const controller = new AbortController()
-    fetch(`https://api.unsplash.com/search/photos?query=artificial-intelligence,technology&per_page=5&orientation=landscape&client_id=${UNSPLASH_KEY}`, {
+    const randomPage = Math.floor(Math.random() * 10) + 1
+    fetch(`https://api.unsplash.com/search/photos?query=artificial-intelligence,technology,robot&per_page=8&page=${randomPage}&orientation=landscape&client_id=${UNSPLASH_KEY}`, {
       signal: controller.signal,
     })
       .then(response => {
@@ -40,7 +41,7 @@ export default function DynamicGallery() {
     if (images.length < 2 || paused || reducedMotion) return undefined
     const interval = window.setInterval(() => {
       setCurrentIndex(index => (index + 1) % images.length)
-    }, 6000)
+    }, 3000)
     return () => window.clearInterval(interval)
   }, [images.length, paused, reducedMotion])
 
@@ -60,7 +61,7 @@ export default function DynamicGallery() {
       {images.map((image, index) => (
         <div
           key={image.id || index}
-          className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${index === currentIndex ? 'opacity-100' : 'opacity-0'}`}
+          className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${index === currentIndex ? 'opacity-100' : 'opacity-0'}`}
           aria-hidden="true"
         >
           <img
@@ -102,10 +103,12 @@ export default function DynamicGallery() {
           <button
             type="button"
             onClick={() => setPaused(value => !value)}
+            disabled={reducedMotion}
             className="rounded-full bg-black/50 text-white border border-white/30 px-3 py-2 text-xs hover:bg-black/70 focus:outline-none focus:ring-2 focus:ring-white"
             aria-pressed={paused || reducedMotion}
+            aria-label={reducedMotion ? 'Slideshow paused because reduced motion is enabled' : paused ? 'Resume slideshow' : 'Pause slideshow'}
           >
-            {paused ? 'Resume slideshow' : 'Pause slideshow'}
+            {reducedMotion ? 'Motion reduced' : paused ? 'Resume slideshow' : 'Pause slideshow'}
           </button>
           <button
             type="button"
@@ -116,6 +119,20 @@ export default function DynamicGallery() {
             →
           </button>
         </div>
+      )}
+      {images.length > 1 && (
+        <nav className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2" aria-label="Choose hero background image">
+          {images.map((image, index) => (
+            <button
+              key={image.id || index}
+              type="button"
+              onClick={() => setCurrentIndex(index)}
+              className={`h-2.5 rounded-full border border-white/80 transition-all focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-slate-950 ${index === currentIndex ? 'w-7 bg-white' : 'w-2.5 bg-white/40 hover:bg-white/80'}`}
+              aria-label={`Show background image ${index + 1} of ${images.length}`}
+              aria-current={index === currentIndex ? 'true' : undefined}
+            />
+          ))}
+        </nav>
       )}
       {loading && <span className="sr-only">Loading background images</span>}
     </section>
