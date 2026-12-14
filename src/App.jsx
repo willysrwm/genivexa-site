@@ -6,6 +6,7 @@ import CookieConsent from './components/CookieConsent'
 import Home from './pages/Home'
 import Tools from './pages/Tools'
 import SolutionFinder from './pages/SolutionFinder'
+import ChallengeDetail from './pages/ChallengeDetail'
 import TestingMethodology from './pages/TestingMethodology'
 import Blog from './pages/Blog'
 import Article from './pages/Article'
@@ -24,6 +25,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/outils" element={<Tools />} />
           <Route path="/solution-finder" element={<SolutionFinder />} />
+          <Route path="/solutions/:challengeId" element={<ChallengeDetail />} />
           <Route path="/testing-methodology" element={<TestingMethodology />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<Article />} />
