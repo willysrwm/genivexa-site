@@ -53,8 +53,6 @@ export default function DynamicGallery() {
     <section
       className="relative w-full min-h-[620px] md:min-h-[680px] flex items-center justify-center overflow-hidden bg-slate-950"
       aria-label="GeniVexa introduction"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
       onFocusCapture={() => setPaused(true)}
       onBlurCapture={() => setPaused(false)}
     >
@@ -77,8 +75,10 @@ export default function DynamicGallery() {
       <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/65 to-slate-950/40" />
 
       <div className="relative z-10 text-center px-5 py-24 max-w-5xl mx-auto">
-        <span className="inline-flex items-center gap-2 bg-white/10 border border-white/20 backdrop-blur text-cyan-100 font-semibold px-4 py-2 rounded-full text-sm mb-7">
-          <span aria-hidden="true">✦</span> Practical AI and automation for growing businesses
+        <span className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 rounded-2xl border border-cyan-200/60 bg-gradient-to-r from-slate-950/80 via-cyan-950/75 to-slate-950/80 px-6 py-3.5 text-base font-extrabold tracking-wide text-cyan-100 shadow-lg shadow-cyan-950/30 backdrop-blur-md sm:text-lg md:text-xl mb-7">
+          <span className="text-cyan-300" aria-hidden="true">✦</span>
+          <span>Practical AI &amp; Automation for Growing Businesses</span>
+          <span className="text-cyan-300" aria-hidden="true">✦</span>
         </span>
         <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
           Your Challenges.<br />
