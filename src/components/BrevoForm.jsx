@@ -80,15 +80,13 @@ export default function BrevoForm() {
               color: '#065f46',
             }}
           >
-            Request submitted
+            Request sent — confirmation pending
           </h3>
           <p style={{ fontSize: '15px', lineHeight: '1.6', color: '#047857' }}>
-            Votre navigateur a envoyé la demande au formulaire Brevo. Comme sa réponse ne peut pas être vérifiée depuis cette page,
-            cette étape ne confirme pas à elle seule votre inscription. Vérifiez votre boîte mail (et les spams) pour savoir si
-            votre inscription et l’envoi du guide <strong>"10 Prompts ChatGPT pour Freelances"</strong> ont bien été pris en compte.
+            Your browser sent a subscription request to Brevo. This page cannot verify whether Brevo accepted or stored it, so your subscription is not confirmed yet. Check your inbox and spam folder for a confirmation email. Your subscription becomes active only after the confirmation step, if double opt-in is enabled.
           </p>
           <p style={{ fontSize: '13px', marginTop: '16px', color: '#059669' }}>
-            💡 If no email arrives, please try again or contact us.
+            If no confirmation email arrives, check your address and contact us before submitting again.
           </p>
         </div>
       </div>
