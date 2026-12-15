@@ -16,17 +16,19 @@ export default function MentionsLegales() {
         </Link>
 
         <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Legal Notice</h1>
-        <p className="text-gray-500 mb-8">Last updated: December 6, 2026</p>
+        <p className="text-gray-500 mb-8">Last updated: December 15, 2026</p>
 
         <div className="rounded-xl border border-amber-300 bg-amber-50 p-5 mb-8 text-amber-950">
-          <strong>Publication information still required:</strong> this notice currently does not identify the publisher's full legal name or postal address. These details must be confirmed and added before the website is treated as ready for public launch. No personal or business identity has been assumed.
+          <strong>Provisional publisher information:</strong> GeniVexa is operated by Genius Business Company as an individual entrepreneur / individual business activity in Madagascar. The contact details below are electronic contact channels; they are not a registered or postal street address.
         </div>
 
         <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
           <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Website publisher</h2>
           <p>
-            The GeniVexa website is currently presented under the name <strong>GeniVexa</strong>.<br />
-            <strong>Contact email:</strong> genius.biz.company@gmail.com<br />
+            The GeniVexa website is published and operated under the trading name <strong>Genius Business Company</strong>, an individual business activity operated by an individual in Madagascar. Genius Business Company is a trading name and is not represented here as a separate incorporated company.<br />
+            <strong>Business status:</strong> Individual entrepreneur / individual business activity<br />
+            <strong>Data and business contact email:</strong> genius.biz.company@gmail.com<br />
+            <strong>WhatsApp contact:</strong> @Genius.Biz<br />
             <strong>Website:</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>
           </p>
 
@@ -71,12 +73,12 @@ export default function MentionsLegales() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">7. Applicable law</h2>
           <p>
-            This notice currently states that the website is subject to the applicable laws of Madagascar. The appropriate legal wording and jurisdiction should be confirmed in light of the publisher's actual legal status and circumstances before launch.
+            GeniVexa is operated from Madagascar and is subject to applicable laws of Madagascar. Mandatory rights that apply to visitors under the laws of their country of residence are not excluded.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">8. Contact</h2>
           <p>
-            For questions about this legal notice, contact: <strong>genius.biz.company@gmail.com</strong>
+            For questions about this legal notice, contact <strong>Genius Business Company</strong> by email at <strong>genius.biz.company@gmail.com</strong> or via WhatsApp at <strong>@Genius.Biz</strong>.
           </p>
         </div>
       </article>
