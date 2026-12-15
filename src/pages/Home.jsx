@@ -5,6 +5,7 @@ import { articles } from '../data/articles'
 import FeaturedTools from '../components/FeaturedTools'
 import DynamicGallery from '../components/DynamicGallery'
 import BrevoForm from '../components/BrevoForm'
+import ChallengeCards from '../components/ChallengeCards'
 import DynamicAINews from '../components/DynamicAINews'
 
 export default function Home() {
@@ -22,6 +23,22 @@ export default function Home() {
       <DynamicGallery />
       <DynamicAINews />
       <FeaturedTools />
+
+      <section className="py-16 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-9">
+            <span className="text-sm font-bold tracking-widest text-emerald-700 uppercase">Start with your challenge</span>
+            <h2 className="text-3xl font-bold text-gray-900 mt-3 mb-3">What would you like to solve?</h2>
+            <p className="text-gray-600">Choose one of six practical paths. Each opens a guide with useful steps, decision criteria and relevant tools to explore.</p>
+          </div>
+          <ChallengeCards />
+          <div className="text-center mt-8">
+            <Link to="/solution-finder" className="inline-flex items-center font-semibold text-emerald-700 hover:text-emerald-900">
+              Explore the guided Solution Finder →
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
