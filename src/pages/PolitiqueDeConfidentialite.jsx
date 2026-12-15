@@ -18,23 +18,15 @@ export default function PolitiqueDeConfidentialite() {
         <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Privacy Policy</h1>
         <p className="text-gray-500 mb-8">Last updated: December 15, 2026</p>
 
-        <div className="rounded-xl border border-amber-300 bg-amber-50 p-5 mb-8 text-amber-950">
-          <strong>Review required before launch:</strong> this page describes the intended data practices based on the website's current configuration. The actual data flows, provider settings, retention periods, international transfers, and applicable legal requirements still need to be checked. This page is not a certification of legal compliance.
-        </div>
-
         <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
           <p>
-            GeniVexa, available at <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>, is operated under the trading name <strong>Genius Business Company</strong>, an individual business activity in Madagascar.
+            GeniVexa, available at <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>, is operated under the trading name <strong>Genius Business Company</strong>.
           </p>
           <p>
-            <strong>Data controller:</strong> Genius Business Company (individual entrepreneur / individual business activity).<br />
-            <strong>Privacy contact email:</strong> genius.biz.company@gmail.com<br />
-            <strong>WhatsApp contact:</strong> @Genius.Biz
+            <strong>Data controller:</strong> Genius Business Company<br />
+            <strong>Email:</strong> genius.biz.company@gmail.com<br />
+            <strong>WhatsApp:</strong> @Genius.Biz
           </p>
-          <p>
-            The email address and WhatsApp account are contact channels, not a registered or postal street address.
-          </p>
-
           <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Information that may be collected</h2>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6">1.1 Information you provide</h3>
