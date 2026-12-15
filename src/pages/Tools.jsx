@@ -70,6 +70,14 @@ export default function Tools() {
           </p>
         </div>
 
+        <div className="mb-10 rounded-2xl border border-emerald-200 bg-emerald-50/70 px-5 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <p className="font-bold text-slate-900">Not sure where to start?</p>
+            <p className="text-sm text-slate-600">See how the GeniVexa Solution Finder helps you compare approaches before choosing a tool.</p>
+          </div>
+          <Link to="/solution-finder" className="inline-flex shrink-0 items-center font-bold text-emerald-800 hover:text-emerald-950">How the Solution Finder works →</Link>
+        </div>
+
         <section aria-labelledby="challenge-heading" className="mb-12">
           <div className="text-center mb-6">
             <h2 id="challenge-heading" className="text-2xl sm:text-3xl font-extrabold text-gray-900">Choose your challenge</h2>
