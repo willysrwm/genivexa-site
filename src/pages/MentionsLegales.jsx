@@ -18,16 +18,12 @@ export default function MentionsLegales() {
         <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Legal Notice</h1>
         <p className="text-gray-500 mb-8">Last updated: December 15, 2026</p>
 
-        <div className="rounded-xl border border-amber-300 bg-amber-50 p-5 mb-8 text-amber-950">
-          <strong>Provisional publisher information:</strong> GeniVexa is operated by Genius Business Company as an individual entrepreneur / individual business activity in Madagascar. The contact details below are electronic contact channels; they are not a registered or postal street address.
-        </div>
-
         <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
           <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Website publisher</h2>
           <p>
-            The GeniVexa website is published and operated under the trading name <strong>Genius Business Company</strong>, an individual business activity operated by an individual in Madagascar. Genius Business Company is a trading name and is not represented here as a separate incorporated company.<br />
-            <strong>Business status:</strong> Individual entrepreneur / individual business activity<br />
-            <strong>Data and business contact email:</strong> genius.biz.company@gmail.com<br />
+            <strong>Business name:</strong> Genius Business Company<br />
+            <strong>Business status:</strong> Individual business activity<br />
+            <strong>Business contact:</strong> genius.biz.company@gmail.com<br />
             <strong>WhatsApp contact:</strong> @Genius.Biz<br />
             <strong>Website:</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>
           </p>
