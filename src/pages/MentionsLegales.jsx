@@ -20,9 +20,13 @@ export default function MentionsLegales() {
 
         <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
           <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Website publisher</h2>
-          <p>
-            <strong>Business name:</strong> Genius Business Company; <strong>Business status:</strong> Individual business activity; <strong>Business contact:</strong> genius.biz.company@gmail.com; <strong>WhatsApp:</strong> @Genius.Biz; <strong>Website:</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a>
-          </p>
+          <ul className="list-disc pl-6 space-y-2">
+            <li><strong>Business name:</strong> Genius Business Company</li>
+            <li><strong>Business status:</strong> Individual business activity</li>
+            <li><strong>Business contact:</strong> genius.biz.company@gmail.com</li>
+            <li><strong>WhatsApp:</strong> @Genius.Biz</li>
+            <li><strong>Website:</strong> <a href="https://genivexa.vercel.app" className="text-primary-600 underline">https://genivexa.vercel.app</a></li>
+          </ul>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Hosting</h2>
           <p>
