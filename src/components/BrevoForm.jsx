@@ -53,49 +53,30 @@ export default function BrevoForm() {
     }
   }
 
-  // État : succès
-  if (status === 'success') {
-    return (
-      <div style={{ width: '100%', maxWidth: '500px', margin: '0 auto' }}>
-        <div
-          style={{
-            fontFamily: 'Poppins, sans-serif',
-            fontSize: '16px',
-            textAlign: 'center',
-            color: '#065f46',
-            backgroundColor: '#ecfdf5',
-            border: '2px solid #10b981',
-            borderRadius: '16px',
-            padding: '32px 24px',
-            boxShadow: '0 10px 30px rgba(16, 185, 129, 0.2)',
-            animation: 'fadeIn 0.4s ease',
-          }}
-        >
-          <div style={{ fontSize: '48px', marginBottom: '12px' }}>✅</div>
-          <h3
-            style={{
-              fontSize: '22px',
-              fontWeight: '700',
-              marginBottom: '12px',
-              color: '#065f46',
-            }}
-          >
-            Request sent — confirmation pending
-          </h3>
-          <p style={{ fontSize: '15px', lineHeight: '1.6', color: '#047857' }}>
-            Your browser sent a subscription request to Brevo. This page cannot verify whether Brevo accepted or stored it, so your subscription is not confirmed yet. Check your inbox and spam folder for a confirmation email. Your subscription becomes active only after the confirmation step, if double opt-in is enabled.
-          </p>
-          <p style={{ fontSize: '13px', marginTop: '16px', color: '#059669' }}>
-            If no confirmation email arrives, check your address and contact us before submitting again.
-          </p>
-        </div>
-      </div>
-    )
-  }
-
   // Formulaire (idle ou error)
   return (
     <div style={{ width: '100%', maxWidth: '500px', margin: '0 auto' }}>
+      {/* Compact confirmation note; Brevo's no-cors response cannot be verified here. */}
+      {status === 'success' && (
+        <div
+          role="status"
+          aria-live="polite"
+          style={{
+            fontFamily: 'Poppins, sans-serif',
+            fontSize: '14px',
+            textAlign: 'center',
+            color: '#065f46',
+            backgroundColor: 'rgba(236, 253, 245, 0.96)',
+            border: '1px solid #6ee7b7',
+            borderRadius: '10px',
+            padding: '12px 16px',
+            marginBottom: '16px',
+          }}
+        >
+          Thank you! If Brevo accepts your request, a confirmation email will arrive shortly. Please check your inbox and spam folder.
+        </div>
+      )}
+
       {/* Message d'erreur */}
       {status === 'error' && (
         <div
