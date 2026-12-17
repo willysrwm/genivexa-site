@@ -1,4 +1,4 @@
-name: Build check
+name: Build and security checks
 
 on:
   push:
@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 jobs:
-  build:
-    name: Install dependencies and build Vite app
+  build-and-audit:
+    name: Install, audit dependencies and build
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -24,6 +24,9 @@ jobs:
 
       - name: Install dependencies
         run: npm install --no-audit --no-fund
+
+      - name: Audit dependency vulnerabilities
+        run: npm audit --audit-level=high
 
       - name: Build production assets
         run: npm run build
