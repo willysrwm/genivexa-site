@@ -18,7 +18,9 @@ Scope: Public website, visitor data, newsletter integration, repository, CI and 
 - No server-side secret should be placed in the frontend. The public Brevo form URL is not a private credential; protect the form through provider-side anti-abuse controls and monitor abuse.
 - A Content Security Policy has not yet been set. Do not add a restrictive CSP until all required script, style, image, font and connection origins have been inventoried and tested; an incorrect policy can break the site.
 - The current workflow grants contents: read, appropriately narrow for a build-only job. Keep CI permissions minimal.
-- Dependency audit, lockfile consistency, route testing, and a complete security review remain to be performed.
+- Automated npm audit and CodeQL checks now run in GitHub Actions on the authorized feature branch; weekly Dependabot updates are configured.
+- A committed npm lockfile is not present yet, so dependency resolution is not fully reproducible. Adding and reviewing a lockfile is a remaining hardening task.
+- Route testing, secret-history review, hosting-header verification and a complete security review remain to be performed.
 
 ## Hosting response headers
 Configure and verify, on Preview first:
@@ -33,7 +35,8 @@ Do not enable HSTS preload or a restrictive CSP without checking all domains, su
 ## Development and release controls
 - Use supported Node.js and maintained dependencies.
 - Prefer reproducible installs with a committed lockfile.
-- Run build and dependency vulnerability checks; review high/critical findings before release.
+- Run build, npm audit (currently configured to fail on high-severity findings), and CodeQL checks; review high/critical findings before release.
+- Keep Dependabot enabled for weekly npm and GitHub Actions dependency update proposals.
 - Keep GitHub Actions permissions least-privilege. Pin third-party Actions to reviewed commit SHAs when practical.
 - Do not expose source maps or debugging endpoints unnecessarily in production.
 - Check for accidental secrets before every release.
