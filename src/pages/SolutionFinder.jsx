@@ -1,63 +1,164 @@
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
+import { challenges } from '../data/challenges'
+
+const budgetOptions = [
+  { value: 'zero', label: 'Free / zero budget' },
+  { value: 'small', label: 'Small budget' },
+  { value: 'flexible', label: 'Flexible budget' },
+]
+const skillOptions = [
+  { value: 'beginner', label: 'Beginner — I prefer simple steps' },
+  { value: 'intermediate', label: 'Intermediate — I can configure tools' },
+  { value: 'advanced', label: 'Advanced — I can handle technical setup' },
+]
+const urgencyOptions = [
+  { value: 'now', label: 'I need a useful first step this week' },
+  { value: 'soon', label: 'I can plan and test over the next month' },
+  { value: 'explore', label: 'I am exploring options for later' },
+]
 
 export default function SolutionFinder() {
+  const [challengeId, setChallengeId] = useState(challenges[0].id)
+  const [budget, setBudget] = useState('zero')
+  const [skill, setSkill] = useState('beginner')
+  const [urgency, setUrgency] = useState('now')
+  const [showPlan, setShowPlan] = useState(false)
+
+  const challenge = useMemo(
+    () => challenges.find(item => item.id === challengeId) || challenges[0],
+    [challengeId]
+  )
+
+  const plan = useMemo(() => {
+    const firstStep = challenge.approach[0]
+    const implementation = skill === 'beginner'
+      ? 'Start with a manual checklist or a no-code option. Avoid connecting several services until the basic process works reliably.'
+      : skill === 'intermediate'
+        ? 'Compare two suitable no-code or low-code options, then build a small pilot with sample data before using live business information.'
+        : 'Compare the build-versus-buy trade-off, integration requirements and maintenance burden. Prototype the critical workflow before scaling.'
+    const costGuidance = budget === 'zero'
+      ? 'Prioritise existing tools, free tiers and a manual process improvement. Check usage caps, export limits and upgrade triggers before relying on a free plan.'
+      : budget === 'small'
+        ? 'Set a monthly spending ceiling and test one paid feature only if it removes a measurable bottleneck. Include setup time and usage-based charges in the cost.'
+        : 'Compare total cost of ownership, including seats, usage, integrations, support, migration and the time needed to maintain the solution.'
+    const timing = urgency === 'now'
+      ? 'This week: document one recurring task, choose a low-risk test case and define what a successful result would look like.'
+      : urgency === 'soon'
+        ? 'Over the next month: map the process, compare alternatives, run a limited pilot and review the results before wider adoption.'
+        : 'For now: collect examples of the problem, note current costs and constraints, and revisit the shortlist when the need becomes concrete.'
+    return { firstStep, implementation, costGuidance, timing }
+  }, [challenge, budget, skill, urgency])
+
   return (
     <main className="py-12 sm:py-16">
       <Helmet>
         <html lang="en" />
-        <title>How the GeniVexa Solution Finder Works</title>
-        <meta name="description" content="A practical, transparent process for understanding a business challenge, comparing possible approaches and choosing tools that fit your needs." />
+        <title>Guided Solution Finder | GeniVexa</title>
+        <meta name="description" content="Find a practical starting point for a business challenge based on your goal, budget, technical confidence and timeline." />
       </Helmet>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <header className="text-center max-w-3xl mx-auto mb-12">
+        <header className="text-center max-w-3xl mx-auto mb-10">
           <p className="text-sm font-bold uppercase tracking-widest text-emerald-700 mb-3">Your Challenges. Our Solutions.</p>
-          <h1 className="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">A clearer way to find your solution</h1>
+          <h1 className="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">Find a practical next step</h1>
           <p className="text-gray-600 text-lg leading-relaxed">
-            The right tool depends on the problem, your budget, your skills and the way your business works. GeniVexa helps you work through those decisions instead of starting with a product list.
+            Tell us what you want to improve. This guided decision aid turns your answers into a starting plan — without assuming that buying another tool is always the answer.
           </p>
         </header>
 
-        <section aria-label="How the Solution Finder works" className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-emerald-800 font-extrabold">01</span>
-            <h2 className="mt-5 text-xl font-extrabold text-slate-900">Understand the challenge</h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-600">Start with the task or business outcome you want to improve. Our challenge guides explain common pain points and practical ways to approach them.</p>
-          </article>
-          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-100 text-cyan-800 font-extrabold">02</span>
-            <h2 className="mt-5 text-xl font-extrabold text-slate-900">Compare your options</h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-600">Consider features, limitations, costs, learning curve and fit. A tool is not automatically the best answer; sometimes a simpler process works better.</p>
-          </article>
-          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-violet-800 font-extrabold">03</span>
-            <h2 className="mt-5 text-xl font-extrabold text-slate-900">Choose a practical next step</h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-600">Use the guide and directory to shortlist an option, verify current terms with its provider and test it against a real task before committing.</p>
-          </article>
-        </section>
-
-        <section className="mt-10 rounded-3xl bg-slate-950 p-7 sm:p-10 text-center text-white">
-          <h2 className="text-2xl sm:text-3xl font-extrabold">Ready to explore your challenge?</h2>
-          <p className="mt-3 max-w-2xl mx-auto text-slate-300">Browse the challenge guides to understand your options, or go straight to the directory if you already know what you are looking for.</p>
-          <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
-            <Link to="/outils" className="inline-flex justify-center rounded-xl bg-emerald-400 px-5 py-3 font-extrabold text-slate-950 transition-colors hover:bg-emerald-300">Explore challenges & tools →</Link>
-            <Link to="/testing-methodology" className="inline-flex justify-center rounded-xl border border-slate-500 px-5 py-3 font-bold text-white transition-colors hover:bg-white/10">How we evaluate tools</Link>
+        <section aria-labelledby="finder-form-heading" className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-9 shadow-sm">
+          <div className="mb-7">
+            <p className="text-xs font-bold uppercase tracking-widest text-emerald-700">Your situation</p>
+            <h2 id="finder-form-heading" className="mt-2 text-2xl font-extrabold text-slate-900">What would you like to solve?</h2>
+            <p className="mt-2 text-sm text-slate-600">Choose the closest match. You can change your answers at any time.</p>
           </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <label className="block sm:col-span-2">
+              <span className="mb-2 block text-sm font-bold text-slate-800">1. Your main challenge</span>
+              <select value={challengeId} onChange={event => { setChallengeId(event.target.value); setShowPlan(false) }} className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-800 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-200">
+                {challenges.map(item => <option key={item.id} value={item.id}>{item.title}</option>)}
+              </select>
+            </label>
+
+            <label className="block">
+              <span className="mb-2 block text-sm font-bold text-slate-800">2. Available budget</span>
+              <select value={budget} onChange={event => { setBudget(event.target.value); setShowPlan(false) }} className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-800 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-200">
+                {budgetOptions.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}
+              </select>
+            </label>
+
+            <label className="block">
+              <span className="mb-2 block text-sm font-bold text-slate-800">3. Technical confidence</span>
+              <select value={skill} onChange={event => { setSkill(event.target.value); setShowPlan(false) }} className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-800 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-200">
+                {skillOptions.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}
+              </select>
+            </label>
+
+            <label className="block sm:col-span-2">
+              <span className="mb-2 block text-sm font-bold text-slate-800">4. Your timeline</span>
+              <select value={urgency} onChange={event => { setUrgency(event.target.value); setShowPlan(false) }} className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-800 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-200">
+                {urgencyOptions.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}
+              </select>
+            </label>
+          </div>
+
+          <button type="button" onClick={() => setShowPlan(true)} className="mt-7 inline-flex w-full sm:w-auto items-center justify-center rounded-xl bg-emerald-600 px-6 py-3 font-extrabold text-white shadow-sm transition-colors hover:bg-emerald-700 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-300">
+            Build my starting plan <span className="ml-2" aria-hidden="true">→</span>
+          </button>
         </section>
 
-        <section aria-labelledby="evidence-heading" className="mt-10 rounded-xl bg-gray-50 border border-gray-200 p-5 sm:p-6">
-          <h2 id="evidence-heading" className="font-bold text-gray-900 text-lg mb-2">Our evidence standard</h2>
-          <p className="text-sm text-gray-600 mb-4">We distinguish discovery from evaluation. A tool only earns a tested or validated label after documented practical checks; commercial partnerships never buy a higher evidence status.</p>
-          <ol className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">1. Listed</strong><span className="text-gray-600">Identified and recorded in our directory.</span></li>
-            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">2. Evaluated</strong><span className="text-gray-600">Features, pricing, terms and limitations reviewed.</span></li>
-            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">3. Tested</strong><span className="text-gray-600">Practical tests performed and documented under stated conditions.</span></li>
-            <li className="rounded-lg bg-white border border-gray-200 p-3"><strong className="block text-gray-900">4. Validated</strong><span className="text-gray-600">Results checked against a defined use case and success criteria.</span></li>
-          </ol>
-          <p className="text-xs text-gray-500 mt-4">The finder is currently a guided research process, not an automated AI recommendation engine. Tools shown in the directory are not represented as independently tested unless a documented test says so. Verify current features, prices, availability and data practices with each provider.</p>
-          <p className="text-xs text-gray-500 mt-2">Some links may earn GeniVexa a commission at no extra cost to you. Commercial relationships do not determine evidence status or shortlist placement.</p>
+        {showPlan && (
+          <section aria-live="polite" aria-labelledby="plan-heading" className="mt-8 rounded-3xl border border-emerald-200 bg-emerald-50/60 p-6 sm:p-9">
+            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">Your guided starting plan</p>
+            <h2 id="plan-heading" className="mt-2 text-2xl sm:text-3xl font-extrabold text-slate-900">{challenge.title}</h2>
+            <p className="mt-3 leading-relaxed text-slate-700">{challenge.intro}</p>
+
+            <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+              <article className="rounded-2xl border border-white bg-white p-5">
+                <h3 className="font-extrabold text-slate-900">Start with the problem</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">{plan.firstStep}</p>
+              </article>
+              <article className="rounded-2xl border border-white bg-white p-5">
+                <h3 className="font-extrabold text-slate-900">Choose an approach that fits your skills</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">{plan.implementation}</p>
+              </article>
+              <article className="rounded-2xl border border-white bg-white p-5">
+                <h3 className="font-extrabold text-slate-900">Keep costs under control</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">{plan.costGuidance}</p>
+              </article>
+              <article className="rounded-2xl border border-white bg-white p-5">
+                <h3 className="font-extrabold text-slate-900">Your next milestone</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">{plan.timing}</p>
+              </article>
+            </div>
+
+            <div className="mt-6 rounded-2xl bg-slate-950 p-5 sm:p-6 text-white">
+              <h3 className="font-extrabold text-lg">Questions to check before committing</h3>
+              <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-200">
+                {challenge.evaluate.map(question => <li key={question} className="flex gap-2"><span className="text-emerald-300" aria-hidden="true">✓</span>{question}</li>)}
+              </ul>
+            </div>
+
+            <div className="mt-6 flex flex-col sm:flex-row gap-3">
+              <Link to={`/solutions/${challenge.id}`} className="inline-flex justify-center rounded-xl bg-emerald-600 px-5 py-3 font-bold text-white hover:bg-emerald-700">Explore this challenge guide →</Link>
+              <Link to="/outils" className="inline-flex justify-center rounded-xl border border-slate-300 bg-white px-5 py-3 font-bold text-slate-800 hover:bg-slate-50">Browse the tool directory</Link>
+              <button type="button" onClick={() => setShowPlan(false)} className="inline-flex justify-center rounded-xl border border-slate-300 px-5 py-3 font-bold text-slate-700 hover:bg-white">Edit my answers</button>
+            </div>
+          </section>
+        )}
+
+        <section className="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+          <h2 className="font-bold text-slate-900 text-lg mb-2">How to interpret this result</h2>
+          <p className="text-sm leading-relaxed text-slate-600">This is a transparent, rules-based guide built from the challenge framework and your selected constraints. It is not an AI diagnosis, a personalised financial quote or a guarantee of results. It does not rank products or claim that listed tools have been tested. Verify current features, prices, data practices and terms with each provider before adopting a solution.</p>
+          <p className="text-sm leading-relaxed text-slate-600 mt-3">Some directory links may earn GeniVexa a commission at no extra cost to you. Commercial relationships do not change this guide's advice or evidence labels.</p>
         </section>
+
+        <div className="mt-8 text-center">
+          <Link to="/testing-methodology" className="font-bold text-emerald-700 hover:text-emerald-900">Read how GeniVexa evaluates tools and evidence →</Link>
+        </div>
       </div>
     </main>
   )
