@@ -5,73 +5,71 @@ export default function Affiliation() {
   return (
     <>
       <Helmet>
-        <title>Affiliation | GeniVexa</title>
-        <meta name="description" content="Découvrez comment GeniVexa utilise les liens d'affiliation pour financer son contenu et fournir des recommandations honnêtes." />
+        <html lang="en" />
+        <title>Affiliate Disclosure | GeniVexa</title>
+        <meta name="description" content="Learn how GeniVexa uses affiliate links, how commissions work, and which partnerships are currently confirmed." />
       </Helmet>
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Link to="/" className="text-primary-600 hover:text-primary-700 font-semibold text-sm mb-8 inline-block">
-          ← Retour à l'accueil
+          ← Back to home
         </Link>
 
-        <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Politique d'Affiliation</h1>
-        <p className="text-gray-500 mb-8">Dernière mise à jour : 6 décembre 2026</p>
+        <h1 className="text-4xl font-extrabold text-gray-900 mb-8">Affiliate Disclosure</h1>
+        <p className="text-gray-500 mb-8">Last updated: December 6, 2026</p>
 
         <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
           <p>
-            Chez <strong>GeniVexa</strong>, nous croyons en la transparence. Cette page explique comment nous utilisons les liens d'affiliation pour financer notre travail et continuer à vous fournir des contenus gratuits et de qualité.
+            At <strong>GeniVexa</strong>, we believe in transparency. This page explains how affiliate links help support our work and the free content we publish.
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">1. Qu'est-ce qu'un lien d'affiliation ?</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">1. What is an affiliate link?</h2>
           <p>
-            Un lien d'affiliation est un lien hypertexte qui contient un identifiant unique. Lorsque vous cliquez sur ce lien et effectuez un achat sur le site du marchand, nous percevons une commission de la part de ce marchand.
+            An affiliate link contains a unique tracking identifier. If you follow one of these links and make a qualifying purchase or subscription, the merchant or affiliate program may pay us a commission.
           </p>
           <p>
-            <strong>Important :</strong> cette commission est versée par le marchand et <strong>ne vous coûte absolument rien de plus</strong>. Le prix que vous payez est exactement le même, que vous passiez par notre lien ou non.
-          </p>
-
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Pourquoi nous utilisons des liens d'affiliation ?</h2>
-          <p>
-            GeniVexa est un site indépendant. Nous ne vendons pas de produits directement. Pour financer la création de nos articles, nos comparatifs, nos tutoriels et nos tests d'outils, nous nous appuyons sur les commissions d'affiliation.
-          </p>
-          <p>
-            Cela nous permet de garder le site <strong>100% gratuit</strong> pour nos lecteurs, tout en continuant à investir du temps dans des contenus de qualité.
+            <strong>Important:</strong> where a commission is paid, it is paid by the merchant or affiliate program. It does not add a fee to your purchase through GeniVexa. The merchant's own pricing and terms still apply.
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">3. Notre engagement envers vous</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">2. Why do we use affiliate links?</h2>
           <p>
-            Nous nous engageons à :
+            Affiliate commissions can help support the research, comparisons, tutorials, and other resources published on GeniVexa. We do not currently sell our own products directly through this website.
           </p>
+          <p>
+            Our aim is to keep useful resources accessible while making the way this website is funded clear to readers.
+          </p>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">3. Our commitment to readers</h2>
+          <p>We aim to:</p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Présenter les outils avec prudence</strong>, en distinguant les informations vérifiées, les comparatifs et les retours d'expérience disponibles.</li>
-            <li><strong>Rester honnête et transparent</strong> dans nos comparatifs. Nous n'hésitons pas à mentionner les limites ou les inconvénients d'un outil, même si nous en sommes affiliés.</li>
-            <li><strong>Identifier clairement les liens d'affiliation</strong> dans nos articles, conformément aux exigences des programmes d'affiliation.</li>
+            <li><strong>Present tools carefully</strong>, distinguishing verified information, comparisons, and available user experiences.</li>
+            <li><strong>Be honest about trade-offs</strong>, including limitations and disadvantages, even when a product has an affiliate relationship with us.</li>
+            <li><strong>Identify affiliate links clearly</strong> so readers can recognize when a link may generate a commission.</li>
+            <li><strong>Put the problem first</strong>: a commercial relationship should not replace an assessment of a solution's suitability for the reader's needs.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Quels sont les outils dont nous sommes affiliés ?</h2>
-          <p>
-            À la date de mise à jour, nos partenariats d'affiliation confirmés concernent les outils suivants :
-          </p>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">4. Our currently confirmed affiliate partners</h2>
+          <p>As of the date shown above, our confirmed affiliate partnerships include:</p>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Systeme.io</strong> (plateforme tout-en-un : site, emailing, funnels)</li>
-            <li><strong>Make</strong> (automatisation)</li>
-            <li><strong>Notta AI</strong> (transcription automatique)</li>
+            <li><strong>Systeme.io</strong> (an all-in-one platform for websites, email marketing, and sales funnels)</li>
+            <li><strong>Make</strong> (workflow automation)</li>
+            <li><strong>Notta AI</strong> (meeting and audio transcription)</li>
           </ul>
           <p>
-            Nous sommes en cours de candidature auprès d'autres programmes. Les liens vers des outils qui ne figurent pas dans cette liste sont des liens vers leurs sites officiels et ne doivent pas être considérés comme des liens affiliés confirmés.
+            We may apply to other affiliate programs. Links to tools not listed above are links to their official websites and should not be interpreted as confirmed affiliate partnerships.
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Cookies et suivi</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mt-10">5. Cookies and tracking</h2>
           <p>
-            Les programmes d'affiliation utilisent des <strong>cookies de suivi</strong> pour identifier que vous avez cliqué sur notre lien. La durée de conservation de ces cookies dépend des conditions propres à chaque programme et est définie par les plateformes tierces.
+            Affiliate programs may use tracking technologies to attribute a visit or qualifying transaction to a referral. Their use, duration, and handling are governed by the relevant third-party program and its policies.
           </p>
           <p>
-            Pour en savoir plus sur notre utilisation des cookies, consultez notre <Link to="/politique-de-confidentialite" className="text-primary-600 underline">Politique de Confidentialité</Link>.
+            For more information about the website's cookie and analytics choices, please read our <Link to="/politique-de-confidentialite" className="text-primary-600 underline">Privacy Policy</Link>.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10">6. Contact</h2>
           <p>
-            Si vous avez des questions concernant notre politique d'affiliation, vous pouvez nous contacter à : <strong>genius.biz.company@gmail.com</strong>
+            If you have questions about this disclosure, contact us at: <strong>genius.biz.company@gmail.com</strong>
           </p>
         </div>
       </article>
