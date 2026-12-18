@@ -8,6 +8,7 @@ import CookieConsent from './components/CookieConsent'
 const Home = lazy(() => import('./pages/Home'))
 const Tools = lazy(() => import('./pages/Tools'))
 const Services = lazy(() => import('./pages/Services'))
+const ServiceDetail = lazy(() => import('./pages/ServiceDetail'))
 const SolutionFinder = lazy(() => import('./pages/SolutionFinder'))
 const ChallengeDetail = lazy(() => import('./pages/ChallengeDetail'))
 const TestingMethodology = lazy(() => import('./pages/TestingMethodology'))
@@ -29,6 +30,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/outils" element={<Tools />} />
             <Route path="/services" element={<Services />} />
+            <Route path="/services/:serviceSlug" element={<ServiceDetail />} />
             <Route path="/solution-finder" element={<SolutionFinder />} />
             <Route path="/solutions/:challengeId" element={<ChallengeDetail />} />
             <Route path="/testing-methodology" element={<TestingMethodology />} />
