@@ -5,6 +5,7 @@ import ScrollToTop from './components/ScrollToTop'
 import CookieConsent from './components/CookieConsent'
 import Home from './pages/Home'
 import Tools from './pages/Tools'
+import Services from './pages/Services'
 import SolutionFinder from './pages/SolutionFinder'
 import ChallengeDetail from './pages/ChallengeDetail'
 import TestingMethodology from './pages/TestingMethodology'
@@ -24,6 +25,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/outils" element={<Tools />} />
+          <Route path="/services" element={<Services />} />
           <Route path="/solution-finder" element={<SolutionFinder />} />
           <Route path="/solutions/:challengeId" element={<ChallengeDetail />} />
           <Route path="/testing-methodology" element={<TestingMethodology />} />
