@@ -20,7 +20,7 @@ export default function ChallengeDetail() {
     <main className="py-12 sm:py-16">
       <Helmet>
         <html lang="en" />
-        <title>{challenge.title} | GeniVexa Solutions</title>
+        <title>{challenge.title} | GeniVexa Tools</title>
         <meta name="description" content={challenge.shortDescription} />
       </Helmet>
 
@@ -28,7 +28,7 @@ export default function ChallengeDetail() {
         <nav aria-label="Breadcrumb" className="text-sm text-slate-500 mb-8">
           <Link to="/" className="hover:text-emerald-700">Home</Link>
           <span className="mx-2" aria-hidden="true">/</span>
-          <Link to="/outils" className="hover:text-emerald-700">Solutions</Link>
+          <Link to="/outils" className="hover:text-emerald-700">Tools</Link>
           <span className="mx-2" aria-hidden="true">/</span>
           <span className="text-slate-800 font-semibold" aria-current="page">{challenge.title}</span>
         </nav>
