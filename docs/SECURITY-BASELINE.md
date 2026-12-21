@@ -20,7 +20,7 @@ Scope: Public website, visitor data, newsletter integration, repository, CI and 
 - The current workflow grants contents: read, appropriately narrow for a build-only job. Keep CI permissions minimal.
 - Automated npm audit and CodeQL checks run in GitHub Actions on the authorized feature branch; both checks succeeded on commit `ec1006760b5fce8e420db0782cf445b57c23792e`. Weekly Dependabot updates are configured.
 - `package-lock.json` is now committed on the authorized feature branch (lockfileVersion 3) and was checked against the root `package.json` dependency declarations.
-- The CI install step has been changed to `npm ci --no-audit --no-fund` so CI installs from the committed lockfile rather than resolving a fresh dependency tree. The updated workflow must complete successfully before this change is considered validated.
+- The CI install step has been changed to `npm ci --no-audit --no-fund` so CI installs from the committed lockfile rather than resolving a fresh dependency tree. The updated workflow completed successfully on commit `cc74dae97890e79958c53efb20c8b9e61c4db1f1` (dependency installation, npm audit and production build all passed).
 - Route testing, secret-history review, hosting-header verification and a complete security review remain to be performed.
 
 ## Hosting response headers
