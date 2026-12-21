@@ -18,8 +18,9 @@ Scope: Public website, visitor data, newsletter integration, repository, CI and 
 - No server-side secret should be placed in the frontend. The public Brevo form URL is not a private credential; protect the form through provider-side anti-abuse controls and monitor abuse.
 - A Content Security Policy has not yet been set. Do not add a restrictive CSP until all required script, style, image, font and connection origins have been inventoried and tested; an incorrect policy can break the site.
 - The current workflow grants contents: read, appropriately narrow for a build-only job. Keep CI permissions minimal.
-- Automated npm audit and CodeQL checks now run in GitHub Actions on the authorized feature branch; weekly Dependabot updates are configured.
-- A committed npm lockfile is not present yet, so dependency resolution is not fully reproducible. Adding and reviewing a lockfile is a remaining hardening task.
+- Automated npm audit and CodeQL checks run in GitHub Actions on the authorized feature branch; both checks succeeded on commit `ec1006760b5fce8e420db0782cf445b57c23792e`. Weekly Dependabot updates are configured.
+- `package-lock.json` is now committed on the authorized feature branch (lockfileVersion 3) and was checked against the root `package.json` dependency declarations.
+- The CI install step has been changed to `npm ci --no-audit --no-fund` so CI installs from the committed lockfile rather than resolving a fresh dependency tree. The updated workflow must complete successfully before this change is considered validated.
 - Route testing, secret-history review, hosting-header verification and a complete security review remain to be performed.
 
 ## Hosting response headers
