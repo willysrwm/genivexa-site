@@ -24,6 +24,56 @@ export default function Home() {
       <DynamicAINews />
       <FeaturedTools />
 
+      <section className="relative overflow-hidden bg-slate-950 py-16 sm:py-20">
+        <div className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full bg-cyan-500/20 blur-3xl" aria-hidden="true" />
+        <div className="pointer-events-none absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-emerald-500/15 blur-3xl" aria-hidden="true" />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-cyan-200">
+              A clearer path to the right solution
+            </span>
+            <h2 className="mt-5 text-3xl font-extrabold leading-tight text-white sm:text-4xl">
+              Less tool overload.<br className="hidden sm:block" /> More confident decisions.
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              You do not need another list of trendy apps. Start with the work you need to improve, then explore options with practical criteria.
+            </p>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-3">
+            <article className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-300/15 text-2xl" aria-hidden="true">🎯</div>
+              <p className="mt-5 text-xs font-black uppercase tracking-[0.18em] text-cyan-200">Step 01</p>
+              <h3 className="mt-2 text-xl font-extrabold text-white">Start with your challenge</h3>
+              <p className="mt-3 text-sm leading-relaxed text-slate-300">Identify the task, bottleneck or business goal you want to address before choosing a tool.</p>
+            </article>
+
+            <article className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-300/15 text-2xl" aria-hidden="true">🔎</div>
+              <p className="mt-5 text-xs font-black uppercase tracking-[0.18em] text-violet-200">Step 02</p>
+              <h3 className="mt-2 text-xl font-extrabold text-white">Compare what matters</h3>
+              <p className="mt-3 text-sm leading-relaxed text-slate-300">Look at features, pricing, integrations, privacy and the effort needed to put each option to work.</p>
+            </article>
+
+            <article className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-300/15 text-2xl" aria-hidden="true">🧭</div>
+              <p className="mt-5 text-xs font-black uppercase tracking-[0.18em] text-emerald-200">Step 03</p>
+              <h3 className="mt-2 text-xl font-extrabold text-white">Choose your next step</h3>
+              <p className="mt-3 text-sm leading-relaxed text-slate-300">Use practical guides and decision checks to decide what to test, adapt or leave aside.</p>
+            </article>
+          </div>
+
+          <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link to="/solution-finder" className="inline-flex w-full items-center justify-center rounded-xl bg-emerald-400 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-emerald-950/30 transition hover:-translate-y-0.5 hover:bg-emerald-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-200 sm:w-auto">
+              Find your starting point <span className="ml-2" aria-hidden="true">→</span>
+            </Link>
+            <Link to="/testing-methodology" className="inline-flex w-full items-center justify-center rounded-xl border border-white/25 px-6 py-3.5 text-sm font-bold text-white transition hover:border-white/50 hover:bg-white/10 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-200 sm:w-auto">
+              How we assess tools
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="py-16 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-9">
