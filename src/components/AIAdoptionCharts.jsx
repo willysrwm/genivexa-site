@@ -1,0 +1,131 @@
+import { Link } from 'react-router-dom'
+
+const adoptionTrend = [
+  { year: '2023', value: 8.7 },
+  { year: '2024', value: 14.2 },
+  { year: '2025', value: 20.2 },
+]
+
+const adoptionBySize = [
+  { label: 'Small firms', value: 17.4, note: 'Small enterprises' },
+  { label: 'All firms', value: 20.2, note: 'OECD average' },
+  { label: 'Large firms', value: 52, note: 'Large enterprises' },
+]
+
+export default function AIAdoptionCharts() {
+  const points = adoptionTrend.map((item, index) => ({
+    ...item,
+    x: 64 + index * 220,
+    y: 220 - (item.value / 25) * 170,
+  }))
+  const line = points.map(point => `${point.x},${point.y}`).join(' ')
+
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-b from-sky-50 via-white to-indigo-50 py-16 sm:py-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto mb-10 max-w-3xl text-center">
+          <span className="inline-flex rounded-full border border-sky-200 bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-sky-700 shadow-sm">
+            Business intelligence · Real-world data
+          </span>
+          <h2 className="mt-5 text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl">
+            AI adoption is growing — but the gap remains
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+            A snapshot of AI adoption across OECD businesses, using published figures rather than promotional estimates.
+          </p>
+        </div>
+
+        <div className="grid gap-6 lg:grid-cols-2">
+          <article className="rounded-3xl border border-sky-100 bg-white p-6 shadow-lg shadow-sky-900/5 sm:p-8">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <p className="text-xs font-black uppercase tracking-[0.16em] text-sky-700">01 · Adoption trend</p>
+                <h3 className="mt-2 text-xl font-extrabold text-slate-900">Businesses using AI</h3>
+                <p className="mt-1 text-sm text-slate-500">Share of firms across OECD countries</p>
+              </div>
+              <span className="rounded-2xl bg-sky-50 px-3 py-2 text-2xl font-black text-sky-700">20.2%</span>
+            </div>
+
+            <div className="mt-6 rounded-2xl bg-gradient-to-br from-sky-50 to-indigo-50 p-3 sm:p-4">
+              <svg viewBox="0 0 560 270" role="img" aria-label="Line chart: firms using AI increased from 8.7 percent in 2023 to 14.2 percent in 2024 and 20.2 percent in 2025." className="h-auto w-full">
+                {[0, 5, 10, 15, 20, 25].map(value => {
+                  const y = 220 - (value / 25) * 170
+                  return (
+                    <g key={value}>
+                      <line x1="54" y1={y} x2="520" y2={y} stroke="#cbd5e1" strokeDasharray="4 6" />
+                      <text x="42" y={y + 4} textAnchor="end" fontSize="11" fill="#64748b">{value}%</text>
+                    </g>
+                  )
+                })}
+                <polyline points={line} fill="none" stroke="#0284c7" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+                <path d={`M ${points[0].x} ${points[0].y} ${points.map(point => `L ${point.x} ${point.y}`).join(' ')} L ${points[2].x} 220 L ${points[0].x} 220 Z`} fill="#38bdf8" opacity="0.13" />
+                {points.map(point => (
+                  <g key={point.year}>
+                    <circle cx={point.x} cy={point.y} r="8" fill="#fff" stroke="#0284c7" strokeWidth="4" />
+                    <text x={point.x} y={point.y - 17} textAnchor="middle" fontSize="15" fontWeight="800" fill="#075985">{point.value}%</text>
+                    <text x={point.x} y="246" textAnchor="middle" fontSize="13" fontWeight="700" fill="#475569">{point.year}</text>
+                  </g>
+                ))}
+              </svg>
+            </div>
+            <p className="mt-4 text-sm leading-relaxed text-slate-600">
+              AI use among firms more than doubled between 2023 and 2025. The figures describe reported adoption, not proof that every implementation delivers business value.
+            </p>
+          </article>
+
+          <article className="rounded-3xl border border-violet-100 bg-white p-6 shadow-lg shadow-violet-900/5 sm:p-8">
+            <div>
+              <p className="text-xs font-black uppercase tracking-[0.16em] text-violet-700">02 · Adoption gap</p>
+              <h3 className="mt-2 text-xl font-extrabold text-slate-900">Adoption by company size</h3>
+              <p className="mt-1 text-sm text-slate-500">Firms reporting AI use · 2025</p>
+            </div>
+
+            <div className="mt-8 space-y-7">
+              {adoptionBySize.map((item, index) => (
+                <div key={item.label}>
+                  <div className="mb-2 flex items-end justify-between gap-3">
+                    <div>
+                      <p className="font-bold text-slate-800">{item.label}</p>
+                      <p className="text-xs text-slate-500">{item.note}</p>
+                    </div>
+                    <p className="text-xl font-black tabular-nums text-slate-900">{item.value}%</p>
+                  </div>
+                  <div className="h-4 overflow-hidden rounded-full bg-slate-100">
+                    <div
+                      className={`h-full rounded-full ${index === 0 ? 'bg-gradient-to-r from-cyan-400 to-sky-500' : index === 1 ? 'bg-gradient-to-r from-indigo-400 to-violet-500' : 'bg-gradient-to-r from-fuchsia-400 to-violet-600'}`}
+                      style={{ width: `${(item.value / 60) * 100}%` }}
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-amber-100 bg-amber-50 p-4">
+              <p className="text-sm font-bold text-amber-900">What this means for smaller businesses</p>
+              <p className="mt-1 text-sm leading-relaxed text-amber-800">
+                There is room to catch up. Start with a focused, low-risk use case, check the total cost and keep human oversight where it matters.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div className="mt-7 flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white/80 px-5 py-4 text-xs leading-relaxed text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+          <p>
+            Source: OECD, “AI use by individuals surges across the OECD as adoption by firms continues to expand” (2026). Values: 8.7% (2023), 14.2% (2024), 20.2% (2025); small firms 17.4%, large firms 52.0%.
+          </p>
+          <a href="https://www.oecd.org/en/about/news/announcements/2026/01/ai-use-by-individuals-surges-across-the-oecd-as-adoption-by-firms-continues-to-expand.html" target="_blank" rel="noreferrer" className="shrink-0 font-bold text-sky-700 underline decoration-sky-300 underline-offset-4 hover:text-sky-900">
+            Read OECD source ↗
+          </a>
+        </div>
+        <p className="mt-4 text-center text-xs text-slate-500">
+          Figures are OECD-wide and should not be interpreted as Madagascar-specific adoption rates.
+        </p>
+        <div className="mt-6 text-center">
+          <Link to="/solution-finder" className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-700 focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-200">
+            Find a practical starting point <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}
