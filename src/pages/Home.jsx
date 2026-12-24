@@ -7,6 +7,7 @@ import DynamicGallery from '../components/DynamicGallery'
 import BrevoForm from '../components/BrevoForm'
 import ChallengeCards from '../components/ChallengeCards'
 import DynamicAINews from '../components/DynamicAINews'
+import AIAdoptionCharts from '../components/AIAdoptionCharts'
 
 export default function Home() {
   const categories = [...new Set(tools.map(tool => tool.category))]
@@ -91,6 +92,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <AIAdoptionCharts />
 
       <section className="py-16 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
