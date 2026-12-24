@@ -6,6 +6,13 @@ const adoptionTrend = [
   { year: '2025', value: 20.2 },
 ]
 
+const commonAITasks = [
+  { label: 'Analyse written language', value: 11.8 },
+  { label: 'Generate images, video or audio', value: 9.5 },
+  { label: 'Generate written or spoken language', value: 8.8 },
+  { label: 'Convert speech to machine-readable text', value: 7.2 },
+]
+
 const adoptionByIndustry = [
   { label: 'Information & communication', value: 57.51 },
   { label: 'Professional & scientific services', value: 36.90 },
@@ -151,6 +158,42 @@ export default function AIAdoptionCharts() {
           <p className="mt-4 text-xs leading-relaxed text-slate-500">
             Source: OECD Data Explorer, “ICT Access and Usage by Businesses” (2025), measure: businesses using AI, enterprises with 10 or more employees. Values shown for selected industries; not all sectors are displayed.
             {' '}<a href="https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.DEP&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_ICT_B%40DF_BUSINESSES&df%5Bvs%5D=1.0&dq=OECD.A.G14_B...S_GE10&ly%5Bcl%5D=TIME_PERIOD&pd=2020%2C&pg=0&snb=5&tm=ict+usage+&to%5BTIME_PERIOD%5D=false&vw=tb" target="_blank" rel="noreferrer" className="font-bold text-emerald-700 underline underline-offset-4 hover:text-emerald-900">Open OECD dataset ↗</a>
+          </p>
+        </article>
+
+        <article className="mt-6 rounded-3xl border border-amber-100 bg-white p-6 shadow-lg shadow-amber-900/5 sm:p-8">
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <p className="text-xs font-black uppercase tracking-[0.16em] text-amber-700">04 · Practical AI use cases</p>
+              <h3 className="mt-2 text-xl font-extrabold text-slate-900">What are businesses using AI for?</h3>
+              <p className="mt-1 text-sm text-slate-500">Most frequently reported AI technology uses · EU · 2025</p>
+            </div>
+            <span className="rounded-2xl bg-amber-50 px-3 py-2 text-sm font-extrabold text-amber-800">Share of enterprises</span>
+          </div>
+
+          <div className="mt-7 grid gap-5 sm:grid-cols-2">
+            {commonAITasks.map((item, index) => (
+              <div key={item.label} className="rounded-2xl border border-slate-100 bg-slate-50/80 p-4">
+                <div className="flex min-h-12 items-start justify-between gap-3">
+                  <p className="text-sm font-bold leading-snug text-slate-800">{item.label}</p>
+                  <p className="shrink-0 text-lg font-black tabular-nums text-slate-900">{item.value.toFixed(1)}%</p>
+                </div>
+                <div className="mt-3 h-3 overflow-hidden rounded-full bg-white">
+                  <div
+                    className={`h-full rounded-full ${index === 0 ? 'bg-gradient-to-r from-amber-400 to-orange-500' : index === 1 ? 'bg-gradient-to-r from-rose-400 to-pink-500' : index === 2 ? 'bg-gradient-to-r from-violet-400 to-fuchsia-500' : 'bg-gradient-to-r from-sky-400 to-cyan-500'}`}
+                    style={{ width: `${(item.value / 15) * 100}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-5 rounded-2xl border border-amber-100 bg-amber-50 p-4 text-sm leading-relaxed text-amber-950">
+            These are reported technology uses, not exclusive categories. One enterprise may use more than one type of AI.
+          </p>
+          <p className="mt-4 text-xs leading-relaxed text-slate-500">
+            Source: Eurostat, “20% of EU enterprises use AI technologies” (11 December 2025), enterprises with 10 or more employees. Figures are the share of all EU enterprises reporting each listed use.
+            {' '}<a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2" target="_blank" rel="noreferrer" className="font-bold text-amber-700 underline underline-offset-4 hover:text-amber-900">Read Eurostat release ↗</a>
           </p>
         </article>
 
