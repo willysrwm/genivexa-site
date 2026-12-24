@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { challenges } from '../data/challenges'
 
@@ -20,7 +20,12 @@ const urgencyOptions = [
 ]
 
 export default function SolutionFinder() {
-  const [challengeId, setChallengeId] = useState(challenges[0].id)
+  const [searchParams] = useSearchParams()
+  const requestedChallengeId = searchParams.get('challenge')
+  const initialChallengeId = challenges.some(item => item.id === requestedChallengeId)
+    ? requestedChallengeId
+    : challenges[0].id
+  const [challengeId, setChallengeId] = useState(initialChallengeId)
   const [budget, setBudget] = useState('zero')
   const [skill, setSkill] = useState('beginner')
   const [urgency, setUrgency] = useState('now')
