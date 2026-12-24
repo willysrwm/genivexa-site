@@ -76,8 +76,8 @@ export default function AIAdoptionCharts() {
                 <polyline points={line} fill="none" stroke="#0284c7" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
                 <path d={`M ${points[0].x} ${points[0].y} ${points.map(point => `L ${point.x} ${point.y}`).join(' ')} L ${points[2].x} 220 L ${points[0].x} 220 Z`} fill="#38bdf8" opacity="0.13" />
                 {points.map(point => (
-                  <g key={point.year}>
-                    <circle cx={point.x} cy={point.y} r="8" fill="#fff" stroke="#0284c7" strokeWidth="4" />
+                  <g key={point.year} className="group/point cursor-pointer outline-none" tabIndex="0" role="img" aria-label={`${point.year}: ${point.value}%`}>
+                    <circle cx={point.x} cy={point.y} r="8" fill="#fff" stroke="#0284c7" strokeWidth="4" className="origin-center transition-transform duration-300 ease-out group-hover/point:scale-150 group-focus/point:scale-150" />
                     <text x={point.x} y={point.y - 17} textAnchor="middle" fontSize="15" fontWeight="800" fill="#075985">{point.value}%</text>
                     <text x={point.x} y="246" textAnchor="middle" fontSize="13" fontWeight="700" fill="#475569">{point.year}</text>
                   </g>
@@ -98,8 +98,8 @@ export default function AIAdoptionCharts() {
 
             <div className="mt-8 space-y-7">
               {adoptionBySize.map((item, index) => (
-                <div key={item.label}>
-                  <div className="mb-2 flex items-end justify-between gap-3">
+                <div key={item.label} className="group/chart-row rounded-xl p-2 -mx-2 transition-all duration-300 hover:bg-slate-50 hover:shadow-sm focus-within:bg-slate-50">
+                  <div className="mb-2 flex items-end justify-between gap-3 transition-transform duration-300 group-hover/chart-row:translate-x-1">
                     <div>
                       <p className="font-bold text-slate-800">{item.label}</p>
                       <p className="text-xs text-slate-500">{item.note}</p>
@@ -138,7 +138,7 @@ export default function AIAdoptionCharts() {
           <div className="mt-7 space-y-5">
             {adoptionByIndustry.map((item, index) => (
               <div key={item.label}>
-                <div className="mb-2 flex items-center justify-between gap-3">
+                <div className="mb-2 flex items-center justify-between gap-3 transition-transform duration-300 group-hover/chart-row:translate-x-1">
                   <p className="text-sm font-semibold text-slate-800">{item.label}</p>
                   <p className="shrink-0 text-sm font-black tabular-nums text-slate-900">{item.value.toFixed(1)}%</p>
                 </div>
@@ -171,23 +171,14 @@ export default function AIAdoptionCharts() {
             <span className="rounded-2xl bg-amber-50 px-3 py-2 text-sm font-extrabold text-amber-800">Share of enterprises</span>
           </div>
 
-          <div className="mt-7 grid gap-5 sm:grid-cols-2">
+          <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
             {commonAITasks.map((item, index) => (
-              <div key={item.label} className="rounded-2xl border border-slate-100 bg-slate-50/80 p-4">
-                <div className="flex min-h-12 items-start justify-between gap-3">
-                  <p className="text-sm font-bold leading-snug text-slate-800">{item.label}</p>
-                  <p className="shrink-0 text-lg font-black tabular-nums text-slate-900">{item.value.toFixed(1)}%</p>
-                </div>
-                <div className="mt-3 h-3 overflow-hidden rounded-full bg-white">
-                  <div
-                    className={`h-full rounded-full ${index === 0 ? 'bg-gradient-to-r from-amber-400 to-orange-500' : index === 1 ? 'bg-gradient-to-r from-rose-400 to-pink-500' : index === 2 ? 'bg-gradient-to-r from-violet-400 to-fuchsia-500' : 'bg-gradient-to-r from-sky-400 to-cyan-500'}`}
-                    style={{ width: `${(item.value / 15) * 100}%` }}
-                  />
-                </div>
+              <div key={item.label} className="group/bubble flex min-h-44 flex-col items-center justify-center rounded-2xl border border-slate-100 bg-gradient-to-b from-slate-50 to-white p-3 text-center transition-all duration-300 hover:-translate-y-2 hover:border-amber-200 hover:shadow-xl hover:shadow-amber-900/10 focus-within:-translate-y-2">
+                <div className={["flex h-24 w-24 items-center justify-center rounded-full text-lg font-black tabular-nums text-white shadow-lg ring-4 ring-white transition-all duration-300 ease-out group-hover/bubble:scale-110 group-hover/bubble:rotate-3 group-hover/bubble:shadow-xl", "bg-gradient-to-br from-amber-400 to-orange-500", "bg-gradient-to-br from-rose-400 to-pink-500", "bg-gradient-to-br from-violet-400 to-fuchsia-500", "bg-gradient-to-br from-sky-400 to-cyan-500"][index]}>{item.value.toFixed(1)}%</div>
+                <p className="mt-4 text-xs font-bold leading-snug text-slate-700 transition-colors duration-300 group-hover/bubble:text-slate-950">{item.label}</p>
               </div>
             ))}
           </div>
-
           <p className="mt-5 rounded-2xl border border-amber-100 bg-amber-50 p-4 text-sm leading-relaxed text-amber-950">
             These are reported technology uses, not exclusive categories. One enterprise may use more than one type of AI.
           </p>
