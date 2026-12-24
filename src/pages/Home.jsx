@@ -40,27 +40,45 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-3">
-            <article className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-300/15 text-2xl" aria-hidden="true">🎯</div>
-              <p className="mt-5 text-xs font-black uppercase tracking-[0.18em] text-cyan-200">Step 01</p>
-              <h3 className="mt-2 text-xl font-extrabold text-white">Start with your challenge</h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-300">Identify the task, bottleneck or business goal you want to address before choosing a tool.</p>
-            </article>
+          <div className="grid gap-6 md:grid-cols-3">
+            <Link
+              to="/solution-finder"
+              className="group relative isolate overflow-hidden rounded-3xl border border-cyan-200/30 bg-gradient-to-br from-cyan-500 via-sky-600 to-blue-800 p-7 shadow-xl shadow-cyan-950/25 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-cyan-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-200 motion-reduce:transform-none motion-reduce:transition-none"
+            >
+              <span className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/20 blur-2xl transition duration-700 group-hover:scale-150" aria-hidden="true" />
+              <span className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-white/80 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
+              <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl border border-white/25 bg-white/15 text-3xl shadow-lg transition duration-500 group-hover:rotate-6 group-hover:scale-110" aria-hidden="true">🎯</div>
+              <p className="relative mt-6 text-xs font-black uppercase tracking-[0.2em] text-cyan-100">Step 01 · Discover</p>
+              <h3 className="relative mt-2 text-2xl font-extrabold text-white">Start with your challenge</h3>
+              <p className="relative mt-3 min-h-20 text-sm leading-relaxed text-white/90">Identify the task, bottleneck or business goal you want to address before choosing a tool.</p>
+              <span className="relative mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-white">Explore the Solution Finder <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-2">→</span></span>
+            </Link>
 
-            <article className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-300/15 text-2xl" aria-hidden="true">🔎</div>
-              <p className="mt-5 text-xs font-black uppercase tracking-[0.18em] text-violet-200">Step 02</p>
-              <h3 className="mt-2 text-xl font-extrabold text-white">Compare what matters</h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-300">Look at features, pricing, integrations, privacy and the effort needed to put each option to work.</p>
-            </article>
+            <Link
+              to="/testing-methodology"
+              className="group relative isolate overflow-hidden rounded-3xl border border-fuchsia-200/30 bg-gradient-to-br from-violet-600 via-purple-700 to-fuchsia-800 p-7 shadow-xl shadow-purple-950/25 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-fuchsia-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-fuchsia-200 motion-reduce:transform-none motion-reduce:transition-none"
+            >
+              <span className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/20 blur-2xl transition duration-700 group-hover:scale-150" aria-hidden="true" />
+              <span className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-white/80 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
+              <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl border border-white/25 bg-white/15 text-3xl shadow-lg transition duration-500 group-hover:-rotate-6 group-hover:scale-110" aria-hidden="true">🔎</div>
+              <p className="relative mt-6 text-xs font-black uppercase tracking-[0.2em] text-fuchsia-100">Step 02 · Evaluate</p>
+              <h3 className="relative mt-2 text-2xl font-extrabold text-white">Compare what matters</h3>
+              <p className="relative mt-3 min-h-20 text-sm leading-relaxed text-white/90">See how we assess features, pricing, integrations, privacy and the effort needed to put each option to work.</p>
+              <span className="relative mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-white">See our evaluation method <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-2">→</span></span>
+            </Link>
 
-            <article className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-300/15 text-2xl" aria-hidden="true">🧭</div>
-              <p className="mt-5 text-xs font-black uppercase tracking-[0.18em] text-emerald-200">Step 03</p>
-              <h3 className="mt-2 text-xl font-extrabold text-white">Choose your next step</h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-300">Use practical guides and decision checks to decide what to test, adapt or leave aside.</p>
-            </article>
+            <Link
+              to="/services"
+              className="group relative isolate overflow-hidden rounded-3xl border border-amber-200/30 bg-gradient-to-br from-amber-500 via-orange-600 to-rose-700 p-7 shadow-xl shadow-orange-950/25 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-orange-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-200 motion-reduce:transform-none motion-reduce:transition-none"
+            >
+              <span className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/20 blur-2xl transition duration-700 group-hover:scale-150" aria-hidden="true" />
+              <span className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-white/80 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
+              <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl border border-white/25 bg-white/15 text-3xl shadow-lg transition duration-500 group-hover:rotate-6 group-hover:scale-110" aria-hidden="true">🧭</div>
+              <p className="relative mt-6 text-xs font-black uppercase tracking-[0.2em] text-amber-100">Step 03 · Take action</p>
+              <h3 className="relative mt-2 text-2xl font-extrabold text-white">Choose your next step</h3>
+              <p className="relative mt-3 min-h-20 text-sm leading-relaxed text-white/90">Explore tailored services and practical support to adapt tools, improve workflows or modernise your business.</p>
+              <span className="relative mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-white">Explore services <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-2">→</span></span>
+            </Link>
           </div>
 
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
