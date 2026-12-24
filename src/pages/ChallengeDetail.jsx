@@ -40,8 +40,8 @@ export default function ChallengeDetail() {
             <div className="text-4xl mb-4" aria-hidden="true">{challenge.icon}</div>
             <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight">{challenge.title}</h1>
             <p className="mt-5 text-lg sm:text-xl leading-relaxed text-slate-200">{challenge.intro}</p>
-            <Link to="/solution-finder" className="inline-flex mt-8 items-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-slate-900 transition-colors hover:bg-cyan-100 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-300">
-              Explore another challenge <span aria-hidden="true">→</span>
+            <Link to={`/solution-finder?challenge=${challenge.id}`} className="inline-flex mt-8 items-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-slate-900 transition-colors hover:bg-cyan-100 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-300">
+              Build a plan for this challenge <span aria-hidden="true">→</span>
             </Link>
           </div>
         </header>
