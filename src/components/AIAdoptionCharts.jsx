@@ -6,6 +6,15 @@ const adoptionTrend = [
   { year: '2025', value: 20.2 },
 ]
 
+const adoptionByIndustry = [
+  { label: 'Information & communication', value: 57.51 },
+  { label: 'Professional & scientific services', value: 36.90 },
+  { label: 'Wholesale trade', value: 23.17 },
+  { label: 'Real estate', value: 20.11 },
+  { label: 'Manufacturing', value: 19.46 },
+  { label: 'Construction', value: 11.21 },
+]
+
 const adoptionBySize = [
   { label: 'Small firms', value: 17.4, note: 'Small enterprises' },
   { label: 'All firms', value: 20.2, note: 'OECD average' },
@@ -108,6 +117,42 @@ export default function AIAdoptionCharts() {
             </div>
           </article>
         </div>
+
+        <article className="mt-6 rounded-3xl border border-emerald-100 bg-white p-6 shadow-lg shadow-emerald-900/5 sm:p-8">
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <p className="text-xs font-black uppercase tracking-[0.16em] text-emerald-700">03 · Industry comparison</p>
+              <h3 className="mt-2 text-xl font-extrabold text-slate-900">Where are businesses using AI most?</h3>
+              <p className="mt-1 text-sm text-slate-500">Selected OECD industries · 2025 · Enterprises with 10+ employees</p>
+            </div>
+            <span className="rounded-2xl bg-emerald-50 px-3 py-2 text-sm font-extrabold text-emerald-800">Share using AI</span>
+          </div>
+
+          <div className="mt-7 space-y-5">
+            {adoptionByIndustry.map((item, index) => (
+              <div key={item.label}>
+                <div className="mb-2 flex items-center justify-between gap-3">
+                  <p className="text-sm font-semibold text-slate-800">{item.label}</p>
+                  <p className="shrink-0 text-sm font-black tabular-nums text-slate-900">{item.value.toFixed(1)}%</p>
+                </div>
+                <div className="h-3 overflow-hidden rounded-full bg-slate-100">
+                  <div
+                    className={`h-full rounded-full ${index === 0 ? 'bg-gradient-to-r from-emerald-400 to-teal-500' : index === 1 ? 'bg-gradient-to-r from-sky-400 to-blue-500' : index === 2 ? 'bg-gradient-to-r from-violet-400 to-indigo-500' : 'bg-gradient-to-r from-cyan-400 to-emerald-400'}`}
+                    style={{ width: `${(item.value / 60) * 100}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-6 rounded-2xl border border-emerald-100 bg-emerald-50 p-4 text-sm leading-relaxed text-emerald-950">
+            The gap between industries is substantial. These figures describe adoption, not the return on investment or suitability of AI for every business.
+          </p>
+          <p className="mt-4 text-xs leading-relaxed text-slate-500">
+            Source: OECD Data Explorer, “ICT Access and Usage by Businesses” (2025), measure: businesses using AI, enterprises with 10 or more employees. Values shown for selected industries; not all sectors are displayed.
+            {' '}<a href="https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.DEP&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_ICT_B%40DF_BUSINESSES&df%5Bvs%5D=1.0&dq=OECD.A.G14_B...S_GE10&ly%5Bcl%5D=TIME_PERIOD&pd=2020%2C&pg=0&snb=5&tm=ict+usage+&to%5BTIME_PERIOD%5D=false&vw=tb" target="_blank" rel="noreferrer" className="font-bold text-emerald-700 underline underline-offset-4 hover:text-emerald-900">Open OECD dataset ↗</a>
+          </p>
+        </article>
 
         <div className="mt-7 flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white/80 px-5 py-4 text-xs leading-relaxed text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <p>
