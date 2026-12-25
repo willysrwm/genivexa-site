@@ -10,7 +10,7 @@ export default function FeaturedTools() {
   if (featuredTools.length === 0) return null
 
   return (
-    <section className="py-16 bg-gradient-to-br from-emerald-50 via-white to-cyan-50 border-y-2 border-emerald-200">
+    <section className="featured-tools-section py-16 bg-gradient-to-br from-emerald-50 via-white to-cyan-50 border-y-2 border-emerald-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <span className="inline-block bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-bold px-4 py-2 rounded-full text-sm mb-4 animate-pulse">
