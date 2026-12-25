@@ -37,7 +37,7 @@ export default function AIAdoptionCharts() {
   const line = points.map(point => `${point.x},${point.y}`).join(' ')
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-sky-50 via-white to-indigo-50 py-16 sm:py-20">
+    <section className="ai-adoption-section relative overflow-hidden bg-gradient-to-b from-sky-50 via-white to-indigo-50 py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-3xl text-center">
           <span className="inline-flex rounded-full border border-sky-200 bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-sky-700 shadow-sm">
