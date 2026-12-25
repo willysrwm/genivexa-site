@@ -735,3 +735,40 @@ html.dark textarea::placeholder { color: #94a3b8; }
     transition: none !important;
   }
 }
+
+
+/* Theme regression fixes: remove hard-coded surfaces and restore readable controls. */
+html:not(.dark) .newsletter-form-shell .brevo-form .brevo-label {
+  color: #334155 !important;
+}
+html.dark .newsletter-form-shell .brevo-form .brevo-label {
+  color: #e2e8f0 !important;
+}
+html:not(.dark) .newsletter-form-shell .brevo-form .brevo-privacy-note {
+  color: #64748b !important;
+}
+html.dark .newsletter-form-shell .brevo-form .brevo-privacy-note {
+  color: #cbd5e1 !important;
+}
+html:not(.dark) .newsletter-form-shell .brevo-form input {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+html.dark .ai-adoption-section .chart-gridline { stroke: #526780 !important; }
+html.dark .ai-adoption-section .chart-axis-label,
+html.dark .ai-adoption-section .chart-year-label { fill: #cbd5e1 !important; }
+html.dark .ai-adoption-section .chart-value-label { fill: #7dd3fc !important; }
+html:not(.dark) .ai-adoption-section .chart-axis-label,
+html:not(.dark) .ai-adoption-section .chart-year-label { fill: #475569 !important; }
+html:not(.dark) .ai-adoption-section .chart-value-label { fill: #075985 !important; }
+
+/* Card surfaces must never be animated between fixed light colors. */
+html.dark .ai-news-section .news-card-animated,
+html.dark .ai-news-section .news-card-animated:hover {
+  background-color: #1b2a40 !important;
+}
+html:not(.dark) .ai-news-section .news-card-animated,
+html:not(.dark) .ai-news-section .news-card-animated:hover {
+  background-color: #ffffff !important;
+}
