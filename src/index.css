@@ -552,3 +552,182 @@ html.dark .article-content code { background: #26364d !important; color: #f9a8d4
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* Complete homepage theme coverage: Business Intelligence through Footer.
+   All rules are scoped to named sections and keyed from html.dark. */
+.ai-adoption-section,
+.challenge-section,
+.categories-section,
+.home-insights-section,
+.newsletter-section,
+.site-footer,
+.featured-tools-section,
+.ai-news-section,
+.decision-path-section {
+  transition: background-color 320ms ease, background-image 320ms ease, color 320ms ease, border-color 320ms ease;
+}
+
+/* Business intelligence / data visualisation */
+html.dark .ai-adoption-section {
+  background: linear-gradient(145deg, #0b1728 0%, #101f35 52%, #171d3a 100%) !important;
+  color: #e5edf8 !important;
+}
+html.dark .ai-adoption-section h2,
+html.dark .ai-adoption-section h3 { color: #f8fafc !important; }
+html.dark .ai-adoption-section p { color: #cbd5e1 !important; }
+html.dark .ai-adoption-section article {
+  background: #17263b !important;
+  border-color: #344b67 !important;
+  color: #e5edf8 !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,.22) !important;
+}
+html.dark .ai-adoption-section article > div.bg-gradient-to-br,
+html.dark .ai-adoption-section article > div.bg-gradient-to-b {
+  background: linear-gradient(145deg, #203650, #1a2b43) !important;
+}
+html.dark .ai-adoption-section article .bg-white,
+html.dark .ai-adoption-section article .bg-white\/80 {
+  background: #20334d !important;
+}
+html.dark .ai-adoption-section article .bg-slate-50,
+html.dark .ai-adoption-section article .bg-slate-100 {
+  background: #263a53 !important;
+}
+html.dark .ai-adoption-section article .bg-sky-50,
+html.dark .ai-adoption-section article .bg-indigo-50,
+html.dark .ai-adoption-section article .bg-violet-50,
+html.dark .ai-adoption-section article .bg-emerald-50,
+html.dark .ai-adoption-section article .bg-amber-50 {
+  background: #263b54 !important;
+}
+html.dark .ai-adoption-section article .text-slate-900,
+html.dark .ai-adoption-section article .text-slate-800,
+html.dark .ai-adoption-section article .text-slate-700,
+html.dark .ai-adoption-section article .text-emerald-950,
+html.dark .ai-adoption-section article .text-amber-950 {
+  color: #f1f5f9 !important;
+}
+html.dark .ai-adoption-section article .text-slate-600,
+html.dark .ai-adoption-section article .text-slate-500,
+html.dark .ai-adoption-section article .text-slate-400,
+html.dark .ai-adoption-section article .text-emerald-800,
+html.dark .ai-adoption-section article .text-emerald-900,
+html.dark .ai-adoption-section article .text-amber-800,
+html.dark .ai-adoption-section article .text-amber-900 {
+  color: #cbd5e1 !important;
+}
+html.dark .ai-adoption-section article .border-slate-100,
+html.dark .ai-adoption-section article .border-slate-200,
+html.dark .ai-adoption-section article .border-sky-100,
+html.dark .ai-adoption-section article .border-violet-100,
+html.dark .ai-adoption-section article .border-emerald-100,
+html.dark .ai-adoption-section article .border-amber-100 {
+  border-color: #3b526d !important;
+}
+html.dark .ai-adoption-section article .ring-white { --tw-ring-color: #263a53 !important; }
+html.dark .ai-adoption-section article a { color: #7dd3fc !important; }
+html.dark .ai-adoption-section article svg text { fill: #dbeafe !important; }
+html.dark .ai-adoption-section article svg line { stroke: #526780 !important; }
+
+/* Six challenge cards and category chips */
+html.dark .challenge-section {
+  background: linear-gradient(145deg, #0d1a2b, #14243a) !important;
+  color: #e5edf8 !important;
+}
+html.dark .challenge-section h2 { color: #f8fafc !important; }
+html.dark .challenge-section > div > div > p { color: #cbd5e1 !important; }
+html.dark .challenge-section a.group {
+  background: linear-gradient(145deg, #1b2d46, #202c49) !important;
+  border-color: #435a78 !important;
+  color: #e5edf8 !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+html.dark .challenge-section a.group h3,
+html.dark .challenge-section a.group > span { color: #f1f5f9 !important; }
+html.dark .challenge-section a.group p { color: #cbd5e1 !important; }
+html.dark .challenge-section a.group > div > span {
+  background: #30445f !important;
+  color: #f8fafc !important;
+  --tw-ring-color: #526780 !important;
+}
+html.dark .challenge-section a.group .text-slate-400 { color: #a9bad0 !important; }
+html.dark .challenge-section > div > div > a { color: #6ee7b7 !important; }
+
+html.dark .categories-section {
+  background: linear-gradient(145deg, #111e31, #17243a) !important;
+  color: #e5edf8 !important;
+}
+html.dark .categories-section h2 { color: #f8fafc !important; }
+html.dark .categories-section p { color: #cbd5e1 !important; }
+html.dark .categories-section a.rounded-full {
+  background: #263b54 !important;
+  color: #bfdbfe !important;
+  border: 1px solid #435a78;
+}
+html.dark .categories-section a.rounded-full:hover {
+  background: #304b68 !important;
+  color: #ffffff !important;
+}
+
+/* Latest insights cards, including all text levels */
+html.dark .home-insights-section {
+  background: linear-gradient(145deg, #0b1728, #15243a) !important;
+  color: #e5edf8 !important;
+}
+html.dark .home-insights-section h2 { color: #f8fafc !important; }
+html.dark .home-insights-section p { color: #cbd5e1 !important; }
+html.dark .home-insights-section .article-card {
+  background: #1a2a40 !important;
+  border: 1px solid #3a506b !important;
+  color: #e5edf8 !important;
+}
+html.dark .home-insights-section .article-card h3 { color: #f8fafc !important; }
+html.dark .home-insights-section .article-card p,
+html.dark .home-insights-section .article-card .article-meta,
+html.dark .home-insights-section .article-card .article-footer span { color: #cbd5e1 !important; }
+html.dark .home-insights-section .article-card .article-footer { border-color: #405570 !important; }
+html.dark .home-insights-section .article-card .category-badge {
+  background: #17483f !important;
+  color: #a7f3d0 !important;
+}
+html.dark .home-insights-section .article-card .read-more { color: #67e8f9 !important; }
+
+/* Newsletter — dark outer panel; bright accessible form controls */
+html.dark .newsletter-section {
+  background: linear-gradient(125deg, #10233e 0%, #123b42 52%, #123d35 100%) !important;
+}
+html.dark .newsletter-section h2,
+html.dark .newsletter-section > div > span { color: #ffffff !important; }
+html.dark .newsletter-section > div > p { color: #e0f2fe !important; }
+html.dark .newsletter-form-shell {
+  background: #17283a !important;
+  border: 1px solid #3a526b !important;
+}
+html.dark .newsletter-form-shell .brevo-form label,
+html.dark .newsletter-form-shell .brevo-form > p { color: #e2e8f0 !important; }
+html.dark .newsletter-form-shell .brevo-form input {
+  background: #f8fafc !important;
+  color: #172033 !important;
+  border-color: #94a3b8 !important;
+}
+html.dark .newsletter-form-shell .brevo-form input::placeholder { color: #64748b !important; }
+
+/* Footer full-width and all descendants */
+html:not(.dark) .site-footer {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+html.dark .site-footer {
+  background: linear-gradient(145deg, #080f1d, #101d30) !important;
+  color: #f8fafc !important;
+  border-top: 1px solid #263b54;
+}
+html.dark .site-footer h3 { color: #f8fafc !important; }
+html.dark .site-footer p,
+html.dark .site-footer li,
+html.dark .site-footer a,
+html.dark .site-footer button { color: #b8c7d9 !important; }
+html.dark .site-footer a:hover,
+html.dark .site-footer button:hover { color: #67e8f9 !important; }
+html.dark .site-footer .border-t { border-color: #33465e !important; }
