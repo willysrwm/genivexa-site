@@ -135,21 +135,53 @@ export default function AIAdoptionCharts() {
             <span className="rounded-2xl bg-emerald-50 px-3 py-2 text-sm font-extrabold text-emerald-800">Share using AI</span>
           </div>
 
-          <div className="mt-7 space-y-5">
-            {adoptionByIndustry.map((item, index) => (
-              <div key={item.label}>
-                <div className="mb-2 flex items-center justify-between gap-3 transition-transform duration-300 group-hover/chart-row:translate-x-1">
-                  <p className="text-sm font-semibold text-slate-800">{item.label}</p>
-                  <p className="shrink-0 text-sm font-black tabular-nums text-slate-900">{item.value.toFixed(1)}%</p>
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-6">
+            {adoptionByIndustry.map((item, index) => {
+              const height = (item.value / 60) * 100
+              const tones = [
+                'from-emerald-400 to-teal-500',
+                'from-sky-400 to-blue-500',
+                'from-violet-400 to-indigo-500',
+                'from-cyan-400 to-teal-500',
+                'from-fuchsia-400 to-purple-500',
+                'from-amber-400 to-orange-500',
+              ]
+              return (
+                <div
+                  key={item.label}
+                  className="group/lollipop relative flex min-h-56 flex-col items-center justify-end overflow-hidden rounded-2xl border border-slate-100 bg-gradient-to-b from-slate-50 to-white px-3 pb-4 pt-5 text-center transition-all duration-300 hover:-translate-y-1 hover:border-emerald-200 hover:shadow-xl hover:shadow-emerald-900/10 focus-within:-translate-y-1"
+                  tabIndex="0"
+                  role="img"
+                  aria-label={`${item.label}: ${item.value.toFixed(1)} percent of businesses using AI`}
+                >
+                  <div className="relative mb-3 flex h-36 w-full items-end justify-center">
+                    <div className="absolute bottom-0 h-full w-px bg-slate-200" />
+                    <div
+                      className={`absolute bottom-0 w-1.5 rounded-full bg-gradient-to-t ${tones[index]} transition-all duration-500 ease-out group-hover/lollipop:w-2.5`}
+                      style={{ height: `${height}%` }}
+                    />
+                    <div
+                      className={`absolute z-10 flex h-5 w-5 items-center justify-center rounded-full bg-gradient-to-br ${tones[index]} shadow-md ring-4 ring-white transition-all duration-300 ease-out group-hover/lollipop:scale-150 group-hover/lollipop:shadow-lg`}
+                      style={{ bottom: `calc(${height}% - 10px)` }}
+                    >
+                      <span className="h-1.5 w-1.5 rounded-full bg-white" />
+                    </div>
+                    <span
+                      className="absolute text-lg font-black tabular-nums text-slate-900 transition-all duration-300 group-hover/lollipop:-translate-y-1"
+                      style={{ bottom: `calc(${height}% + 12px)` }}
+                    >
+                      {item.value.toFixed(1)}%
+                    </span>
+                  </div>
+                  <p className="max-w-40 text-xs font-bold leading-snug text-slate-700 transition-colors duration-300 group-hover/lollipop:text-emerald-800">
+                    {item.label}
+                  </p>
+                  <span className="mt-2 text-[10px] font-extrabold uppercase tracking-[0.14em] text-slate-400">
+                    {String(index + 1).padStart(2, '0')} · Industry
+                  </span>
                 </div>
-                <div className="h-3 overflow-hidden rounded-full bg-slate-100">
-                  <div
-                    className={`h-full rounded-full ${index === 0 ? 'bg-gradient-to-r from-emerald-400 to-teal-500' : index === 1 ? 'bg-gradient-to-r from-sky-400 to-blue-500' : index === 2 ? 'bg-gradient-to-r from-violet-400 to-indigo-500' : 'bg-gradient-to-r from-cyan-400 to-emerald-400'}`}
-                    style={{ width: `${(item.value / 60) * 100}%` }}
-                  />
-                </div>
-              </div>
-            ))}
+              )
+            })}
           </div>
 
           <p className="mt-6 rounded-2xl border border-emerald-100 bg-emerald-50 p-4 text-sm leading-relaxed text-emerald-950">
