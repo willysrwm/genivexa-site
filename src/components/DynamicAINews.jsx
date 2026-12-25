@@ -188,12 +188,11 @@ export default function DynamicAINews() {
           0%, 100% { transform: translateY(0) scale(1); }
           50% { transform: translateY(-2px) scale(1.12); }
         }
-        .news-card-animated { animation: newsCardColorShift 8s ease-in-out infinite; }
-        @keyframes newsCardColorShift {
-          0%, 100% { background-color: #fff; }
-          25% { background-color: #eff6ff; }
-          50% { background-color: #f5f3ff; }
-          75% { background-color: #ecfdf5; }
+        /* Keep card motion decorative; surface colors belong to the active theme. */
+        .news-card-animated { animation: newsCardShadowPulse 8s ease-in-out infinite; }
+        @keyframes newsCardShadowPulse {
+          0%, 100% { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06); }
+          50% { box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12); }
         }
         @media (prefers-reduced-motion: reduce) {
           .info-flash-band, .info-flash-track, .info-flash-bolt, .news-card-animated { animation: none !important; }
