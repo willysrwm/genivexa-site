@@ -44,7 +44,7 @@ export default function Home() {
           <div className="grid gap-6 md:grid-cols-3">
             <Link
               to="/solution-finder"
-              className="decision-path-card group relative isolate overflow-hidden rounded-3xl border border-sky-200 bg-gradient-to-br from-cyan-100 via-sky-100 to-blue-200 p-7 shadow-xl shadow-sky-900/10 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-cyan-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-200 motion-reduce:transform-none motion-reduce:transition-none"
+              className="decision-path-card decision-path-card-sky group relative isolate overflow-hidden rounded-3xl border border-sky-200 bg-gradient-to-br from-cyan-100 via-sky-100 to-blue-200 p-7 shadow-xl shadow-sky-900/10 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-cyan-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-200 motion-reduce:transform-none motion-reduce:transition-none"
             >
               <span className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/70 blur-2xl transition duration-700 group-hover:scale-150" aria-hidden="true" />
               <span className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-white/80 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
@@ -57,7 +57,7 @@ export default function Home() {
 
             <Link
               to="/testing-methodology"
-              className="decision-path-card group relative isolate overflow-hidden rounded-3xl border border-violet-200 bg-gradient-to-br from-violet-100 via-purple-100 to-fuchsia-200 p-7 shadow-xl shadow-violet-900/10 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-fuchsia-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-fuchsia-200 motion-reduce:transform-none motion-reduce:transition-none"
+              className="decision-path-card decision-path-card-violet group relative isolate overflow-hidden rounded-3xl border border-violet-200 bg-gradient-to-br from-violet-100 via-purple-100 to-fuchsia-200 p-7 shadow-xl shadow-violet-900/10 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-fuchsia-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-fuchsia-200 motion-reduce:transform-none motion-reduce:transition-none"
             >
               <span className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/20 blur-2xl transition duration-700 group-hover:scale-150" aria-hidden="true" />
               <span className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-white/80 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
@@ -70,7 +70,7 @@ export default function Home() {
 
             <Link
               to="/services"
-              className="decision-path-card group relative isolate overflow-hidden rounded-3xl border border-amber-200 bg-gradient-to-br from-amber-100 via-orange-100 to-rose-200 p-7 shadow-xl shadow-orange-900/10 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-orange-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-200 motion-reduce:transform-none motion-reduce:transition-none"
+              className="decision-path-card decision-path-card-amber group relative isolate overflow-hidden rounded-3xl border border-amber-200 bg-gradient-to-br from-amber-100 via-orange-100 to-rose-200 p-7 shadow-xl shadow-orange-900/10 transition duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-2xl hover:shadow-orange-500/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-200 motion-reduce:transform-none motion-reduce:transition-none"
             >
               <span className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/20 blur-2xl transition duration-700 group-hover:scale-150" aria-hidden="true" />
               <span className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-white/80 transition-transform duration-500 group-hover:scale-x-100" aria-hidden="true" />
