@@ -68,8 +68,8 @@ export default function AIAdoptionCharts() {
                   const y = 220 - (value / 25) * 170
                   return (
                     <g key={value}>
-                      <line x1="54" y1={y} x2="520" y2={y} stroke="#cbd5e1" strokeDasharray="4 6" />
-                      <text x="42" y={y + 4} textAnchor="end" fontSize="11" fill="#64748b">{value}%</text>
+                      <line x1="54" y1={y} x2="520" y2={y} className="chart-gridline" stroke="#cbd5e1" strokeDasharray="4 6" />
+                      <text x="42" y={y + 4} textAnchor="end" className="chart-axis-label" fontSize="11" fill="#64748b">{value}%</text>
                     </g>
                   )
                 })}
@@ -78,8 +78,8 @@ export default function AIAdoptionCharts() {
                 {points.map(point => (
                   <g key={point.year} className="group/point cursor-pointer outline-none" tabIndex="0" role="img" aria-label={`${point.year}: ${point.value}%`}>
                     <circle cx={point.x} cy={point.y} r="8" fill="#fff" stroke="#0284c7" strokeWidth="4" className="origin-center transition-transform duration-300 ease-out group-hover/point:scale-150 group-focus/point:scale-150" />
-                    <text x={point.x} y={point.y - 17} textAnchor="middle" fontSize="15" fontWeight="800" fill="#075985">{point.value}%</text>
-                    <text x={point.x} y="246" textAnchor="middle" fontSize="13" fontWeight="700" fill="#475569">{point.year}</text>
+                    <text x={point.x} y={point.y - 17} textAnchor="middle" className="chart-value-label" fontSize="15" fontWeight="800" fill="#075985">{point.value}%</text>
+                    <text x={point.x} y="246" textAnchor="middle" className="chart-year-label" fontSize="13" fontWeight="700" fill="#475569">{point.year}</text>
                   </g>
                 ))}
               </svg>
