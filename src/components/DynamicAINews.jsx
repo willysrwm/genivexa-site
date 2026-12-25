@@ -94,7 +94,7 @@ export default function DynamicAINews() {
   const flashItems = news.slice(0, 4)
 
   return (
-    <section className="py-16 bg-gradient-to-br from-blue-50 via-white to-purple-50 border-y border-blue-100">
+    <section className="ai-news-section py-16 bg-gradient-to-br from-blue-50 via-white to-purple-50 border-y border-blue-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8">
           <span className="inline-block bg-gradient-to-r from-blue-500 to-purple-500 text-white font-bold px-4 py-2 rounded-full text-sm mb-4 animate-pulse">
