@@ -55,7 +55,7 @@ export default function BrevoForm() {
 
   // Formulaire (idle ou error)
   return (
-    <div style={{ width: '100%', maxWidth: '500px', margin: '0 auto' }}>
+    <div className="brevo-form" style={{ width: '100%', maxWidth: '500px', margin: '0 auto' }}>
       {/* Compact confirmation note; Brevo's no-cors response cannot be verified here. */}
       {status === 'success' && (
         <div
