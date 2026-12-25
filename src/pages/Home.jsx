@@ -95,7 +95,7 @@ export default function Home() {
 
       <AIAdoptionCharts />
 
-      <section className="py-16 bg-slate-50">
+      <section className="challenge-section py-16 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-9">
             <span className="text-sm font-bold tracking-widest text-emerald-700 uppercase">Start with your challenge</span>
@@ -111,7 +111,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="categories-section py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-9">
             <span className="text-sm font-bold tracking-widest text-emerald-700 uppercase">Find a practical way forward</span>
