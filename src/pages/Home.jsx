@@ -132,7 +132,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
+      <section className="home-insights-section py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-end gap-4 mb-8">
             <div>
@@ -168,7 +168,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 bg-gradient-to-br from-primary-600 to-emerald-500">
+      <section className="newsletter-section py-16 bg-gradient-to-br from-primary-600 to-emerald-500">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="inline-block bg-white/20 backdrop-blur text-white font-bold px-4 py-2 rounded-full text-sm mb-4">
             FREE PRACTICAL RESOURCES
@@ -177,7 +177,7 @@ export default function Home() {
           <p className="text-primary-50 mb-8 text-lg max-w-xl mx-auto">
             Join the list for practical prompts, useful workflows, and clear advice on choosing tools that fit your business.
           </p>
-          <div className="bg-white rounded-2xl p-4 shadow-2xl max-w-xl mx-auto">
+          <div className="newsletter-form-shell bg-white rounded-2xl p-4 shadow-2xl max-w-xl mx-auto">
             <BrevoForm />
           </div>
         </div>
