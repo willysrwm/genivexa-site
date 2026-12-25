@@ -337,31 +337,69 @@
 
 
 /* =========================================================
-   GeniVexa theme system — semantic component scopes
-   The theme class is toggled once on <html>; components opt
-   in through their own semantic section classes.
+   GeniVexa unified theme layer
+   Single source of truth: .dark on <html>.
+   Both themes are explicitly defined; no partial dark-only patches.
    ========================================================= */
+
 html {
   color-scheme: light;
+  background: #ffffff;
   scroll-behavior: smooth;
 }
 html.dark {
   color-scheme: dark;
   background: #0b1220;
 }
+html:not(.dark) body {
+  background: #f8fafc;
+  color: #0f172a;
+}
 html.dark body {
   background: #0b1220 !important;
-  color: #e2e8f0;
+  color: #e2e8f0 !important;
 }
 
-/* Featured tools */
-.featured-tools-section {
-  transition: background 350ms ease, border-color 350ms ease, color 350ms ease;
+/* Smooth transitions only on large surfaces and cards. */
+.featured-tools-section,
+.ai-news-section,
+.decision-path-section,
+.ai-adoption-section,
+.challenge-section,
+.categories-section,
+.home-insights-section,
+.newsletter-section,
+.site-footer,
+.featured-tool-card,
+.news-card-animated,
+.decision-path-card,
+.challenge-section a.group,
+.home-insights-section .article-card {
+  transition: background-color 280ms ease, background-image 280ms ease,
+    color 280ms ease, border-color 280ms ease, box-shadow 280ms ease;
 }
+
+/* ---------- Featured tools ---------- */
+html:not(.dark) .featured-tools-section {
+  background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 52%, #ecfeff 100%) !important;
+  border-color: #a7f3d0 !important;
+  color: #0f172a !important;
+}
+html:not(.dark) .featured-tools-section h2 { color: #111827 !important; }
+html:not(.dark) .featured-tools-section h2 span { color: #047857 !important; }
+html:not(.dark) .featured-tools-section > div > div > p { color: #475569 !important; }
+html:not(.dark) .featured-tools-section .featured-tool-card {
+  background: #ffffff !important;
+  border-color: #a7f3d0 !important;
+  color: #1f2937 !important;
+}
+html:not(.dark) .featured-tools-section .featured-tool-card h3 { color: #111827 !important; }
+html:not(.dark) .featured-tools-section .featured-tool-card p { color: #475569 !important; }
+
 html.dark .featured-tools-section {
   background: linear-gradient(135deg, #102b2a 0%, #101c2d 52%, #102b36 100%) !important;
   border-color: #245b57 !important;
-  color: #e2e8f0;
+  color: #e2e8f0 !important;
 }
 html.dark .featured-tools-section h2 { color: #f8fafc !important; }
 html.dark .featured-tools-section h2 span { color: #6ee7c0 !important; }
@@ -378,16 +416,27 @@ html.dark .featured-tools-section .featured-tool-card .bg-emerald-100,
 html.dark .featured-tools-section .featured-tool-card .bg-gray-100 { background: #263d50 !important; }
 html.dark .featured-tools-section .featured-tool-card .text-gray-700 { color: #dbeafe !important; }
 html.dark .featured-tools-section .featured-tool-card .border-gray-100 { border-color: #34495d !important; }
-html.dark .featured-tools-section > div > div:last-child a { color: #6ee7c0 !important; }
 
-/* AI news — own background and readable text hierarchy */
-.ai-news-section {
-  transition: background 350ms ease, border-color 350ms ease, color 350ms ease;
+/* ---------- AI news ---------- */
+html:not(.dark) .ai-news-section {
+  background: linear-gradient(135deg, #eff6ff 0%, #ffffff 52%, #faf5ff 100%) !important;
+  border-color: #dbeafe !important;
+  color: #1f2937 !important;
 }
+html:not(.dark) .ai-news-section h2 { color: #111827 !important; }
+html:not(.dark) .ai-news-section h2 span { color: #2563eb !important; }
+html:not(.dark) .ai-news-section > div > div:first-child > p { color: #4b5563 !important; }
+html:not(.dark) .ai-news-section .news-card-animated {
+  background: #ffffff !important;
+  border-color: #e5e7eb !important;
+}
+html:not(.dark) .ai-news-section .news-card-animated h3 { color: #111827 !important; }
+html:not(.dark) .ai-news-section .news-card-animated p { color: #4b5563 !important; }
+
 html.dark .ai-news-section {
   background: linear-gradient(135deg, #101d31 0%, #17233b 52%, #241b3d 100%) !important;
   border-color: #334968 !important;
-  color: #e2e8f0;
+  color: #e2e8f0 !important;
 }
 html.dark .ai-news-section h2 { color: #f8fafc !important; }
 html.dark .ai-news-section h2 span { color: #93c5fd !important; }
@@ -395,7 +444,6 @@ html.dark .ai-news-section > div > div:first-child > p { color: #cbd5e1 !importa
 html.dark .ai-news-section .news-card-animated {
   background: #1b2a40 !important;
   border-color: #344a66 !important;
-  animation: none !important;
 }
 html.dark .ai-news-section .news-card-animated h3 { color: #f8fafc !important; }
 html.dark .ai-news-section .news-card-animated p { color: #cbd5e1 !important; }
@@ -405,15 +453,23 @@ html.dark .ai-news-section .news-card-animated .border-gray-100,
 html.dark .ai-news-section .news-card-animated .border-gray-200 { border-color: #3b506b !important; }
 html.dark .ai-news-section .info-flash-band { border: 1px solid rgba(255,255,255,.14); }
 
-/* Decision pathway — distinct card palettes with theme-aware text */
-.decision-path-section {
-  transition: background 350ms ease, color 350ms ease;
+/* ---------- Decision pathway ---------- */
+/* This section had a permanently dark Tailwind background in light mode. */
+html:not(.dark) .decision-path-section {
+  background: linear-gradient(135deg, #eaf4fb 0%, #f8fafc 52%, #ecfdf5 100%) !important;
+  color: #0f172a !important;
 }
-.decision-path-section .decision-path-card {
-  transition: background 350ms ease, color 350ms ease, border-color 350ms ease, box-shadow 350ms ease, transform 350ms ease;
-}
+html:not(.dark) .decision-path-section > div > div:first-child h2 { color: #0f172a !important; }
+html:not(.dark) .decision-path-section > div > div:first-child > p { color: #475569 !important; }
+html:not(.dark) .decision-path-section .decision-path-card { color: #0f172a !important; }
+html:not(.dark) .decision-path-section .decision-path-card h3,
+html:not(.dark) .decision-path-section .decision-path-card > p,
+html:not(.dark) .decision-path-section .decision-path-card > span { color: #172033 !important; }
+html:not(.dark) .decision-path-section .decision-path-card p { color: #334155 !important; }
+
 html.dark .decision-path-section {
   background: linear-gradient(135deg, #071525 0%, #101c32 55%, #102b35 100%) !important;
+  color: #e2e8f0 !important;
 }
 html.dark .decision-path-section > div > div:first-child h2 { color: #f8fafc !important; }
 html.dark .decision-path-section > div > div:first-child > p { color: #d5e1ef !important; }
@@ -432,143 +488,29 @@ html.dark .decision-path-section .decision-path-card-amber {
 }
 html.dark .decision-path-section .decision-path-card h3,
 html.dark .decision-path-section .decision-path-card > p,
-html.dark .decision-path-section .decision-path-card > span {
-  color: #f1f5f9 !important;
-}
+html.dark .decision-path-section .decision-path-card > span { color: #f1f5f9 !important; }
 html.dark .decision-path-section .decision-path-card p { color: #dce8f5 !important; }
 html.dark .decision-path-section .decision-path-card > div[aria-hidden="true"] {
   background: rgba(255,255,255,.12) !important;
   border-color: rgba(255,255,255,.24) !important;
 }
-html.dark .decision-path-section .decision-path-card:hover {
-  border-color: #6ee7c0 !important;
-  box-shadow: 0 22px 48px rgba(0,0,0,.28) !important;
-}
 
-/* Latest insights — card colors are no longer hard-coded to dark */
-.article-card {
+/* ---------- Business intelligence charts ---------- */
+html:not(.dark) .ai-adoption-section {
+  background: linear-gradient(145deg, #f0f9ff 0%, #ffffff 52%, #eef2ff 100%) !important;
+  color: #0f172a !important;
+}
+html:not(.dark) .ai-adoption-section h2,
+html:not(.dark) .ai-adoption-section h3 { color: #0f172a !important; }
+html:not(.dark) .ai-adoption-section p { color: #475569; }
+html:not(.dark) .ai-adoption-section article {
   background: #ffffff !important;
-  color: #1f2937;
-  border: 1px solid #e5e7eb;
+  border-color: #dbeafe !important;
+  color: #1e293b !important;
 }
-.article-card h3 { color: #111827; }
-.article-card p { color: #4b5563; }
-.article-card .article-meta,
-.article-card .article-footer,
-.article-card .article-footer span:first-child { color: #6b7280; }
-.article-card .article-footer { border-color: #e5e7eb; }
-html.dark .home-insights-section {
-  background: linear-gradient(135deg, #0b1525 0%, #111e32 100%) !important;
-  color: #e2e8f0;
-}
-html.dark .home-insights-section h2 { color: #f8fafc !important; }
-html.dark .home-insights-section > div > div > div > p { color: #cbd5e1 !important; }
-html.dark .home-insights-section .article-card {
-  background: #17243a !important;
-  color: #e2e8f0 !important;
-  border-color: #34465e !important;
-}
-html.dark .home-insights-section .article-card h3 { color: #f8fafc !important; }
-html.dark .home-insights-section .article-card p { color: #cbd5e1 !important; }
-html.dark .home-insights-section .article-card .article-meta,
-html.dark .home-insights-section .article-card .article-footer,
-html.dark .home-insights-section .article-card .article-footer span:first-child { color: #aebed2 !important; }
-html.dark .home-insights-section .article-card .article-footer { border-color: #3b506b !important; }
-html.dark .home-insights-section .article-card .read-more { color: #6ee7c0 !important; }
-html.dark .home-insights-section .article-card .category-badge { background: #145044 !important; color: #d1fae5 !important; }
+html:not(.dark) .ai-adoption-section article .bg-slate-50 { background: #f8fafc !important; }
+html:not(.dark) .ai-adoption-section article .bg-white { background: #ffffff !important; }
 
-/* Newsletter and embedded Brevo form */
-.newsletter-section {
-  transition: background 350ms ease, color 350ms ease;
-}
-html.dark .newsletter-section {
-  background: linear-gradient(125deg, #10233e 0%, #123b42 52%, #123d35 100%) !important;
-}
-html.dark .newsletter-section h2 { color: #ffffff !important; }
-html.dark .newsletter-section > div > p { color: #e0f2fe !important; }
-html.dark .newsletter-form-shell {
-  background: #17283a !important;
-  border: 1px solid #3a526b;
-}
-html.dark .brevo-form label,
-html.dark .brevo-form > p { color: #e2e8f0 !important; }
-html.dark .brevo-form input {
-  background: #f8fafc !important;
-  color: #172033 !important;
-  border-color: #94a3b8 !important;
-}
-html.dark .brevo-form input::placeholder { color: #64748b !important; }
-
-/* Footer — genuinely switches both ways */
-.site-footer {
-  transition: background 350ms ease, color 350ms ease;
-}
-.site-footer h3 { color: #0f172a; }
-.site-footer .text-slate-600 { color: #475569; }
-.site-footer .text-slate-500 { color: #64748b; }
-html.dark .site-footer {
-  background: #080f1d !important;
-  color: #f8fafc !important;
-}
-html.dark .site-footer h3 { color: #f8fafc !important; }
-html.dark .site-footer .text-slate-600,
-html.dark .site-footer .text-slate-500 { color: #aebed2 !important; }
-html.dark .site-footer a,
-html.dark .site-footer button { color: #aebed2; }
-html.dark .site-footer a:hover,
-html.dark .site-footer button:hover { color: #67e8f9 !important; }
-
-/* Shared controls and article readability */
-html.dark input,
-html.dark textarea,
-html.dark select {
-  background-color: #17243a;
-  color: #e2e8f0;
-  border-color: #475569;
-}
-html.dark input::placeholder,
-html.dark textarea::placeholder { color: #94a3b8; }
-html.dark .article-content { color: #cbd5e1 !important; }
-html.dark .article-content h1,
-html.dark .article-content h2,
-html.dark .article-content h3 { color: #f1f5f9 !important; }
-html.dark .article-content th { background: #26364d !important; color: #f8fafc !important; }
-html.dark .article-content td { border-color: #334155 !important; }
-html.dark .article-content code { background: #26364d !important; color: #f9a8d4 !important; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .featured-tools-section,
-  .ai-news-section,
-  .decision-path-section,
-  .decision-path-section .decision-path-card,
-  .newsletter-section,
-  .site-footer { transition: none !important; }
-  html.dark *,
-  html.dark *::before,
-  html.dark *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-  }
-}
-
-
-/* Complete homepage theme coverage: Business Intelligence through Footer.
-   All rules are scoped to named sections and keyed from html.dark. */
-.ai-adoption-section,
-.challenge-section,
-.categories-section,
-.home-insights-section,
-.newsletter-section,
-.site-footer,
-.featured-tools-section,
-.ai-news-section,
-.decision-path-section {
-  transition: background-color 320ms ease, background-image 320ms ease, color 320ms ease, border-color 320ms ease;
-}
-
-/* Business intelligence / data visualisation */
 html.dark .ai-adoption-section {
   background: linear-gradient(145deg, #0b1728 0%, #101f35 52%, #171d3a 100%) !important;
   color: #e5edf8 !important;
@@ -582,55 +524,56 @@ html.dark .ai-adoption-section article {
   color: #e5edf8 !important;
   box-shadow: 0 12px 32px rgba(0,0,0,.22) !important;
 }
-html.dark .ai-adoption-section article > div.bg-gradient-to-br,
-html.dark .ai-adoption-section article > div.bg-gradient-to-b {
+html.dark .ai-adoption-section article > div[class*="bg-gradient"] {
   background: linear-gradient(145deg, #203650, #1a2b43) !important;
 }
 html.dark .ai-adoption-section article .bg-white,
-html.dark .ai-adoption-section article .bg-white\/80 {
-  background: #20334d !important;
-}
+html.dark .ai-adoption-section article .bg-white\/80 { background: #20334d !important; }
 html.dark .ai-adoption-section article .bg-slate-50,
-html.dark .ai-adoption-section article .bg-slate-100 {
-  background: #263a53 !important;
-}
+html.dark .ai-adoption-section article .bg-slate-100 { background: #263a53 !important; }
 html.dark .ai-adoption-section article .bg-sky-50,
 html.dark .ai-adoption-section article .bg-indigo-50,
 html.dark .ai-adoption-section article .bg-violet-50,
 html.dark .ai-adoption-section article .bg-emerald-50,
-html.dark .ai-adoption-section article .bg-amber-50 {
-  background: #263b54 !important;
-}
+html.dark .ai-adoption-section article .bg-amber-50 { background: #263b54 !important; }
 html.dark .ai-adoption-section article .text-slate-900,
 html.dark .ai-adoption-section article .text-slate-800,
 html.dark .ai-adoption-section article .text-slate-700,
 html.dark .ai-adoption-section article .text-emerald-950,
-html.dark .ai-adoption-section article .text-amber-950 {
-  color: #f1f5f9 !important;
-}
+html.dark .ai-adoption-section article .text-amber-950 { color: #f1f5f9 !important; }
 html.dark .ai-adoption-section article .text-slate-600,
 html.dark .ai-adoption-section article .text-slate-500,
 html.dark .ai-adoption-section article .text-slate-400,
 html.dark .ai-adoption-section article .text-emerald-800,
 html.dark .ai-adoption-section article .text-emerald-900,
 html.dark .ai-adoption-section article .text-amber-800,
-html.dark .ai-adoption-section article .text-amber-900 {
-  color: #cbd5e1 !important;
-}
-html.dark .ai-adoption-section article .border-slate-100,
-html.dark .ai-adoption-section article .border-slate-200,
-html.dark .ai-adoption-section article .border-sky-100,
-html.dark .ai-adoption-section article .border-violet-100,
-html.dark .ai-adoption-section article .border-emerald-100,
-html.dark .ai-adoption-section article .border-amber-100 {
-  border-color: #3b526d !important;
-}
+html.dark .ai-adoption-section article .text-amber-900 { color: #cbd5e1 !important; }
+html.dark .ai-adoption-section article [class*="border-slate-"],
+html.dark .ai-adoption-section article [class*="border-sky-"],
+html.dark .ai-adoption-section article [class*="border-violet-"],
+html.dark .ai-adoption-section article [class*="border-emerald-"],
+html.dark .ai-adoption-section article [class*="border-amber-"] { border-color: #3b526d !important; }
 html.dark .ai-adoption-section article .ring-white { --tw-ring-color: #263a53 !important; }
 html.dark .ai-adoption-section article a { color: #7dd3fc !important; }
 html.dark .ai-adoption-section article svg text { fill: #dbeafe !important; }
 html.dark .ai-adoption-section article svg line { stroke: #526780 !important; }
 
-/* Six challenge cards and category chips */
+/* ---------- Challenge cards and category chips ---------- */
+html:not(.dark) .challenge-section {
+  background: linear-gradient(145deg, #f8fafc, #eef5fb) !important;
+  color: #0f172a !important;
+}
+html:not(.dark) .challenge-section h2,
+html:not(.dark) .challenge-section h3 { color: #111827 !important; }
+html:not(.dark) .challenge-section p { color: #475569; }
+html:not(.dark) .challenge-section a.group {
+  background-color: #ffffff !important;
+  color: #1f2937 !important;
+  border-color: #dbe3ee;
+}
+html:not(.dark) .challenge-section a.group h3 { color: #0f172a !important; }
+html:not(.dark) .challenge-section a.group p { color: #475569 !important; }
+
 html.dark .challenge-section {
   background: linear-gradient(145deg, #0d1a2b, #14243a) !important;
   color: #e5edf8 !important;
@@ -652,8 +595,18 @@ html.dark .challenge-section a.group > div > span {
   --tw-ring-color: #526780 !important;
 }
 html.dark .challenge-section a.group .text-slate-400 { color: #a9bad0 !important; }
-html.dark .challenge-section > div > div > a { color: #6ee7b7 !important; }
 
+html:not(.dark) .categories-section {
+  background: linear-gradient(145deg, #ffffff, #f4f8fc) !important;
+  color: #0f172a !important;
+}
+html:not(.dark) .categories-section h2 { color: #111827 !important; }
+html:not(.dark) .categories-section p { color: #475569 !important; }
+html:not(.dark) .categories-section a.rounded-full {
+  background: #ecfdf5 !important;
+  color: #047857 !important;
+  border: 1px solid #a7f3d0;
+}
 html.dark .categories-section {
   background: linear-gradient(145deg, #111e31, #17243a) !important;
   color: #e5edf8 !important;
@@ -665,12 +618,28 @@ html.dark .categories-section a.rounded-full {
   color: #bfdbfe !important;
   border: 1px solid #435a78;
 }
-html.dark .categories-section a.rounded-full:hover {
-  background: #304b68 !important;
-  color: #ffffff !important;
-}
+html.dark .categories-section a.rounded-full:hover { background: #304b68 !important; color: #ffffff !important; }
 
-/* Latest insights cards, including all text levels */
+/* ---------- Latest insights ---------- */
+html:not(.dark) .home-insights-section {
+  background: linear-gradient(145deg, #f8fafc, #eef2f7) !important;
+  color: #0f172a !important;
+}
+html:not(.dark) .home-insights-section h2 { color: #111827 !important; }
+html:not(.dark) .home-insights-section p { color: #475569 !important; }
+html:not(.dark) .home-insights-section .article-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #1f2937 !important;
+}
+html:not(.dark) .home-insights-section .article-card h3 { color: #111827 !important; }
+html:not(.dark) .home-insights-section .article-card p,
+html:not(.dark) .home-insights-section .article-card .article-meta,
+html:not(.dark) .home-insights-section .article-card .article-footer span { color: #475569 !important; }
+html:not(.dark) .home-insights-section .article-card .article-footer { border-color: #e2e8f0 !important; }
+html:not(.dark) .home-insights-section .article-card .category-badge { background: #d1fae5 !important; color: #065f46 !important; }
+html:not(.dark) .home-insights-section .article-card .read-more { color: #047857 !important; }
+
 html.dark .home-insights-section {
   background: linear-gradient(145deg, #0b1728, #15243a) !important;
   color: #e5edf8 !important;
@@ -687,13 +656,20 @@ html.dark .home-insights-section .article-card p,
 html.dark .home-insights-section .article-card .article-meta,
 html.dark .home-insights-section .article-card .article-footer span { color: #cbd5e1 !important; }
 html.dark .home-insights-section .article-card .article-footer { border-color: #405570 !important; }
-html.dark .home-insights-section .article-card .category-badge {
-  background: #17483f !important;
-  color: #a7f3d0 !important;
-}
+html.dark .home-insights-section .article-card .category-badge { background: #17483f !important; color: #a7f3d0 !important; }
 html.dark .home-insights-section .article-card .read-more { color: #67e8f9 !important; }
 
-/* Newsletter — dark outer panel; bright accessible form controls */
+/* ---------- Newsletter and form ---------- */
+html:not(.dark) .newsletter-section {
+  background: linear-gradient(125deg, #059669 0%, #10b981 52%, #0d9488 100%) !important;
+}
+html:not(.dark) .newsletter-section h2,
+html:not(.dark) .newsletter-section > div > span { color: #ffffff !important; }
+html:not(.dark) .newsletter-section > div > p { color: #ecfdf5 !important; }
+html:not(.dark) .newsletter-form-shell { background: #ffffff !important; border: 1px solid #d1fae5; }
+html:not(.dark) .newsletter-form-shell .brevo-form label,
+html:not(.dark) .newsletter-form-shell .brevo-form > p { color: #334155 !important; }
+
 html.dark .newsletter-section {
   background: linear-gradient(125deg, #10233e 0%, #123b42 52%, #123d35 100%) !important;
 }
@@ -713,11 +689,18 @@ html.dark .newsletter-form-shell .brevo-form input {
 }
 html.dark .newsletter-form-shell .brevo-form input::placeholder { color: #64748b !important; }
 
-/* Footer full-width and all descendants */
+/* ---------- Footer ---------- */
 html:not(.dark) .site-footer {
-  background: #f1f5f9 !important;
+  background: linear-gradient(145deg, #f1f5f9, #eaf0f6) !important;
   color: #0f172a !important;
 }
+html:not(.dark) .site-footer h3 { color: #0f172a !important; }
+html:not(.dark) .site-footer p,
+html:not(.dark) .site-footer li,
+html:not(.dark) .site-footer a,
+html:not(.dark) .site-footer button { color: #475569 !important; }
+html:not(.dark) .site-footer .border-t { border-color: #cbd5e1 !important; }
+
 html.dark .site-footer {
   background: linear-gradient(145deg, #080f1d, #101d30) !important;
   color: #f8fafc !important;
@@ -731,3 +714,24 @@ html.dark .site-footer button { color: #b8c7d9 !important; }
 html.dark .site-footer a:hover,
 html.dark .site-footer button:hover { color: #67e8f9 !important; }
 html.dark .site-footer .border-t { border-color: #33465e !important; }
+
+/* Shared form controls and reduced motion. */
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #17243a;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder { color: #94a3b8; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .featured-tools-section, .ai-news-section, .decision-path-section,
+  .ai-adoption-section, .challenge-section, .categories-section,
+  .home-insights-section, .newsletter-section, .site-footer,
+  .featured-tool-card, .news-card-animated, .decision-path-card {
+    transition: none !important;
+  }
+}
