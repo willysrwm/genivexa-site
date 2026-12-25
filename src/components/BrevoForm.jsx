@@ -103,13 +103,13 @@ export default function BrevoForm() {
         {/* Champ PRENOM */}
         <div>
           <label
+            className="brevo-label"
             htmlFor="PRENOM"
             style={{
               display: 'block',
               fontFamily: 'Poppins, sans-serif',
               fontSize: '14px',
               fontWeight: '600',
-              color: '#ffffff',
               marginBottom: '8px',
               textAlign: 'left',
             }}
@@ -154,6 +154,7 @@ export default function BrevoForm() {
         {/* Champ EMAIL */}
         <div>
           <label
+            className="brevo-label"
             htmlFor="EMAIL"
             style={{
               display: 'block',
@@ -238,6 +239,7 @@ export default function BrevoForm() {
 
       {/* Mention de confidentialité */}
       <p
+        className="brevo-privacy-note"
         style={{
           fontFamily: 'Poppins, sans-serif',
           fontSize: '13px',
