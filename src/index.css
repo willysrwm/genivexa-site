@@ -772,3 +772,23 @@ html:not(.dark) .ai-news-section .news-card-animated,
 html:not(.dark) .ai-news-section .news-card-animated:hover {
   background-color: #ffffff !important;
 }
+
+
+/* Nested data-viz tiles use gradient utilities, so override the full background image too. */
+html.dark .ai-adoption-section .group\/lollipop,
+html.dark .ai-adoption-section .group\/bubble {
+  background: linear-gradient(145deg, #1b2c43 0%, #223750 100%) !important;
+  border-color: #405875 !important;
+  color: #e2e8f0 !important;
+}
+html.dark .ai-adoption-section .group\/lollipop p,
+html.dark .ai-adoption-section .group\/bubble p { color: #dbeafe !important; }
+html.dark .ai-adoption-section .group\/lollipop .bg-slate-200 { background: #526780 !important; }
+html.dark .ai-adoption-section .group\/chart-row:hover,
+html.dark .ai-adoption-section .group\/chart-row:focus-within { background: #223750 !important; }
+html.dark .ai-adoption-section .group\/chart-row .bg-slate-100 { background: #344a63 !important; }
+html.dark .ai-adoption-section article .bg-amber-50 { background: #49371f !important; }
+html.dark .ai-adoption-section article .text-amber-900,
+html.dark .ai-adoption-section article .text-amber-800 { color: #fde68a !important; }
+html.dark .ai-adoption-section article .bg-emerald-50 { background: #153f3a !important; }
+html.dark .ai-adoption-section article .text-emerald-950 { color: #d1fae5 !important; }
