@@ -436,3 +436,27 @@ html.dark textarea::placeholder {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* Contrast fixes for selected sections in dark theme */
+html.dark section.bg-slate-950 a.bg-gradient-to-br h3 {
+  color: #0f172a !important;
+}
+html.dark section.bg-slate-950 a.bg-gradient-to-br p {
+  color: #334155 !important;
+}
+html.dark section.bg-slate-950 a.bg-gradient-to-br span {
+  color: #0f172a !important;
+}
+html.dark section.bg-slate-950 a.bg-gradient-to-br > div {
+  color: inherit;
+}
+html.dark section.bg-gradient-to-br.from-blue-50 h2 {
+  color: #0f172a !important;
+}
+html.dark section.bg-gradient-to-br.from-blue-50 h2 span {
+  color: #2563eb !important;
+}
+html.dark section.bg-gradient-to-br.from-blue-50 > div > div > p {
+  color: #475569 !important;
+}
