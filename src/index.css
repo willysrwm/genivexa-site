@@ -460,3 +460,72 @@ html.dark section.bg-gradient-to-br.from-blue-50 h2 span {
 html.dark section.bg-gradient-to-br.from-blue-50 > div > div > p {
   color: #475569 !important;
 }
+
+
+/* Dark-mode contrast: featured tools and decision-path cards */
+html.dark .featured-tools-section {
+  background: linear-gradient(135deg, #102b2a 0%, #101c2d 52%, #102b36 100%) !important;
+  border-color: #245b57 !important;
+}
+html.dark .featured-tools-section h2 {
+  color: #f8fafc !important;
+}
+html.dark .featured-tools-section h2 span {
+  color: #6ee7c0 !important;
+}
+html.dark .featured-tools-section > div > div > p {
+  color: #cbd5e1 !important;
+}
+html.dark .featured-tools-section .featured-tool-card {
+  background: #17283a !important;
+  border-color: #28645e !important;
+  color: #e2e8f0 !important;
+}
+html.dark .featured-tools-section .featured-tool-card h3 {
+  color: #f8fafc !important;
+}
+html.dark .featured-tools-section .featured-tool-card p {
+  color: #cbd5e1 !important;
+}
+html.dark .featured-tools-section .featured-tool-card .text-emerald-800 {
+  color: #a7f3d0 !important;
+}
+html.dark .featured-tools-section .featured-tool-card .bg-emerald-100,
+html.dark .featured-tools-section .featured-tool-card .bg-gray-100 {
+  background: #263d50 !important;
+}
+html.dark .featured-tools-section .featured-tool-card .text-gray-700 {
+  color: #dbeafe !important;
+}
+html.dark .featured-tools-section .featured-tool-card .border-gray-100 {
+  border-color: #34495d !important;
+}
+html.dark .featured-tools-section > div > div:last-child a {
+  color: #6ee7c0 !important;
+}
+html.dark .decision-path-section {
+  background: linear-gradient(135deg, #071525 0%, #101c32 55%, #102b35 100%) !important;
+}
+html.dark .decision-path-section .decision-path-card {
+  background: linear-gradient(145deg, #17283d 0%, #1b2943 100%) !important;
+  border-color: #40546e !important;
+  color: #e2e8f0 !important;
+}
+html.dark .decision-path-section .decision-path-card h3,
+html.dark .decision-path-section .decision-path-card > span:not([aria-hidden="true"]) {
+  color: #f8fafc !important;
+}
+html.dark .decision-path-section .decision-path-card p {
+  color: #d5e1ef !important;
+}
+html.dark .decision-path-section .decision-path-card > div[aria-hidden="true"] {
+  background: #263c54 !important;
+  border-color: #52677f !important;
+}
+html.dark .decision-path-section .decision-path-card > span[aria-hidden="true"] {
+  opacity: 0.12;
+}
+html.dark .decision-path-section .decision-path-card:hover {
+  border-color: #67e8c2 !important;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.28) !important;
+}
