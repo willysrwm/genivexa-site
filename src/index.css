@@ -529,3 +529,52 @@ html.dark .decision-path-section .decision-path-card:hover {
   border-color: #67e8c2 !important;
   box-shadow: 0 22px 48px rgba(0, 0, 0, 0.28) !important;
 }
+
+
+/* Final high-specificity theme states for featured tools and decision cards */
+html.dark .featured-tools-section h2.text-gray-900 {
+  color: #f8fafc !important;
+}
+html.dark .featured-tools-section h2 span.text-emerald-700 {
+  color: #6ee7c0 !important;
+}
+html.dark .featured-tools-section p.text-gray-600 {
+  color: #d5e1ef !important;
+}
+html.dark .decision-path-section a.decision-path-card {
+  color: #f8fafc !important;
+  border-color: #526b86 !important;
+  transition: background-color 420ms ease, background-image 420ms ease, color 420ms ease, border-color 420ms ease, box-shadow 420ms ease, transform 420ms ease !important;
+}
+html.dark .decision-path-section a.decision-path-card-sky {
+  background: linear-gradient(145deg, #12334a 0%, #16445a 55%, #15364c 100%) !important;
+}
+html.dark .decision-path-section a.decision-path-card-violet {
+  background: linear-gradient(145deg, #29234d 0%, #3a2d61 55%, #33244f 100%) !important;
+}
+html.dark .decision-path-section a.decision-path-card-amber {
+  background: linear-gradient(145deg, #49331f 0%, #5b3924 55%, #482a2b 100%) !important;
+}
+html.dark .decision-path-section a.decision-path-card h3,
+html.dark .decision-path-section a.decision-path-card > span:not([aria-hidden="true"]) {
+  color: #f8fafc !important;
+}
+html.dark .decision-path-section a.decision-path-card p {
+  color: #dce8f5 !important;
+}
+html.dark .decision-path-section a.decision-path-card > div[aria-hidden="true"] {
+  background: rgba(255,255,255,0.12) !important;
+  border-color: rgba(255,255,255,0.24) !important;
+}
+html.dark .decision-path-section a.decision-path-card:hover {
+  border-color: #6ee7c0 !important;
+}
+html:not(.dark) .decision-path-section a.decision-path-card {
+  transition: background-color 420ms ease, background-image 420ms ease, color 420ms ease, border-color 420ms ease, box-shadow 420ms ease, transform 420ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.dark .decision-path-section a.decision-path-card,
+  html:not(.dark) .decision-path-section a.decision-path-card {
+    transition: none !important;
+  }
+}
