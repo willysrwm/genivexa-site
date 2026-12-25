@@ -137,7 +137,7 @@ export default function AIAdoptionCharts() {
 
           <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-6">
             {adoptionByIndustry.map((item, index) => {
-              const height = (item.value / 60) * 100
+              const height = (item.value / 60) * 68
               const tones = [
                 'from-emerald-400 to-teal-500',
                 'from-sky-400 to-blue-500',
