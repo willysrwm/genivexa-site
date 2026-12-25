@@ -335,86 +335,190 @@
 }
 
 
-/* GeniVexa theme switch: shared dark surfaces and readable content */
+
+/* =========================================================
+   GeniVexa theme system — semantic component scopes
+   The theme class is toggled once on <html>; components opt
+   in through their own semantic section classes.
+   ========================================================= */
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
 html.dark {
   color-scheme: dark;
   background: #0b1220;
 }
 html.dark body {
   background: #0b1220 !important;
-  color: #e2e8f0 !important;
-}
-html.dark main,
-html.dark footer {
   color: #e2e8f0;
 }
-html.dark .bg-white,
-html.dark .bg-white\/80,
-html.dark .bg-gray-50,
-html.dark .bg-gray-100,
-html.dark .bg-slate-50,
-html.dark .bg-slate-100 {
-  background-color: #111c2e !important;
+
+/* Featured tools */
+.featured-tools-section {
+  transition: background 350ms ease, border-color 350ms ease, color 350ms ease;
 }
-html.dark [class*="from-sky-50"][class*="via-white"],
-html.dark [class*="from-slate-50"][class*="to-white"] {
-  background-image: linear-gradient(145deg, #14243a, #111c2e 58%, #17233b) !important;
+html.dark .featured-tools-section {
+  background: linear-gradient(135deg, #102b2a 0%, #101c2d 52%, #102b36 100%) !important;
+  border-color: #245b57 !important;
+  color: #e2e8f0;
 }
-html.dark .text-gray-900,
-html.dark .text-slate-900,
-html.dark .text-slate-800,
-html.dark .text-slate-700,
-html.dark .text-gray-800,
-html.dark .text-gray-700 {
-  color: #e5edf8 !important;
+html.dark .featured-tools-section h2 { color: #f8fafc !important; }
+html.dark .featured-tools-section h2 span { color: #6ee7c0 !important; }
+html.dark .featured-tools-section > div > div > p { color: #d5e1ef !important; }
+html.dark .featured-tools-section .featured-tool-card {
+  background: #17283a !important;
+  border-color: #28645e !important;
+  color: #e2e8f0 !important;
 }
-html.dark .text-slate-600,
-html.dark .text-slate-500,
-html.dark .text-gray-600,
-html.dark .text-gray-500 {
-  color: #a8b7ca !important;
+html.dark .featured-tools-section .featured-tool-card h3 { color: #f8fafc !important; }
+html.dark .featured-tools-section .featured-tool-card p { color: #cbd5e1 !important; }
+html.dark .featured-tools-section .featured-tool-card .text-emerald-800 { color: #a7f3d0 !important; }
+html.dark .featured-tools-section .featured-tool-card .bg-emerald-100,
+html.dark .featured-tools-section .featured-tool-card .bg-gray-100 { background: #263d50 !important; }
+html.dark .featured-tools-section .featured-tool-card .text-gray-700 { color: #dbeafe !important; }
+html.dark .featured-tools-section .featured-tool-card .border-gray-100 { border-color: #34495d !important; }
+html.dark .featured-tools-section > div > div:last-child a { color: #6ee7c0 !important; }
+
+/* AI news — own background and readable text hierarchy */
+.ai-news-section {
+  transition: background 350ms ease, border-color 350ms ease, color 350ms ease;
 }
-html.dark .border-slate-100,
-html.dark .border-slate-200,
-html.dark .border-gray-100,
-html.dark .border-gray-200 {
-  border-color: #2b3a50 !important;
+html.dark .ai-news-section {
+  background: linear-gradient(135deg, #101d31 0%, #17233b 52%, #241b3d 100%) !important;
+  border-color: #334968 !important;
+  color: #e2e8f0;
 }
-html.dark .article-content {
-  color: #cbd5e1 !important;
+html.dark .ai-news-section h2 { color: #f8fafc !important; }
+html.dark .ai-news-section h2 span { color: #93c5fd !important; }
+html.dark .ai-news-section > div > div:first-child > p { color: #cbd5e1 !important; }
+html.dark .ai-news-section .news-card-animated {
+  background: #1b2a40 !important;
+  border-color: #344a66 !important;
+  animation: none !important;
 }
-html.dark .article-content h1,
-html.dark .article-content h2,
-html.dark .article-content h3 {
+html.dark .ai-news-section .news-card-animated h3 { color: #f8fafc !important; }
+html.dark .ai-news-section .news-card-animated p { color: #cbd5e1 !important; }
+html.dark .ai-news-section .news-card-animated time { color: #aebed2 !important; }
+html.dark .ai-news-section .news-card-animated .bg-blue-50 { background: #263e5c !important; color: #bfdbfe !important; }
+html.dark .ai-news-section .news-card-animated .border-gray-100,
+html.dark .ai-news-section .news-card-animated .border-gray-200 { border-color: #3b506b !important; }
+html.dark .ai-news-section .info-flash-band { border: 1px solid rgba(255,255,255,.14); }
+
+/* Decision pathway — distinct card palettes with theme-aware text */
+.decision-path-section {
+  transition: background 350ms ease, color 350ms ease;
+}
+.decision-path-section .decision-path-card {
+  transition: background 350ms ease, color 350ms ease, border-color 350ms ease, box-shadow 350ms ease, transform 350ms ease;
+}
+html.dark .decision-path-section {
+  background: linear-gradient(135deg, #071525 0%, #101c32 55%, #102b35 100%) !important;
+}
+html.dark .decision-path-section > div > div:first-child h2 { color: #f8fafc !important; }
+html.dark .decision-path-section > div > div:first-child > p { color: #d5e1ef !important; }
+html.dark .decision-path-section .decision-path-card {
+  color: #f8fafc !important;
+  border-color: #526b86 !important;
+}
+html.dark .decision-path-section .decision-path-card-sky {
+  background: linear-gradient(145deg, #12334a 0%, #16445a 55%, #15364c 100%) !important;
+}
+html.dark .decision-path-section .decision-path-card-violet {
+  background: linear-gradient(145deg, #29234d 0%, #3a2d61 55%, #33244f 100%) !important;
+}
+html.dark .decision-path-section .decision-path-card-amber {
+  background: linear-gradient(145deg, #49331f 0%, #5b3924 55%, #482a2b 100%) !important;
+}
+html.dark .decision-path-section .decision-path-card h3,
+html.dark .decision-path-section .decision-path-card > p,
+html.dark .decision-path-section .decision-path-card > span {
   color: #f1f5f9 !important;
 }
-html.dark .article-content th {
-  background: #26364d !important;
+html.dark .decision-path-section .decision-path-card p { color: #dce8f5 !important; }
+html.dark .decision-path-section .decision-path-card > div[aria-hidden="true"] {
+  background: rgba(255,255,255,.12) !important;
+  border-color: rgba(255,255,255,.24) !important;
+}
+html.dark .decision-path-section .decision-path-card:hover {
+  border-color: #6ee7c0 !important;
+  box-shadow: 0 22px 48px rgba(0,0,0,.28) !important;
+}
+
+/* Latest insights — card colors are no longer hard-coded to dark */
+.article-card {
+  background: #ffffff !important;
+  color: #1f2937;
+  border: 1px solid #e5e7eb;
+}
+.article-card h3 { color: #111827; }
+.article-card p { color: #4b5563; }
+.article-card .article-meta,
+.article-card .article-footer,
+.article-card .article-footer span:first-child { color: #6b7280; }
+.article-card .article-footer { border-color: #e5e7eb; }
+html.dark .home-insights-section {
+  background: linear-gradient(135deg, #0b1525 0%, #111e32 100%) !important;
+  color: #e2e8f0;
+}
+html.dark .home-insights-section h2 { color: #f8fafc !important; }
+html.dark .home-insights-section > div > div > div > p { color: #cbd5e1 !important; }
+html.dark .home-insights-section .article-card {
+  background: #17243a !important;
+  color: #e2e8f0 !important;
+  border-color: #34465e !important;
+}
+html.dark .home-insights-section .article-card h3 { color: #f8fafc !important; }
+html.dark .home-insights-section .article-card p { color: #cbd5e1 !important; }
+html.dark .home-insights-section .article-card .article-meta,
+html.dark .home-insights-section .article-card .article-footer,
+html.dark .home-insights-section .article-card .article-footer span:first-child { color: #aebed2 !important; }
+html.dark .home-insights-section .article-card .article-footer { border-color: #3b506b !important; }
+html.dark .home-insights-section .article-card .read-more { color: #6ee7c0 !important; }
+html.dark .home-insights-section .article-card .category-badge { background: #145044 !important; color: #d1fae5 !important; }
+
+/* Newsletter and embedded Brevo form */
+.newsletter-section {
+  transition: background 350ms ease, color 350ms ease;
+}
+html.dark .newsletter-section {
+  background: linear-gradient(125deg, #10233e 0%, #123b42 52%, #123d35 100%) !important;
+}
+html.dark .newsletter-section h2 { color: #ffffff !important; }
+html.dark .newsletter-section > div > p { color: #e0f2fe !important; }
+html.dark .newsletter-form-shell {
+  background: #17283a !important;
+  border: 1px solid #3a526b;
+}
+html.dark .brevo-form label,
+html.dark .brevo-form > p { color: #e2e8f0 !important; }
+html.dark .brevo-form input {
+  background: #f8fafc !important;
+  color: #172033 !important;
+  border-color: #94a3b8 !important;
+}
+html.dark .brevo-form input::placeholder { color: #64748b !important; }
+
+/* Footer — genuinely switches both ways */
+.site-footer {
+  transition: background 350ms ease, color 350ms ease;
+}
+.site-footer h3 { color: #0f172a; }
+.site-footer .text-slate-600 { color: #475569; }
+.site-footer .text-slate-500 { color: #64748b; }
+html.dark .site-footer {
+  background: #080f1d !important;
   color: #f8fafc !important;
 }
-html.dark .article-content td {
-  border-color: #334155 !important;
-}
-html.dark .article-content code {
-  background: #26364d !important;
-  color: #f9a8d4 !important;
-}
-html.dark .card-blog,
-html.dark .card-tools {
-  background: #17243a !important;
-  border-color: #334155 !important;
-}
-html.dark .card-blog:hover,
-html.dark .card-tools:hover {
-  background: #20314b !important;
-}
-html.dark .article-card {
-  background: #111c2e !important;
-  border-color: #334155 !important;
-}
-html.dark .article-card:hover {
-  background: #17243a !important;
-}
+html.dark .site-footer h3 { color: #f8fafc !important; }
+html.dark .site-footer .text-slate-600,
+html.dark .site-footer .text-slate-500 { color: #aebed2 !important; }
+html.dark .site-footer a,
+html.dark .site-footer button { color: #aebed2; }
+html.dark .site-footer a:hover,
+html.dark .site-footer button:hover { color: #67e8f9 !important; }
+
+/* Shared controls and article readability */
 html.dark input,
 html.dark textarea,
 html.dark select {
@@ -423,158 +527,28 @@ html.dark select {
   border-color: #475569;
 }
 html.dark input::placeholder,
-html.dark textarea::placeholder {
-  color: #94a3b8;
-}
+html.dark textarea::placeholder { color: #94a3b8; }
+html.dark .article-content { color: #cbd5e1 !important; }
+html.dark .article-content h1,
+html.dark .article-content h2,
+html.dark .article-content h3 { color: #f1f5f9 !important; }
+html.dark .article-content th { background: #26364d !important; color: #f8fafc !important; }
+html.dark .article-content td { border-color: #334155 !important; }
+html.dark .article-content code { background: #26364d !important; color: #f9a8d4 !important; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .featured-tools-section,
+  .ai-news-section,
+  .decision-path-section,
+  .decision-path-section .decision-path-card,
+  .newsletter-section,
+  .site-footer { transition: none !important; }
   html.dark *,
   html.dark *::before,
   html.dark *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-  }
-}
-
-
-/* Contrast fixes for selected sections in dark theme */
-html.dark section.bg-slate-950 a.bg-gradient-to-br h3 {
-  color: #0f172a !important;
-}
-html.dark section.bg-slate-950 a.bg-gradient-to-br p {
-  color: #334155 !important;
-}
-html.dark section.bg-slate-950 a.bg-gradient-to-br span {
-  color: #0f172a !important;
-}
-html.dark section.bg-slate-950 a.bg-gradient-to-br > div {
-  color: inherit;
-}
-html.dark section.bg-gradient-to-br.from-blue-50 h2 {
-  color: #0f172a !important;
-}
-html.dark section.bg-gradient-to-br.from-blue-50 h2 span {
-  color: #2563eb !important;
-}
-html.dark section.bg-gradient-to-br.from-blue-50 > div > div > p {
-  color: #475569 !important;
-}
-
-
-/* Dark-mode contrast: featured tools and decision-path cards */
-html.dark .featured-tools-section {
-  background: linear-gradient(135deg, #102b2a 0%, #101c2d 52%, #102b36 100%) !important;
-  border-color: #245b57 !important;
-}
-html.dark .featured-tools-section h2 {
-  color: #f8fafc !important;
-}
-html.dark .featured-tools-section h2 span {
-  color: #6ee7c0 !important;
-}
-html.dark .featured-tools-section > div > div > p {
-  color: #cbd5e1 !important;
-}
-html.dark .featured-tools-section .featured-tool-card {
-  background: #17283a !important;
-  border-color: #28645e !important;
-  color: #e2e8f0 !important;
-}
-html.dark .featured-tools-section .featured-tool-card h3 {
-  color: #f8fafc !important;
-}
-html.dark .featured-tools-section .featured-tool-card p {
-  color: #cbd5e1 !important;
-}
-html.dark .featured-tools-section .featured-tool-card .text-emerald-800 {
-  color: #a7f3d0 !important;
-}
-html.dark .featured-tools-section .featured-tool-card .bg-emerald-100,
-html.dark .featured-tools-section .featured-tool-card .bg-gray-100 {
-  background: #263d50 !important;
-}
-html.dark .featured-tools-section .featured-tool-card .text-gray-700 {
-  color: #dbeafe !important;
-}
-html.dark .featured-tools-section .featured-tool-card .border-gray-100 {
-  border-color: #34495d !important;
-}
-html.dark .featured-tools-section > div > div:last-child a {
-  color: #6ee7c0 !important;
-}
-html.dark .decision-path-section {
-  background: linear-gradient(135deg, #071525 0%, #101c32 55%, #102b35 100%) !important;
-}
-html.dark .decision-path-section .decision-path-card {
-  background: linear-gradient(145deg, #17283d 0%, #1b2943 100%) !important;
-  border-color: #40546e !important;
-  color: #e2e8f0 !important;
-}
-html.dark .decision-path-section .decision-path-card h3,
-html.dark .decision-path-section .decision-path-card > span:not([aria-hidden="true"]) {
-  color: #f8fafc !important;
-}
-html.dark .decision-path-section .decision-path-card p {
-  color: #d5e1ef !important;
-}
-html.dark .decision-path-section .decision-path-card > div[aria-hidden="true"] {
-  background: #263c54 !important;
-  border-color: #52677f !important;
-}
-html.dark .decision-path-section .decision-path-card > span[aria-hidden="true"] {
-  opacity: 0.12;
-}
-html.dark .decision-path-section .decision-path-card:hover {
-  border-color: #67e8c2 !important;
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.28) !important;
-}
-
-
-/* Final high-specificity theme states for featured tools and decision cards */
-html.dark .featured-tools-section h2.text-gray-900 {
-  color: #f8fafc !important;
-}
-html.dark .featured-tools-section h2 span.text-emerald-700 {
-  color: #6ee7c0 !important;
-}
-html.dark .featured-tools-section p.text-gray-600 {
-  color: #d5e1ef !important;
-}
-html.dark .decision-path-section a.decision-path-card {
-  color: #f8fafc !important;
-  border-color: #526b86 !important;
-  transition: background-color 420ms ease, background-image 420ms ease, color 420ms ease, border-color 420ms ease, box-shadow 420ms ease, transform 420ms ease !important;
-}
-html.dark .decision-path-section a.decision-path-card-sky {
-  background: linear-gradient(145deg, #12334a 0%, #16445a 55%, #15364c 100%) !important;
-}
-html.dark .decision-path-section a.decision-path-card-violet {
-  background: linear-gradient(145deg, #29234d 0%, #3a2d61 55%, #33244f 100%) !important;
-}
-html.dark .decision-path-section a.decision-path-card-amber {
-  background: linear-gradient(145deg, #49331f 0%, #5b3924 55%, #482a2b 100%) !important;
-}
-html.dark .decision-path-section a.decision-path-card h3,
-html.dark .decision-path-section a.decision-path-card > span:not([aria-hidden="true"]) {
-  color: #f8fafc !important;
-}
-html.dark .decision-path-section a.decision-path-card p {
-  color: #dce8f5 !important;
-}
-html.dark .decision-path-section a.decision-path-card > div[aria-hidden="true"] {
-  background: rgba(255,255,255,0.12) !important;
-  border-color: rgba(255,255,255,0.24) !important;
-}
-html.dark .decision-path-section a.decision-path-card:hover {
-  border-color: #6ee7c0 !important;
-}
-html:not(.dark) .decision-path-section a.decision-path-card {
-  transition: background-color 420ms ease, background-image 420ms ease, color 420ms ease, border-color 420ms ease, box-shadow 420ms ease, transform 420ms ease;
-}
-@media (prefers-reduced-motion: reduce) {
-  html.dark .decision-path-section a.decision-path-card,
-  html:not(.dark) .decision-path-section a.decision-path-card {
-    transition: none !important;
   }
 }
