@@ -125,7 +125,7 @@ export default function ChallengeDetail() {
         <section className="mt-12 rounded-2xl bg-slate-900 p-7 sm:p-9 text-white">
           <h2 className="text-2xl font-extrabold">Want to compare all six challenge areas?</h2>
           <p className="mt-2 text-slate-300">Return to the overview and choose another path that fits what you need to solve.</p>
-          <Link to="/outils" className="inline-flex mt-5 rounded-xl bg-emerald-400 px-5 py-3 font-extrabold text-slate-950 hover:bg-emerald-300">Back to all solutions →</Link>
+          <Link to="/solution-finder" className="inline-flex mt-5 rounded-xl bg-emerald-400 px-5 py-3 font-extrabold text-slate-950 hover:bg-emerald-300">Back to Solution Finder →</Link>
         </section>
       </div>
     </main>
